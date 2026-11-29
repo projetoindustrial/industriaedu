@@ -145,6 +145,32 @@ footer{margin-top:2rem;font-size:.8rem;opacity:.8}
 
 // llms.txt, sitemap
 const D = SITE + "texto/";
+// llms-full.txt: trilhas, perfis, empresas e normas num só arquivo de texto (para assistentes de IA)
+const L1 = (x) => String(x ?? "").replace(/\s+/g, " ").trim();
+const etapasTxt = (t) => (t.steps || []).map((s) => `  - ${L1(s.phase)} — ${L1(s.note)}${s.escolas?.length ? ": " + s.escolas.map((e) => L1(e.escola_nome) + (e.curso_nome && e.curso_nome !== e.escola_nome ? " (" + L1(e.curso_nome) + ")" : "")).join("; ") : ""}`).join("\n");
+gravar("llms-full.txt", `# IndústriaEDU — texto completo
+
+> ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas da indústria brasileira, em um só arquivo; as ${nl.length} normas/referências ficam em ${D}dados/normas.csv. Resumo e links em ${SITE}llms.txt.
+
+## Trilhas de carreira (${trilhas.length})
+
+${ordena(trilhas, (t) => t.name).map((t) => `### ${L1(t.name)} (${t.id})\n- Área CNCT: ${L1(t.cnct) || "—"}\n- ${L1(t.description)}${t.nota_curadoria ? "\n- Nota de curadoria: " + L1(t.nota_curadoria) : ""}${(t.steps || []).length ? "\n- Etapas:\n" + etapasTxt(t) : ""}`).join("\n\n")}
+
+## Perfis técnicos — CNCT (${perfis.length})
+
+${ordena(perfis, (p) => p.name).map((p) => `- ${L1(p.name)} [${L1(p.cnct_code)}${p.tier ? ", " + L1(p.tier) : ""}${p.carga_horaria || p.ch ? ", " + L1(p.carga_horaria || p.ch) + " h" : ""}]${p.cbo_principal ? " CBO " + L1(p.cbo_principal) : ""}${(p.qualifications || []).length ? ". Qualificações: " + L1(fmt(p.qualifications)) : ""}`).join("\n")}
+
+## Empresas (${companies.length})
+
+${ordena(companies, (c) => c.name).map((c) => `- ${L1(c.name)}${c.uf ? " (" + L1(c.uf) + ")" : ""}${(c.sectors || []).length ? " — " + c.sectors.map((s) => L1(s.name)).join("; ") : ""}${okUrl(c.url) ? " — " + c.url : ""}`).join("\n")}
+
+## Normas e referências (${nl.length})
+
+A lista não é repetida aqui; está em ${D}normas.html e em ${D}dados/normas.csv (só metadados; normas pagas não são reproduzidas).
+
+## Aviso
+${NOTA} Gerado em ${HOJE}. Links externos e ofertas de cursos mudam: confirme antes de contar com eles. Detalhes de cada perfil (campo de atuação, graduações, normas) em ${D}dados/perfis.jsonl.
+`);
 gravar("llms.txt", `# IndústriaEDU
 
 > Catálogo gratuito de educação e mercado de trabalho para a indústria brasileira: ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas e ${nl.length} normas/referências. O portal interativo precisa de JavaScript; esta é a versão em texto simples, legível sem JavaScript.
@@ -161,6 +187,7 @@ gravar("llms.txt", `# IndústriaEDU
 - [perfis.jsonl](${D}dados/perfis.jsonl)
 - [empresas.csv](${D}dados/empresas.csv)
 - [normas.csv](${D}dados/normas.csv)
+- [llms-full.txt](${SITE}llms-full.txt): trilhas, perfis e empresas em um só arquivo de texto
 
 ## Portal interativo
 - [IndústriaEDU](${SITE}): versão com filtros e visualizações (requer JavaScript)
