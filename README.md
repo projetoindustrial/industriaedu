@@ -46,3 +46,14 @@ node tools/gerar_texto.mjs --json-dir ./dump                      # ou JSONs loc
 ```
 
 Regere e publique sempre que os dados do banco mudarem. Normas pagas aparecem só como referência.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): 13 mil cursos em 62 trilhas
+- [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/): cursos e instituições da Rede Federal EPCT
+- [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
+- [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/): fontes de palestras, webinars e eventos
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
