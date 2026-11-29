@@ -14,6 +14,7 @@
 - [perfis.jsonl](https://projetoindustrial.github.io/industriaedu/texto/dados/perfis.jsonl)
 - [empresas.csv](https://projetoindustrial.github.io/industriaedu/texto/dados/empresas.csv)
 - [normas.csv](https://projetoindustrial.github.io/industriaedu/texto/dados/normas.csv)
+- [llms-full.txt](https://projetoindustrial.github.io/industriaedu/llms-full.txt): trilhas, perfis e empresas em um só arquivo de texto
 
 ## Portal interativo
 - [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): versão com filtros e visualizações (requer JavaScript)
@@ -26,4 +27,4 @@
 - [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt): fontes de palestras, webinars e eventos
 
 ## Aviso
-Dados do banco do portal (exportação de 22/07/2026, versão v226). Gerado em 2026-11-10. Links externos e ofertas de cursos mudam: confirme antes de contar com eles.
+Dados do banco do portal (exportação de 22/07/2026, versão v226). Gerado em 2026-11-29. Links externos e ofertas de cursos mudam: confirme antes de contar com eles.

@@ -1,0 +1,2036 @@
+# IndústriaEDU — texto completo
+
+> 106 trilhas de carreira, 111 perfis técnicos do CNCT, 970 empresas da indústria brasileira, em um só arquivo; as 266 normas/referências ficam em https://projetoindustrial.github.io/industriaedu/texto/dados/normas.csv. Resumo e links em https://projetoindustrial.github.io/industriaedu/llms.txt.
+
+## Trilhas de carreira (106)
+
+### Eletrotécnica Industrial do Zero (trl-01)
+- Área CNCT: #7 Eletrotécnica Industrial
+- Do nivelamento básico até qualificação técnica em BT/MT e proteção de sistemas elétricos.
+- Etapas:
+  - Nivelamento — Khan Academy PT — base matemática e física
+  - Acesso Social — WEG CTC — motores, inversores e IoT industrial
+  - Técnica: BT/MT — PROCEL (sem cadastro) + Schneider Electric University
+  - Drives e Motores — ABB My ABB Learning Portal
+  - Proteção e Normas — SEL University + NFPA 70E
+
+### Energia Solar Fotovoltaica (trl-04)
+- Área CNCT: #17 Transição Energética
+- Para técnicos de elétrica e automação migrando para solar fotovoltaico.
+- Etapas:
+  - Contexto Nacional — CRESESB Atlas Solar + ABSOLAR Publicações (sem cadastro)
+  - Técnica de Inversores — Fronius Solar Academy + SMA Training Center
+  - Acesso Social — Petrobras Autonomia e Renda — bolsa R$660/mês
+
+### Inspeção e END Industrial (trl-05)
+- Área CNCT: #13 Metalurgia / END
+- Do nivelamento em PT à certificação international em ensaios não destrutivos.
+- Etapas:
+  - Base Nacional (PT) — ABENDI + ABRACO Corrosão (ambos PT)
+  - Técnicas de END — Olympus/Evident — UT, Phased Array, TOFD (sem cadastro)
+  - Certificação Intl. — ASNT Level I/II/III — SNT-TC-1A
+  - Metalurgia — TWI Knowledge Base (sem cadastro)
+  - Normas de Equipamentos — API MyLearning + Bureau Veritas NR-13
+
+### Micro-trilha: Comunicação Técnica e Redação Científica (TRL-MICRO-SKILL-001)
+- Área CNCT: Competências Transversais
+- Micro-trilha para técnicos que desejam aprimorar habilidad es de comunicação escrita e oral, redação de relatórios técnicos, elaboração de at as, e apresentação de resultados, com base em materiais de universidades federais (Portal Lumina/UFRGS, Mundi/IFSUL) e boas práticas da ABNT.
+
+### Micro-trilha: Empreendedorismo e Inovação para Técnicos (TRL-MICRO-SKILL-005)
+- Área CNCT: Competências Transversais
+- Micro-trilha para técnicos que desejam desenvolver habilid ades empreendedoras e de inovação no ambiente industrial, com foco em intraempreen dedorismo, identificação de oportunidades de melhoria, gestão da produção, e propo sição de soluções inovadoras para processos, produtos e serviços, com base em curs os da FM2S e Sebrae.
+
+### Micro-trilha: Ética e Cidadania Corporativa para Técnicos (TRL-MICRO-SKILL-007)
+- Área CNCT: Competências Transversais
+- Micro-trilha para técnicos que desejam desenvolver postura ética, cidadania corporativa e comportamento profissional no ambiente industrial, com base no curso de 5S da Frons (autodisciplina, organização, limpeza, saúde) e n o conteúdo de postura profissional da Fundação Bradesco, conectando a ética operac ional à conduta corporativa e ao compliance.
+
+### Micro-trilha: Ferramentas Digitais para Gestão (TRL-MICRO-005)
+- Área CNCT: Gestão e Negócios (transversal)
+- Micro-trilha para profissionais que desejam dominar ferram entas digitais aplicadas à gestão: produtividade, análise de dados, marketing digital e automação, com base em cursos gratuitos do Qualifica SP, Eu Capacito e Google Grow.
+- Etapas:
+  - M1 — Produtividade com Google Workspace e Office: Google Grow (Produtividade); Qualifica SP
+  - M2 — Análise de Dados e Dashboards: Qualifica SP (Análise de Dados); Eu Capacito (Excel)
+  - M3 — Marketing Digital e Mídias Sociais: Google Grow (Marketing Digital); Eu Capacito (Marketing)
+  - M4 — Automação de Processos e Gestão de Projetos: Eu Capacito (Automação); Qualifica SP (Gestão de Projetos)
+  - M5 — Projeto Final: Plano de Transformação Digital: Mentoria Google Grow / Qualifica SP
+
+### Micro-trilha: Gestão de Projetos Industriais (TRL-MICRO-SKILL-003)
+- Área CNCT: Competências Transversais
+- Micro-trilha para técnicos que desejam gerenciar projetos industriais com base nas diretrizes do PMI (PMBOK), abordando escopo, cronograma, custos, riscos, e ferramentas práticas (Gantt, EAP, fluxo de caixa), com cursos gr atuitos da FM2S e Voitto.
+
+### Micro-trilha: Gestão Pública para Iniciantes (TRL-MICRO-001)
+- Área CNCT: Gestão Pública e Regulação
+- Micro-trilha introdutória para profissionais que desejam compreender os fundamentos da administração pública, políticas públicas, orçamento e transparência, com base em cursos gratuitos da ENAP, EV.G e Aprenda Mais.
+- Etapas:
+  - M1 — Fundamentos da Administração Pública: ENAP (Administração Pública); EV.G (Gestão Pública)
+  - M2 — Políticas Públicas e Ciclo de Políticas: ENAP (Políticas Públicas)
+  - M3 — Orçamento e Finanças Públicas: ENAP (Finanças Públicas)
+  - M4 — Governança, Controle e Transparência: ENAP (Governança e Controle)
+  - M5 — Projeto Final: Diagnóstico de Serviço Público: Aprenda Mais (Empreendedorismo Público)
+
+### Micro-trilha: Indústria 4.0 para Técnicos (TRL-MICRO-003)
+- Área CNCT: Sistemas Digitais e Automação
+- Micro-trilha para técnicos que desejam compreender os conceitos e ferramentas da Indústria 4.0: IoT, análise de dados, manutenção preditiva e gêmeos digitais, com base em cursos gratuitos do SENAI Play, SENAI EAD e Futuro. Digital.
+- Etapas:
+  - M1 — Fundamentos da Indústria 4.0: SENAI Play (Indústria 4.0); SENAI (Futuro.Digital)
+  - M2 — IoT Industrial e Coleta de Dados: SENAI EAD (IoT); SENAI Play (IoT)
+  - M3 — Análise de Dados e Manutenção Preditiva: SENAI Play (Manutenção Preditiva); Futuro.Digital (Análise de Dados)
+  - M4 — Gêmeos Digitais e Simulação: Industrial Digital Twin Platform; SENAI EAD (Gêmeos Digitais)
+  - M5 — Projeto Final: Solução Indústria 4.0: Mentoria SENAI
+
+### Micro-trilha: Liderança e Gestão de Equipes Técnicas (TRL-MICRO-SKILL-002)
+- Área CNCT: Competências Transversais
+- Micro-trilha para técnicos que assumem ou almejam posições de liderança, abordando fundamentos de gestão de pessoas, motivação, comunicação, resolução de conflitos e gestão de equipes operacionais, com base em material da F M2S e práticas do SENAI.
+
+### Micro-trilha: Metodologias Ágeis Aplicadas à Indústria (TRL-MICRO-SKILL-004)
+- Área CNCT: Competências Transversais
+- Micro-trilha para técnicos que desejam aplicar metodologia s ágeis no chão de fábrica, com foco em Lean Manufacturing (Frons), Lean Six Sigma (EDTI), e ferramentas de melhoria contínua (Kaizen, 5S, VSM, PDSA), totalmente ali nhado à realidade industrial (sem viés de TI).
+
+### Micro-trilha: Segurança e Saúde no Trabalho (Básico) (TRL-MICRO-004)
+- Área CNCT: Segurança e Saúde no Trabalho
+- Micro-trilha introdutória para profissionais que desejam compreender os fundamentos de segurança e saúde no trabalho, com base em cursos gratuitos da Fundacentro, UNA-SUS e Fiocruz.
+- Etapas:
+  - M1 — Introdução à Segurança e Saúde no Trabalho: Fundacentro (Moodle); Fundacentro (EV.G)
+  - M2 — Higiene Ocupacional e Agentes de Risco: Fundacentro (Higiene Ocupacional)
+  - M3 — Biossegurança e Prevenção de Acidentes: Fundacentro (Biossegurança); UNA-SUS (Saúde do Trabalhador)
+  - M4 — Gestão de SST e Normas Regulamentadoras: MTE (Normas Regulamentadoras); Fiocruz (Saúde do Trabalhador)
+  - M5 — Projeto Final: Mapa de Riscos: Mentoria Fundacentro
+
+### Micro-trilha: Simulação Computacional Aplicada (TRL-MICRO-002)
+- Área CNCT: Simulação e Otimização de Processos
+- Micro-trilha prática para profissionais que desejam aprender simulação de processos utilizando ferramentas open-source: NeqSim, DWSIM e Open FOAM, com foco em aplicações na indústria de óleo e gás, química e energia.
+- Etapas:
+  - M1 — Introdução ao NeqSim e Equilíbrio de Fases: NeqSim (Documentação); NeqSim (GitHub)
+  - M2 — Simulação de Processos com DWSIM: DWSIM (Site Oficial); DWSIM (Documentação)
+  - M3 — Dinâmica de Fluidos Computacional com OpenFOAM: OpenFOAM (Site Oficial); OpenFOAM (Documentação)
+  - M4 — Integração de Ferramentas e Estudo de Caso: MIT OCW (Simulação)
+  - M5 — Projeto Final: Simulação de Processo: Mentoria ABEQ
+
+### Micro-trilha: Sustentabilidade Aplicada à Indústria (TRL-MICRO-SKILL-006)
+- Área CNCT: Competências Transversais
+- Micro-trilha para técnicos que desejam compreender e aplic ar conceitos de sustentabilidade no ambiente industrial, com base no tripé ESG (am biental, social, governança), gestão de resíduos, eficiência energética, e indicad ores de sustentabilidade, combinando cursos da FM2S, EV.G, ABNT e ISO 14001.
+
+### Módulo: Içamento de Cargas Superdimensionadas (TRL-MOD-003)
+- Área CNCT: Movimentação de Cargas e Içamento
+- Módulo especializado para operações de içamento de cargas especiais: módulos offshore, equipamentos superdimensionados, estruturas pré-molda das, com foco em planejamento, cálculo, riscos e procedimentos de segurança.
+- Etapas:
+  - M1 — Planejamento de Içamento de Cargas Especiais: IPIRANGA (Manual de Içamento); Portos do Paraná (Guindastes)
+  - M2 — Cálculo de Centro de Gravidade e Ângulo de Eslinga: CSTT (Movimentação de Cargas)
+  - M3 — Equipamentos Especiais e Acessórios: ABER (Equipamentos de Elevação)
+  - M4 — Análise de Riscos e Procedimentos de Emergência: NR-11 (Transporte e Movimentação)
+  - M5 — Estudo de Caso: Içamento de Módulo Offshore: Petrobras (Engenharia Submarina)
+
+### Módulo: Otimização Energética de Sistemas Térmicos (TRL-MOD-002)
+- Área CNCT: Sistemas Térmicos e Geração de Vapor
+- Módulo avançado para otimização de sistemas térmicos: pinc h analysis, integração energética, recuperação de calor, cogeração, e redução de perdas em plantas industriais.
+- Etapas:
+  - M1 — Fundamentos de Eficiência Energética Térmica: EPE (Atlas de Eficiência Energética); IFES (Eficiência Energética Industrial)
+  - M2 — Pinch Analysis e Integração Energética: ABEQ (Publicações); UniSenai PR (Gerenciamento Térmico)
+  - M3 — Cogeração e Recuperação de Calor: Fupai (Geração de Vapor)
+  - M4 — Monitoramento e Otimização Operacional: SENAI Play (Eficiência Energética)
+  - M5 — Estudo de Caso: Otimização de Planta Industrial: Mentoria IFES / SENAI
+
+### Módulo: Perfuração HPHT e Águas Ultraprofundas (TRL-MOD-004)
+- Área CNCT: Operação e Manutenção Offshore
+- Módulo especializado em perfuração de poços em condições de alta pressão e alta temperatura (HPHT) e águas ultraprofundas, abrangendo controle de poço, gestão de risco de kick e equipamentos certificados pra ambiente extremo.
+- Etapas:
+  - M1 — Fundamentos de HPHT e Águas Ultraprofundas: SPE (Technical Papers); ANP (Banco de Dados de Poços)
+  - M2 — Fluidos de Perfuração e Equipamentos Especiais: IBP (Geologia e Perfuração)
+  - M3 — Geomecânica e Estabilidade de Poços: SPE (Geomecânica)
+  - M4 — Integridade de Poços em Condições Extremas: Petrobras (Publicações Técnicas)
+  - M5 — Estudo de Caso: Poço do Pré-sal: ANP (Relatórios de Poços)
+
+### Módulo: Regulação e Compliance para Não-Juristas (TRL-MOD-005)
+- Área CNCT: Gestão Pública e Regulação
+- Módulo introdutório para profissionais não-juristas sobre regulação setorial, compliance, licenciamento e transparência, com linguagem acess ível e casos práticos.
+- Etapas:
+  - M1 — O que é Regulação? Conceitos Básicos: Portal da Regulação; ENAP (Regulação)
+  - M2 — Principais Agências Reguladoras e suas Atuações: ANP (Legislação); ANEEL (PRODIST); ANTAQ (Legislação)
+  - M3 — Licenciamento Ambiental e Compliance: CONAMA 237/1997; IBAMA (Licenciamento)
+  - M4 — Transparência, Controle e Acesso à Informação: ENAP (Transparência)
+  - M5 — Estudo de Caso: Compliance em uma Empresa Regulada: Mentoria ENAP
+
+### Módulo: Regulação e Licenciamento de Eólica Offshore (TRL-MOD-001)
+- Área CNCT: Energias Renováveis e Sustentabilidade
+- Módulo especializado sobre o arcabouço regulatório, licenciamento ambiental, normas técnicas e desafios setoriais para implantação de parques eólicos offshore no Brasil, com base na Lei 15.097/2025, ABEEólica, GWO e Ministério de Minas e Energia.
+- Etapas:
+  - M1 — Marco Legal e Lei 15.097/2025: MME (Grupo Técnico Eólica Offshore); ABEEólica (Dados de Mercado)
+  - M2 — Licenciamento Ambiental e Processos no IBAMA: IBAMA (Licenciamento); ABEEólica (Projetos em Licenciamento)
+  - M3 — Normas Técnicas e Certificações GWO: ABEEólica + GWO (Guideline); DNV (Padrões Offshore)
+  - M4 — Demanda de Profissionais e Formação no Brasil: SENAI CTGAS-ER (Basic Training); FAETI SENAI-RN (Pós-graduação)
+  - M5 — Estudo de Caso: Implantação de Parque Eólico Offshore: ABEEólica (Projetos)
+
+### Módulo: Soldagem de Materiais Não Ferrosos (TRL-MOD-006)
+- Área CNCT: Soldagem, Caldeiraria e Integridade Estrutural
+- Módulo especializado em soldagem de alumínio e outras ligas não ferrosas, abrangendo particularidades do processo, prevenção de porosidade e qualificação conforme normas ASTM/ABNT.
+- Etapas:
+  - M1 — Fundamentos da Soldagem de Não Ferrosos: Labsolda/UFSC (Publicações); AWS D1.6 (Estruturas de Aço Inoxidável)
+  - M2 — Processos de Soldagem para Alumínio e Ligas: ESAB (Knowledge Hub); AWS (Soldagem de Alumínio)
+  - M3 — Soldagem de Cobre, Titânio e Ligas Especiais: ASME IX (Qualificação de Soldagem); SENAI (Soldagem Especial)
+  - M4 — Qualificação e Normas (AWS D1.6, ASME IX): AWS D1.6; ASME IX
+  - M5 — Estudo de Caso: Soldagem de Equipamento Offshore: ABIMAQ (Caldeiraria)
+
+### Programador de CLP / Automação (trl-02)
+- Área CNCT: #2 Automação Industrial
+- Do zero ao programador de CLP multi-marca. Ferramentas gratuitas dos fabricantes líderes.
+- Etapas:
+  - Nivelamento — Khan Academy — lógica e matemática
+  - Acesso Social — WEG CTC + Embraer Social Tech
+  - CLP Siemens — TIA Portal Trial 21 dias + Xcelerator IIoT
+  - CLP Multi-marca — CODESYS IEC 61131-3 + Rockwell Allen-Bradley
+  - Sensores e IoT — IFM Learning Center PT + Cisco Netacad PT
+
+### Segurança do Trabalho Industrial (trl-06)
+- Área CNCT: #25 Segurança do Trabalho
+- Do básico de NRs ao PSM avançado — cobre NR-10, NR-13, HAZOP e offshore.
+- Etapas:
+  - NRs Básicas (PT) — Fundacentro + EV.GOV.BR — gratuito, certificado
+  - Acesso Social — Petrobras Autonomia — jovens em vulnerabilidade
+  - Agentes Químicos — NIOSH Pocket Guide — 677 agentes (sem cadastro)
+  - Segurança de Processo — AIChE CCPS — HAZOP, LOPA, PSM, MOC
+  - Offshore e Eólica — GWO Standards + SENAI-RN Eólica Offshore
+
+### Soldagem Profissional (trl-03)
+- Área CNCT: #22 Soldagem
+- Qualificação completa em soldagem: do básico ao offshore e certificação por norma.
+- Etapas:
+  - Acesso Social — Samarco + ArcelorMittal — presencial em comunidades
+  - Fundamentos — Lincoln Electric (sem cadastro) + Miller Welding University
+  - Processos Avançados — ESAB University — GMAW, FCAW, SAW, tubulações API
+  - Inspeção e Normas — AWS Resources + TWI Knowledge Base (sem cadastro)
+
+### Sub-trilha: Análise de Custos e Viabilidade de Projetos (TRL-SUB-007)
+- Área CNCT: Gestão de Vendas e Comércio / Gestão Imobiliária
+- Sub-trilha para técnicos que desejam realizar análise de custos, viabilidade econômica e engenharia financeira de projetos industriais, imobiliários e comerciais, utilizando conceitos de engenharia econômica, fluxo de caixa, VPL, TIRe payback.
+- Etapas:
+  - M1 — Fundamentos de Engenharia Econômica: ENAP (Finanças Públicas); SENAI (Matemática Financeira)
+  - M2 — Fluxo de Caixa e Indicadores de Viabilidade (VPL, TIR, Payback): BNDES (Publicações); SEBRAE (Viabilidade)
+  - M3 — Análise de Custos: Diretos, Indiretos e Imobilizados: SENAI (Gestão de Custos); ABIMAQ (Gestão Industrial)
+  - M4 — Análise de Risco e Incerteza em Projetos: ENAP (Gestão de Riscos); SEBRAE (Planejamento Financeiro)
+  - M5 — Projeto Final: Análise de Viabilidade de Projeto: Mentoria SEBRAE / SENAI
+
+### Sub-trilha: CLP Avançado — Programação Estruturada, ST e SFC (TRL-SUB-001)
+- Área CNCT: Automação e Controle de Processos
+- Sub-trilha avançada para técnicos que desejam dominar linguagens de programação estruturada (ST), Sequential Function Chart (SFC) e boas práticas de engenharia de software para CLPs, com base em normas IEC 61131-3, manuais de fabricantes (Siemens, Rockwell, Schneider) e estudos de caso indus
+- Etapas:
+  - M1 — Revisão de IEC 61131-3 e Estruturas de Dados: ISA (IEC 61131-3 Standards); Siemens (TIA Portal Programming Guidelines)
+  - M2 — Programação Estruturada em ST (Structured Text): Rockwell Automation (ST Programming Manual); Schneider Electric (EcoStruxure ST Guide)
+  - M3 — Sequential Function Chart (SFC) e Máquinas de Estado: Siemens (SFC Programming Guide); ISA (Batch Control (ISA-88))
+  - M4 — Boas Práticas e Depuração Avançada: SENAI Play (CLP Avançado)
+  - M5 — Projeto Final: Máquina de Estado para Processo Industrial: Mentoria SENAI
+
+### Sub-trilha: Controle Estatístico de Processos (CEP) (TRL-SUB-005)
+- Área CNCT: Metrologia e Garantia da Qualidade / Processos Químicos
+- Sub-trilha para técnicos que desejam aplicar técnicas de Controle Estatístico de Processos (CEP) na indústria, incluindo cartas de controle (Xbar-R, Xbar-S, p, np, c,u), índices de capacidade (Cp, Cpk, Pp, Ppk), e análise de sistemas de medição (MSA).
+- Etapas:
+  - M1 — Fundamentos de Estatística Aplicada: SENAI Play (Estatística Básica); MIT OCW (Estatística)
+  - M2 — Cartas de Controle para Variáveis (Xbar-R, Xbar-S): ABNT NBR ISO 8258 (Cartas de Controle); SENAI (Controle Estatístico)
+  - M3 — Cartas de Controle para Atributos (p, np, c, u): ABNT NBR ISO 8258 (Atributos); INMETRO (Metrologia)
+  - M4 — Capacidade de Processo (Cp, Cpk, Pp, Ppk): ABNT NBR ISO 21747 (Capabilidade); SENAI (Qualidade)
+  - M5 — Projeto Final: Implementação de CEP em Processo: Mentoria SENAI / INMETRO
+
+### Sub-trilha: Gêmeos Digitais — Implementação Prática (TRL-SUB-006)
+- Área CNCT: Sistemas Digitais e Automação
+- Sub-trilha para técnicos que desejam implementar gêmeos digitais em ambientes industriais, utilizando ferramentas open-source (Industrial Digital Twin Platform, NeqSim, Blender) e integrando dados de IoT, simulação e visualização 3D.
+- Etapas:
+  - M1 — Fundamentos de Gêmeos Digitais e Arquitetura: Industrial Digital Twin Platform; SENAI (Gêmeos Digitais)
+  - M2 — Modelagem 3D e Visualização (Blender): Blender (Documentação); Blender (Tutoriais)
+  - M3 — Simulação e Integração de Dados (NeqSim, OPC-UA): NeqSim (Documentação); OPC-UA (Foundation)
+  - M4 — Manutenção Preditiva e Análise de Dados: Dynamox (Manutenção Preditiva); SENAI (Análise de Dados)
+  - M5 — Projeto Final: Gêmeo Digital de Equipamento: Mentoria SENAI
+
+### Sub-trilha: NRs Específicas — NR-38 e NR-12 (TRL-SUB-008)
+- Área CNCT: Segurança e Saúde no Trabalho
+- Sub-trilha para técnicos que desejam aprofundar conhecimentos em duas normas regulamentadoras críticas: NR-37 (Segurança e Saúde em Plataformas de Petróleo) e NR-12 (Segurança no Trabalho em Máquinas e Equipamentos).
+- Etapas:
+  - M1 — Fundamentos e Escopo da NR-38 (Petróleo e Gás)
+  - M2 — Requisitos de Gestão da NR-38 (GRO, GSI, PGR)
+  - M3 — Apresentação de Resultados e Comunicação Oral
+  - M4 — NR-12: **Trilha 4**Distâncias de Segurança (Metodologias Ágeis) e Circuitos de Comando
+  - M5 — Projeto Final: Plano de Conformidade NR-38 ou NR-12
+
+### Sub-trilha: Polímeros e Plásticos — Propriedades e Processamento (TRL-SUB-004)
+- Área CNCT: Processos Químicos e Petroquímicos
+- Sub-trilha para técnicos que desejam compreender a química de polímeros, propriedades de plásticos e processos de transformação (extrusão, injeção, sopro, termoformagem), com base em normas ASTM, ABNT e boas práticas de pro dução.
+- Etapas:
+  - M1 — Fundamentos de Química de Polímeros: ABIQUIM (Publicações Técnicas); SENAI (Polímeros)
+  - M2 — Propriedades Mecânicas, Térmicas e Reológicas: ASTM (Standard Test Methods); ABNT (Normas de Plásticos)
+  - M3 — Processos de Transformação (Extrusão, Injeção, Sopro, Termoformage m): SENAI (Processamento de Plásticos); IFSUL (Engenharia de Plásticos)
+  - M4 — Aditivos, Compostos e Reciclagem: ABIQUIM (Reciclagem); SENAI (Sustentabilidade)
+  - M5 — Projeto Final: Processamento de Polímero: Mentoria ABIQUIM / SENAI
+
+### Sub-trilha: Redes Industriais — Profinet, Ethernet/IP e Segurança (TRL-SUB-002)
+- Área CNCT: Automação e Controle de Processos
+- Sub-trilha para técnicos que desejam projetar, configurar e manter redes industriais baseadas em Profinet e Ethernet/IP, com foco em arquitetura, topologias, diagnóstico e cibersegurança (IEC 62443).
+- Etapas:
+  - M1 — Fundamentos de Redes Industriais: PI (Profinet Technology Guide); ODVA (Ethernet/IP Technology)
+  - M2 — Projetos de Rede: Topologias, Equipamentos e Cabeamento: Siemens (Industrial Networks Guide); Rockwell Automation (Ethernet/IP Design)
+  - M3 — Configuração e Diagnóstico de Redes: Siemens (PRONETA Software); Wireshark (Captura de Pacotes)
+  - M4 — Cibersegurança Industrial para Redes (IEC 62443): IEC 62443 Series; SENAI (Cibersegurança Industrial)
+  - M5 — Projeto Final: Rede Industrial para Planta de Processo: Mentoria SENAI / ISA
+
+### Sub-trilha: Segurança Funcional (SIL) — IEC 61511 e SIS (TRL-SUB-003)
+- Área CNCT: Automação e Controle de Processos / Segurança Industrial
+- Sub-trilha para técnicos que desejam projetar e validar si stemas instrumentados de segurança (SIS) com base na IEC 61511, incluindo análise de risco, definição de SIL, especificação de SIFs, testes e manutenção.
+- Etapas:
+  - M1 — Fundamentos de Segurança Funcional e IEC 61508/61511: IEC 61511 (Functional Safety); CCPS (Guidelines for Safe Design)
+  - M2 — Análise de Risco e Definição de SIL: CCPS (LOPA Guidelines); SENAI Play (Análise de Risco)
+  - M3 — Projeto de SIS e SIF: Siemens (Safety Integrated); Emerson (DeltaV SIS)
+  - M4 — Testes, Manutenção e Verificação de SIL: IEC 61511 (Maintenance Guidelines); SENAI (Manutenção de SIS)
+  - M5 — Projeto Final: SIS para Processo Industrial: Mentoria CCPS / SENAI
+
+### Técnico em Mecatrônica - Formação Base (piloto) (trl-107)
+- Área CNCT: —
+- Trilha piloto construída a partir dos cursos REALMENTE vinculados ao perfil CNCT de Mecatrônica (profile_id=1, 354 fontes). Nota de limitação: a maioria dessas 354 fontes são programas institucionais amplos (ex. "Academia Braskem", "900+ cursos abertos"), nao cursos tematicos especificos -- temas assumidos originalmente (metrologia, usinagem, desenho tecnico, hidraulica, pneumatica, NR-12, NR-10) NAO tem nenhuma fonte correspondente neste perfil. Esta trilha piloto cobre so os 4 temas com correspondencia real e especifica encontrada.
+- Nota de curadoria: Piloto v1 -- cobertura parcial, pendente de curadoria para incorporar ou excluir os ~340 programas institucionais remanescentes.
+- Etapas:
+  -  — unica fonte real encontrada para o tema CLP/simulacao
+  -  — unica fonte real para automacao industrial de fabricante
+  -  — fonte generalista (USP e-Aulas/Coursera), nao especifica de mecatronica
+  -  — unica fonte real de soldagem no perfil
+
+### Trilha do Profissional em Açúcar e Álcool (TRL-CNCT-037)
+- Área CNCT: Tecnologia Sucroenergética
+- Capacita o egresso para atuar na produção de açúcar, etanol, bioenergia e derivados da cana-de-açúcar, abrangendo processos industriais, controle de qualidade, gestão ambiental, e novas tecnologias (bioeletricidade, biogás, biofertilizantes), com base em boas práticas do setor sucroenergéti
+- Etapas:
+  - M1 — Fundamentos da Produção Sucroenergética: SENAI (Açúcar e Álcool); MAPA (Cana-de-Açúcar)
+  - M2 — Processos de Produção de Açúcar: SENAI (Açúcar); IFs (Tecnologia Sucroenergética)
+  - M3 — Processos de Produção de Etanol: SENAI (Etanol); MAPA (Biocombustíveis)
+  - M4 — Bioeletricidade, Biogás e Sustentabilidade: EV.G (Bioenergia); SENAI (Sustentabilidade)
+  - M5 — Projeto Final: Plano de Produção Sucroenergético: Mentoria SENAI / MAPA
+
+### Trilha do Profissional em Administração (TRL-CNCT-004)
+- Área CNCT: Administração e Gestão Empresarial
+- Capacita o egresso para atuar na gestão administrativa de empresas, com competências em planejamento estratégico, finanças, marketing, gestão de pessoas, logística, e empreendedorismo, alinhado às boas práticas de governan ça e inovação.
+- Etapas:
+  - M1 — Fundamentos de Administração: ENAP (Administração); EV.G (Gestão Empresarial)
+  - M2 — Planejamento Estratégico e Empreendedorismo: SENAI (Gestão); SEBRAE (Planejamento)
+  - M3 — Gestão Financeira e Contábil: EV.G (Finanças); SENAI (Matemática Financeira)
+  - M4 — Gestão de Pessoas e Marketing: SENAI (Gestão de Pessoas); Google Grow (Marketing)
+  - M5 — Projeto Final: Plano de Negócios: Mentoria SEBRAE / SENAI (Mentoria Sebrae / SENAI)
+
+### Trilha do Profissional em Administração (EAD) (TRL-CNCT-030)
+- Área CNCT: Administração e Gestão Empresarial
+- Capacita o egresso para atuar na gestão administrativa de empresas, com competências em planejamento estratégico, finanças, marketing, gestã o de pessoas, logística, e empreendedorismo, alinhado às boas práticas de governan ça e inovação.
+- Etapas:
+  - M1 — Fundamentos de Administração: IFSP (Administração (EAD)); SENAI (Administração)
+  - M2 — Planejamento Estratégico e Empreendedorismo: SENAI (Gestão); SEBRAE (Planejamento)
+  - M3 — Gestão Financeira e Contábil: EV.G (Finanças); SENAI (Matemática Financeira)
+  - M4 — Gestão de Pessoas e Marketing: SENAI (Gestão de Pessoas); Google Grow (Marketing)
+  - M5 — Projeto Final: Plano de Negócios: Mentoria SEBRAE / SENAI (Mentoria Sebrae / SENAI)
+
+### Trilha do Profissional em Administração Condominial (TRL-CON-002)
+- Área CNCT: Gestão e Negócios
+- Capacita para organizar e executar atividades de gestã o condominial, incluindo administração de recursos humanos, financeiros, contratos de prestação de serviços e manutenção predial.
+
+### Trilha do Profissional em Agricultura (TRL-CNCT-011)
+- Área CNCT: Agricultura e Produção Vegetal
+- Capacita o egresso para atuar na produção agrícola, manejo de culturas, gestão de propriedades rurais, mecanização agrícola, irrigação, fertilidade do solo, e controle de pragas, com base em práticas sustentáveis e tecnologias agropecuárias.
+- Etapas:
+  - M1 — Fundamentos de Agricultura e Solos: SENAI (Agricultura); EMATER (Solos)
+  - M2 — Manejo de Culturas e Produção Vegetal: SENAI (Produção Vegetal); IFs (Agricultura)
+  - M3 — Mecanização e Irrigação: SENAI (Mecanização); Schulz (Equipamentos)
+  - M4 — Controle de Pragas e Sustentabilidade: EV.G (Sustentabilidade); EMATER (MIP)
+  - M5 — Projeto Final: Plano de Manejo Agrícola: Mentoria SENAI / EMATER
+
+### Trilha do Profissional em Agroindústria (TRL-CNCT-012)
+- Área CNCT: Agroindústria e Processamento de Alimentos
+- Capacita o egresso para atuar no processamento de produtos agropecuários, controle de qualidade, boas práticas de fabricação (BPF), segurança de alimentos (APPCC), e gestão de agroindústrias, com base na legislação sanitária (RDC 216, MAPA) e normas técnicas.
+- Etapas:
+  - M1 — Fundamentos de Agroindústria e Matérias-Primas: SENAI (Agroindústria); IFs (Agroindústria)
+  - M2 — Processamento de Produtos Agrícolas: SENAI (Processamento); MAPA (Boas Práticas)
+  - M3 — Controle de Qualidade e Segurança de Alimentos: ANVISA (RDC 216); SENAI (Segurança Alimentar)
+  - M4 — Gestão de Agroindústria e Empreendedorismo: SENAI (Gestão); SEBRAE (Agroindústria)
+  - M5 — Projeto Final: Plano de Agroindústria: Mentoria SENAI / SEBRAE (Mentoria SENAI / Sebrae)
+
+### Trilha do Profissional em Alimentos (TRL-CNCT-020)
+- Área CNCT: Tecnologia de Alimentos
+- Capacita o egresso para atuar na produção, processamento, controle de qualidade e segurança de alimentos, abrangendo tecnologia de cereais, carnes, laticínios, frutas, hortaliças, e bebidas, com base em BPF, APPCC, RDC 21 6, e legislação do MAPA e ANVISA.
+- Etapas:
+  - M1 — Fundamentos de Tecnologia de Alimentos: SENAI (Alimentos); IFs (Tecnologia de Alimentos)
+  - M2 — Processamento e Conservação de Alimentos: SENAI (Processamento); MAPA (Boas Práticas)
+  - M3 — Controle de Qualidade e Segurança Alimentar: ANVISA (RDC 216); SENAI (Segurança Alimentar)
+  - M4 — Legislação Alimentar e Rotulagem: ANVISA (Legislação); MAPA (Registro)
+  - M5 — Projeto Final: Plano de Produção e Controle de Qualidade: Mentoria SENAI / SEBRAE (Mentoria SENAI / Sebrae)
+
+### Trilha do Profissional em Aquicultura (TRL-CNCT-025)
+- Área CNCT: Aquicultura
+- Capacita o egresso para atuar na produção de organismos aq uáticos (peixes, crustáceos, moluscos, algas) em sistemas de cultivo, com competên cias em reprodução, nutrição, sanidade, manejo de viveiros, e qualidade da água, i ntegrando sustentabilidade e boas práticas aquícolas.
+- Etapas:
+  - M1 — Fundamentos de Aquicultura e Biologia Aquática: SENAI (Aquicultura); IFs (Aquicultura)
+  - M2 — Sistemas de Cultivo e Manejo: SENAI (Sistemas de Cultivo); MAPA (Aquicultura)
+  - M3 — Reprodução, Nutrição e Sanidade: SENAI (Nutrição e Sanidade); IFs (Aquicultura)
+  - M4 — Gestão da Qualidade da Água e Sustentabilidade: SENAI (Qualidade da Água); EV.G (Sustentabilidade)
+  - M5 — Projeto Final: Plano de Produção Aquícola: Mentoria SENAI / MAPA
+
+### Trilha do Profissional em Automação Industrial (TRL-AUT-014)
+- Área CNCT: Automação e Controle de Processos
+- Capacita o egresso para projetar, operar e manter sistemas automatizados, integrando instrumentação, controle, redes industriais e segurança funcional, com base em padrões ISA, IEC e boas práticas de engenharia.
+- Etapas:
+  - M1 — Fundamentos de Instrumentação e Controle: ISA (ANSI/ISA-5.1); Endress+Hauser Academy
+  - M2 — Controladores Lógicos e Sistemas Supervisórios: Siemens (PCS 7 Engineering Guide); Emerson (Education & Training)
+  - M3 — Redes Industriais e Comunicação: ISA (IEC 62443 Series); SENAI (Redes Industriais)
+  - M4 — Segurança Funcional e Cibersegurança: IEC (Functional Safety); CCPS (Guidelines for Hazard Evaluation)
+  - M5 — Projeto Final: Sistema Automatizado: Mentoria SENAI / ISA
+
+### Trilha do Profissional em Bebidas (TRL-CNCT-042)
+- Área CNCT: Tecnologia de Bebidas
+- Capacita o egresso para atuar na produção de bebidas fermentadas (cerveja, vinho, sidra), destiladas (cachaça, whisky, vodca) e não alcoólicas (refrigerantes, sucos, águas), com competências em tecnologia de processamento, controle de qualidade, segurança alimentar (BPF, APPCC), e legislação do
+- Etapas:
+  - M1 — Fundamentos de Tecnologia de Bebidas: IFG (Especialização em Tecnologia de Bebidas); SENAI (Bebidas)
+  - M2 — Processamento de Bebidas Fermentadas e Destiladas: SENAI (Cerveja); EMBRAPA (Bebidas)
+  - M3 — Bebidas Não Alcoólicas (Refrigerantes, Sucos, Águas): SENAI (Refrigerantes); ANVISA (Águas)
+  - M4 — Controle de Qualidade e Legislação: MAPA (Bebidas); ANVISA (RDC 216)
+  - M5 — Projeto Final: Plano de Produção de Bebidas: Mentoria SENAI / IFG
+
+### Trilha do Profissional em Biotecnologia (TRL-CNCT-026)
+- Área CNCT: Biotecnologia Industrial
+- Capacita o egresso para atuar em processos biotecnológicos industriais, incluindo fermentação, biocatálise, produção de biocombustíveis, fármacos, alimentos e bioremediação, com base em boas práticas de laboratório (BPF), b iossegurança e normas regulatórias (ANVISA, MAPA).
+- Etapas:
+  - M1 — Fundamentos de Biotecnologia e Microbiologia Industrial: IFB (Técnico em Biotecnologia (EAD)); EV.G (Biossegurança)
+  - M2 — Fermentação e Bioprocessos: SENAI (Biotecnologia); IFs (Bioprocessos)
+  - M3 — Biocombustíveis e Química Verde: MAPA (Biocombustíveis); SENAI (Biocombustíveis)
+  - M4 — Biossegurança e Boas Práticas de Laboratório: EV.G (Biossegurança); Fiocruz (Biossegurança)
+  - M5 — Projeto Final: Plano de Bioprocesso Industrial: Mentoria SENAI / IFB
+
+### Trilha do Profissional em Carnes e Derivados (TRL-CNCT-041)
+- Área CNCT: Tecnologia de Carnes
+- Capacita o egresso para atuar no processamento de carnes e embutidos, abrangendo abate, cura, defumação, controle de qualidade e segurança de alimentos (APPCC).
+- Etapas:
+  - M1 — Fundamentos de Tecnologia de Carnes: UP Cursos (Tecnologia de Carnes); Aprenda Mais (Inspeção Sanitária)
+  - M2 — Abate, Desossa e Processamento: SENAI (Carnes); MAPA (Inspeção Federal)
+  - M3 — Controle de Qualidade e Segurança Alimentar: ANVISA (RDC 216); MAPA (APPCC para Carnes)
+  - M4 — Legislação e Registro de Produtos Cárneos: MAPA (RIISPOA); ANVISA (Rotulagem)
+  - M5 — Projeto Final: Plano de Produção de Carnes: Mentoria MAPA / SENAI
+
+### Trilha do Profissional em Comércio e Vendas (TRL-COM-001)
+- Área CNCT: Gestão e Negócios
+- Capacita o egresso para atuar na comercialização de be ns e serviços, controle de estoque, precificação, marketing e relacionamento com c lientes, com forte base em gestão e ferramentas digitais.
+
+### Trilha do Profissional em Comércio Exterior (TRL-CNCT-035)
+- Área CNCT: Comércio Exterior e Logística Internacional
+- Capacita o egresso para atuar em operações de importação e exportação, com competências em legislação aduaneira, Incoterms, financiamento internacional, elaboração de documentos e gestão de riscos cambiais, com base em normas da Receita Federal, MDIC e boas práticas de comércio internaciona
+- Etapas:
+  - M1 — Fundamentos de Comércio Exterior e Legislação Aduaneira: ABRACOMEX (Cursos Livres); EV.G (Comércio Exterior)
+  - M2 — Incoterms, Documentação e Logística Internacional: ABRACOMEX (Documentação); SENAI (Logística)
+  - M3 — Financiamento e Câmbio: Banco Central (Câmbio); EV.G (Finanças)
+  - M4 — Regimes Aduaneiros Especiais e Drawback: Receita Federal (Regimes Aduaneiros); ABRACOMEX (Drawback)
+  - M5 — Projeto Final: Plano de Exportação/Importação: Mentoria ABRACOMEX / SENAI
+
+### Trilha do Profissional em Completação e Intervenção de Poços (TRL-CIP-028)
+- Área CNCT: Completação e Intervenção de Poços
+- Capacita o egresso para atuar na completação e intervenção de poços de petróleo e gás, abrangendo projeto de completação, equipamentos de cabeça de poço, árvore de natal, workover, snubbing, coiled tubing e hydraulic workov er, com foco em segurança operacional, integridade de poços e boas pr
+- Etapas:
+  - M1 — Fundamentos de Completação de Poços: Well Intervention Association (WIA); SENAI (Perfuração e Completação); UniPetro (Petrobras)
+  - M2 — Equipamentos de Cabeça de Poço e Árvore de Natal: ABPIP (Publicações Técnicas); IWCF (Learning Resources); UniPetro (Petrobras)
+  - M3 — Técnicas de Intervenção em Poços (Workover, Snubbing, Coiled Tubin g): Well Intervention Association (WIA); IWCF (Learning Resources); SENAI (Perfuração e Completação)
+  - M4 — Integridade de Poços e Controle de Poços: IWCF (Learning Resources); Well Intervention Association (WIA); ABPIP (Publicações Técnicas)
+  - M5 — Projeto Final: Plano de Completação e Intervenção: UniPetro (Petrobras); Mentoria SENAI / ABPIP
+
+### Trilha do Profissional em Contabilidade (TRL-CNCT-005)
+- Área CNCT: Contabilidade e Gestão Financeira
+- Capacita o egresso para atuar nos processos contábeis, escrituração fiscal, apuração de tributos, elaboração de demonstrações financeiras, e análise de custos, com base nas normas brasileiras de contabilidade (NBC) e legislação tributária.
+- Etapas:
+  - M1 — Fundamentos de Contabilidade: SENAI (Contabilidade Básica); EV.G (Gestão Financeira)
+  - M2 — Demonstrações Financeiras e Análise: SENAI (Demonstrações Financeiras); SEBRAE (Análise Financeira)
+  - M3 — Tributação e Obrigações Fiscais: EV.G (Tributação); Portal da Regulação
+  - M4 — Contabilidade de Custos e Gerencial: SENAI (Custos); SEBRAE (Gestão de Custos)
+  - M5 — Projeto Final: Plano Contábil e Demonstrativos: Mentoria SENAI / SEBRAE (Mentoria SENAI / Sebrae)
+
+### Trilha do Profissional em Cooperativismo e Associativismo (TRL-COO-003)
+- Área CNCT: Gestão e Negócios
+- Capacita para atuar na governança, gestão participativ a e sustentabilidade de cooperativas e associações, com foco em modelos de negócio s colaborativos e marcos legais específicos (Lei 5.764/71).
+
+### Trilha do Profissional em Design de Calçados (TRL-DCAL-009)
+- Área CNCT: Produção Cultural e Design
+- Capacita o egresso para atuar no desenvolvimento de ca lçados, desde a pesquisa de tendências e criação de coleções até a modelagem, prot otipagem e acompanhamento da produção industrial, com foco em inovação, materiais e sustentabilidade.
+
+### Trilha do Profissional em Design de Embalagens (TRL-CNCT-043)
+- Área CNCT: Design de Embalagens
+- Capacita o egresso para atuar no design e desenvolvimento de embalagens para produtos industriais, alimentícios, farmacêuticos e cosméticos, com competências em materiais, estruturas, impressão, sustentabilidade, e legislação (rotulagem, RDC 429/430), integrando estética, funcionalidade e viabil
+- Etapas:
+  - M1 — Fundamentos de Design de Embalagens: SENAC (Design de Embalagens); ABRE (Associação Brasileira de Embalagem)
+  - M2 — Estruturas e Prototipagem de Embalagens: SENAI (Embalagens); Blender (Modelagem 3D)
+  - M3 — Design Gráfico e Rotulagem: ANVISA (Rotulagem); SENAI (Design Gráfico)
+  - M4 — Sustentabilidade e Inovação em Embalagens: ABRE (Sustentabilidade); EV.G (Sustentabilidade)
+  - M5 — Projeto Final: Design de Embalagem: Mentoria ABRE / SENAI
+
+### Trilha do Profissional em Design de Interiores (TRL-CNCT-023)
+- Área CNCT: Design de Interiores
+- Capacita o egresso para atuar no projeto de ambientes resi denciais e comerciais, com competências em planejamento espacial, ergonomia, confo rto térmico e acústico, iluminação, materiais, mobiliário, e acessibilidade, integ rando estética, funcionalidade e sustentabilidade.
+- Etapas:
+  - M1 — Fundamentos de Design de Interiores: MIT OCW (Arquitetura e Design); SENAI (Design de Interiores)
+  - M2 — Desenho Técnico e Modelagem 3D: SENAI (Desenho Técnico); Blender (Modelagem)
+  - M3 — Materiais, Acabamentos e Mobiliário: SENAI (Materiais); ABIMAQ (Equipamentos)
+  - M4 — Sustentabilidade e Acessibilidade: EV.G (Sustentabilidade); ABNT NBR 9050
+  - M5 — Projeto Final: Projeto de Interiores: Mentoria SENAI / CREA
+
+### Trilha do Profissional em Design de Joias e Ourivesaria (TRL-DJOI-010)
+- Área CNCT: Produção Cultural e Design
+- Capacita o egresso para atuar no design de joias, ouri vesaria e gemologia, desde a concepção criativa e desenho técnico até a confecção em metais preciosos, lapidação de gemas e gestão de coleções, integrando tradição e inovação tecnológica.
+
+### Trilha do Profissional em Design de Móveis (TRL-DMOV-011)
+- Área CNCT: Produção Cultural e Design
+- Capacita o egresso para atuar no design de móveis, des de a pesquisa de tendências e projeto conceitual até o desenvolvimento de modelage m 3D, seleção de materiais e especificação de processos produtivos, integrando sus tentabilidade e novas tecnologias.
+
+### Trilha do Profissional em Design Gráfico (TRL-CNCT-022)
+- Área CNCT: Design Gráfico
+- Capacita o egresso para atuar na criação de peças gráfica s, identidade visual, diagramação, ilustração, design editorial, e mídias digitai s, com domínio de ferramentas como Adobe Photoshop, Illustrator, InDesign, e princ ípios de design, tipografia, cores e composição.
+- Etapas:
+  - M1 — Fundamentos do Design e Comunicação Visual: MIT OCW (Design); Blender (Design)
+  - M2 — Ferramentas e Softwares (Photoshop, Illustrator, InDesign): SENAI (Design Gráfico); IFs (Design)
+  - M3 — Identidade Visual e Branding: Google Grow (Branding); SENAI (Identidade Visual)
+  - M4 — Design Editorial e Mídias Digitais: SENAI (Design Digital); Eu Capacito (UX)
+  - M5 — Projeto Final: Criação de Peças Gráficas: Mentoria SENAI / IFs
+
+### Trilha do Profissional em Design Gráfico e Produção Cultural — Ferramentas Livres (TRL-CNCT-DG-001)
+- Área CNCT: —
+- Capacitação para atuação em design gráfico, produção cultural e mídias digitais, abrangendo softwares de edição, modelagem 3D (Blender) e fundamentos visuais, com base em cursos gratuitos do SENAI EaD, IFs e comunidades open-source.
+- Etapas:
+  - M1 — Fundamentos de Design Gráfico e Produção Cultural: IFs (Design Gráfico); SENAI EAD (Design Gráfico)
+  - M2 — Softwares de Edição Gráfica Livres: SENAI EAD (Edição de Imagem e Ilustração Vetorial)
+  - M3 — Modelagem e Animação 3D com Blender: Blender (Modelagem 3D)
+  - M4 — Mídias Digitais e Publicação para Web e Redes Sociais: IFs (Mídias Digitais)
+  - M5 — Projeto Final: Portfólio de Produção Gráfica e Audiovisual: SENAI EAD (Produção Gráfica)
+
+### Trilha do Profissional em Edificações (TRL-CNCT-029)
+- Área CNCT: Construção Civil e Edificações
+- Capacita o egresso para atuar em projetos, orçamentos, exe cução e gerenciamento de obras de edificações, incluindo estruturas de concreto, a lvenaria, instalações elétricas, hidrossanitárias e acabamentos, com base nas norm as ABNT NBR 9050, 9077, 15575, e legislação municipal.
+- Etapas:
+  - M1 — Fundamentos de Construção Civil e Desenho Técnico: SENAI (Edificações (EAD)); Cruzeiro do Sul (Edificações); CREA-SP (Capacita)
+  - M2 — Estruturas e Instalações: SENAI (Estruturas); ABNT NBR 9050
+  - M3 — Orçamento, Planejamento e Gestão de Obras: SENAI (Orçamento); SEBRAE (Gestão de Obras)
+  - M4 — Sustentabilidade e Acessibilidade em Edificações: EV.G (Sustentabilidade); ABNT (Acessibilidade)
+  - M5 — Projeto Final: Projeto de Edificação: Mentoria SENAI / CREA-SP
+
+### Trilha do Profissional em Eletrônica (TRL-CNCT-002)
+- Área CNCT: Eletrônica e Sistemas Embarcados
+- Capacita o egresso para atuar em projetos, montagem, manutenção e programação de circuitos eletrônicos, sistemas embarcados, instrumentação eletrônica, e automação de baixa potência, com base em normas e práticas da indústria.
+- Etapas:
+  - M1 — Fundamentos de Eletrônica Analógica: SENAI (Eletrônica Analógica); IFs (Eletrônica)
+  - M2 — Eletrônica Digital e Microcontroladores: Arduino (Documentação); SENAI (Microcontroladores)
+  - M3 — Instrumentação Eletrônica e Sensores: Endress+Hauser (Academy); SENAI (Instrumentação)
+  - M4 — Comunicação e Redes Eletrônicas: MIT OCW (Comunicação de Dados); SENAI (Redes Industriais)
+  - M5 — Projeto Final: Sistema Eletrônico Embarcado: Mentoria SENAI / IFs
+
+### Trilha do Profissional em Eletrotécnica (TRL-CNCT-001)
+- Área CNCT: Eletrotécnica e Sistemas Elétricos
+- Capacita o egresso para atuar em projetos, instalação, ope ração e manutenção de sistemas elétricos industriais, incluindo motores, transform adores, painéis de comando, subestações, proteção e controle, com base em normas N R-10, NR-12, e práticas de segurança.
+- Etapas:
+  - M1 — Fundamentos de Eletrotécnica e Segurança (NR-10): SENAI (Eletrotécnica); EV.G (Segurança em Eletricidade)
+  - M2 — Motores e Transformadores Elétricos: SENAI (Máquinas Elétricas); IFs (Eletrotécnica)
+  - M3 — Painéis de Comando e Dispositivos de Proteção: SENAI (Painéis Elétricos); WEG (Manuais Técnicos)
+  - M4 — Subestações e Sistemas de Distribuição: SENAI (Subestações); ABNT NBR 5410
+  - M5 — Projeto Final: Sistema Elétrico Industrial: Mentoria SENAI / CREA-SP
+
+### Trilha do Profissional em Estradas (TRL-CNCT-018)
+- Área CNCT: Estradas e Rodovias
+- Capacita o egresso para atuar em projetos, construção, manutenção e gestão de rodovias, estradas e vias urbanas, com competências em topografia, pavimentação, drenagem, terraplenagem, e sinalização, com base nas normas DNIT, ABNT e legislação de trânsito.
+- Etapas:
+  - M1 — Fundamentos de Estradas e Topografia: SENAI (Estradas); DNIT (Normas)
+  - M2 — Terraplenagem e Drenagem: SENAI (Terraplenagem); DNIT (Drenagem)
+  - M3 — Pavimentação e Materiais: SENAI (Pavimentação); ABNT (Pavimentos)
+  - M4 — Manutenção e Gestão de Estradas: SENAI (Manutenção Rodoviária); EV.G (Gestão)
+  - M5 — Projeto Final: Projeto de Estrada: Mentoria SENAI / DNIT
+
+### Trilha do Profissional em Finanças (TRL-CNCT-007)
+- Área CNCT: Gestão Financeira e Análise de Investimentos
+- Capacita o egresso para atuar na gestão financeira de empresas, análise de investimentos, controle orçamentário, fluxo de caixa, análise de riscos, e planejamento financeiro, com base em ferramentas de modelagem e indicadores de desempenho.
+- Etapas:
+  - M1 — Fundamentos de Finanças e Matemática Financeira: SENAI (Matemática Financeira); EV.G (Finanças)
+  - M2 — Análise de Investimentos e Viabilidade: SENAI (Finanças Corporativas); SEBRAE (Viabilidade)
+  - M3 — Gestão de Fluxo de Caixa e Capital de Giro: SENAI (Fluxo de Caixa); EV.G (Gestão Financeira)
+  - M4 — Orçamento Empresarial e Controle de Custos: SENAI (Orçamento); SEBRAE (Gestão Financeira)
+  - M5 — Projeto Final: Plano Financeiro Empresarial: Mentoria SENAI / SEBRAE (Mentoria SENAI / Sebrae)
+
+### Trilha do Profissional em Geodésia e Cartografia (TRL-CNCT-017)
+- Área CNCT: Geodésia e Cartografia
+- Capacita o egresso para atuar no levantamento geodésico, e laboração de mapas, cartas, bases cartográficas, geoprocessamento, georreferenciam ento,e sistemas de informação geográfica (SIG), com base em normas ABNT NBR 1313 3, IBGE, e tecnologias de posicionamento (GNSS).
+- Etapas:
+  - M1 — Fundamentos de Geodésia e Cartografia: SENAI (Topografia); IBGE (Geodésia)
+  - M2 — Levantamentos Geodésicos e GNSS: SENAI (GNSS); IFs (Geodésia)
+  - M3 — Cartografia Digital e SIG: QGIS (Documentação); SENAI (SIG)
+  - M4 — Georreferenciamento e Regularização Fundiária: INCRA (Georreferenciamento); CREA-SP (Regularização)
+  - M5 — Projeto Final: Levantamento e Mapeamento: Mentoria SENAI / CREA
+
+### Trilha do Profissional em Geologia (TRL-CNCT-032)
+- Área CNCT: Geologia e Exploração Mineral
+- Capacita o egresso para atuar em atividades de geologia aplicada à exploração mineral, petróleo, geotecnia e meio ambiente, incluindo mapeamento geológico, análise de amostras, interpretação de dados geofísicos, e elaboração de relatórios técnicos, com base em normas da ANM, CPRM e boas prátic
+- Etapas:
+  - M1 — Fundamentos de Geologia e Mineralogia: Serviço Geológico do Brasil (CPRM) (Curso EV.G 1296); SENAI (Geologia)
+  - M2 — Mapeamento Geológico e Geofísica: CPRM (Publicações Técnicas); EV.G (Geologia)
+  - M3 — Geologia de Depósitos Minerais e Petróleo: ANM (Geologia); SPE (Artigos Técnicos)
+  - M4 — Geotecnia e Meio Ambiente: ABNT (Geotecnia); IBAMA (Licenciamento)
+  - M5 — Projeto Final: Relatório Geológico: Mentoria CPRM / SENAI
+
+### Trilha do Profissional em Gestão da Qualidade (TRL-CNCT-034)
+- Área CNCT: Gestão da Qualidade
+- Capacita o egresso para atuar na implantação e manutenção de sistemas de gestão da qualidade (ISO 9001), auditoria, controle estatístico de processo (CEP), melhoria contínua (PDCA, Kaizen), e certificações de produtos, com base em normas ABNT e ferramentas da qualidade.
+- Etapas:
+  - M1 — Fundamentos da Qualidade e Ferramentas Básicas: SENAC (Gestão da Qualidade); EV.G (Qualidade)
+  - M2 — Sistemas de Gestão da Qualidade (ISO 9001): ABNT (ISO 9001); SENAI (Gestão da Qualidade)
+  - M3 — Controle Estatístico de Processo (CEP): SENAI (CEP); INMETRO (Metrologia)
+  - M4 — Auditoria Interna e Certificações: ABNT (Auditoria); EV.G (Auditoria)
+  - M5 — Projeto Final: Plano de Gestão da Qualidade: Mentoria SENAI / ABRINQ
+
+### Trilha do Profissional em Gestão de Serviços Públicos (TRL-SP-006)
+- Área CNCT: Gestão e Negócios
+- Capacita para atuar na administração pública, com foco na gestão de serviços, políticas públicas, orçamento, controle e transparência, al inhado às boas práticas de governança e inovação no setor público.
+
+### Trilha do Profissional em Inspeção e Ensaios Não Destrutivos (TRL-INSP-016)
+- Área CNCT: Inspeção e Qualidade Industrial
+- Capacita o egresso para realizar inspeções e ensaios não destrutivos em equipamentos industriais, estruturas e soldas, com base nas normas A SME, API, AWS e procedimentos da ASNT, garantindo a integridade e segurança operacional.
+- Etapas:
+  - M1 — Fundamentos da Inspeção e Materiais: ASNT (NDT Handbook); SENAI (Materiais)
+  - M2 — Ensaios Convencionais (UT, RT, MT, PT, ET): ASME (BPVC Seção V); Olympus (White Papers)
+  - M3 — Técnicas Avançadas (PAUT, TOFD, CR): Olympus (PAUT/TOFD Guides); SENAI (Ensaios Avançados)
+  - M4 — Qualificação e Certificação de Pessoal: AWS D1.1; ABENDI (Cursos)
+  - M5 — Projeto Final: Plano de Inspeção: Mentoria ABENDI / SENAI
+
+### Trilha do Profissional em Instrumentação Industrial (TRL-INS-023)
+- Área CNCT: Instrumentação e Controle de Processos
+- Capacita o egresso para atuar na seleção, instalação, calibração e manutenção de instrumentos de campo (pressão, temperatura, nível, vazão, análise), integrando sistemas de controle, redes industriais e boas práticas de me trologia, com base em padrões ISA, fabricantes e normas de segurança.
+- Etapas:
+  - M1 — Fundamentos de Medição e Instrumentos de Campo: ISA (ANSI/ISA-5.1 e Padrões); Endress+Hauser Academy (Webinars); Instrumentation Tools (Valve Hub)
+  - M2 — Instrumentação Digital e Comunicação de Campo: Emerson (Education & Training); Endress+Hauser (Comunicação Digital); SENAI (Redes Industriais)
+  - M3 — Calibração, Metrologia e Rastreabilidade: INMETRO (RBC e Procedimentos); Endress+Hauser (Calibração); SENAI (Metrologia)
+  - M4 — Integração com Sistemas de Controle e Segurança: IEC 61511 (Functional Safety); Siemens (PCS 7 Engineering); Emerson (AMS Device Manager)
+  - M5 — Projeto Final: Sistema de Instrumentação: Mentoria SENAI / ISA; Portal Controle & Automação (Cases)
+
+### Trilha do Profissional em Laticínios (TRL-CNCT-040)
+- Área CNCT: Tecnologia de Laticínios
+- Capacita o egresso para atuar na produção de leite e derivados (queijos, iogurtes, manteiga), abrangendo processamento, controle de qualidade, fermentação e boas práticas de fabricação.
+- Etapas:
+  - M1 — Fundamentos de Tecnologia do Leite: Portal Educação (Laticínios); EMBRAPA (Leite)
+  - M2 — Processamento de Leite e Derivados: SENAI (Laticínios); MAPA (Laticínios)
+  - M3 — Controle de Qualidade e Segurança Alimentar: ANVISA (RDC 216); EMBRAPA (Qualidade do Leite)
+  - M4 — Legislação e Registro de Produtos Lácteos: MAPA (Legislação Láctea); ANVISA (Rotulagem)
+  - M5 — Projeto Final: Plano de Produção de Laticínios: Mentoria EMBRAPA / SENAI
+
+### Trilha do Profissional em Logística (TRL-CNCT-009)
+- Área CNCT: Logística e Supply Chain
+- Capacita o egresso para atuar na gestão da cadeia de supri mentos, transporte, armazenagem, distribuição, controle de estoques, e comércio ex terior, com foco em eficiência operacional, redução de custos e sustentabilidade logística.
+- Etapas:
+  - M1 — Fundamentos de Logística e Cadeia de Suprimentos: SENAI (Logística); EV.G (Gestão de Suprimentos)
+  - M2 — Transportes e Distribuição: SENAI (Transportes); Portos e Navios
+  - M3 — Gestão de Estoques e Armazenagem: SENAI (Estoques); SEBRAE (Gestão de Estoques)
+  - M4 — Comércio Exterior e Regulação: Portal da Regulação; EV.G (Comércio Exterior)
+  - M5 — Projeto Final: Plano Logístico Integrado: Mentoria SENAI / SEBRAE (Mentoria SENAI / Sebrae)
+
+### Trilha do Profissional em Logística e Operações Portuárias (TRL-LOG-024)
+- Área CNCT: Logística Portuária e Supply Chain
+- Capacita o egresso para atuar na gestão de operações portu árias, logística de transporte, supply chain, movimentação de cargas, regulação po rtuária e comércio exterior, integrando conhecimentos de infraestrutura, seguranç a, meio ambiente e eficiência operacional.
+- Etapas:
+  - M1 — Fundamentos de Logística e Cadeia de Suprimentos: ENAP (Gestão Portuária); BNDES (Publicações Logísticas); SENAI (Técnico em Logística)
+  - M2 — Infraestrutura e Operações Portuárias: Portos do Paraná (Escola Portuária); ANTAQ (Legislação); Porto de Santos (Legislação)
+  - M3 — Gestão de Transportes e Movimentação de Cargas: Portos e Navios (Guia Setorial); SENAI (Técnico em Logística); CSTT (Movimentação de Cargas)
+  - M4 — Regulação, Compliance e Sustentabilidade Portuária: ANTAQ (Legislação); Marinha do Brasil (NORMAM); UNISANTOS (Direito Portuário)
+  - M5 — Projeto Final: Plano de Operações Logísticas e Portuárias: Mentoria SENAI / Portos do Paraná
+
+### Trilha do Profissional em Manutenção Automotiva (TRL-CNCT-013)
+- Área CNCT: Manutenção Automotiva
+- Capacita o egresso para atuar na manutenção preventiva, pr editiva e corretiva de veículos automotores, incluindo sistemas de motor, transmis são, suspensão, freios, elétrica e eletrônica, com base em tecnologias de diagnóst ico e normas de segurança.
+- Etapas:
+  - M1 — Fundamentos de Mecânica Automotiva e Segurança: SENAI (Manutenção Automotiva); EV.G (Segurança no Trabalho)
+  - M2 — Sistemas de Transmissão, Suspensão e Freios: SENAI (Sistemas Automotivos); IFs (Mecânica)
+  - M3 — Sistemas Elétricos e Eletrônicos: SENAI (Eletrônica Automotiva); Arduino (Diagnóstico)
+  - M4 — Manutenção Preditiva e Gestão de Oficina: SENAI (Gestão de Oficinas); SEBRAE (Gestão)
+  - M5 — Projeto Final: Plano de Manutenção e Diagnóstico: Mentoria SENAI
+
+### Trilha do Profissional em Marketing e Comunicação (TRL-MKT-004)
+- Área CNCT: Gestão e Negócios
+- Capacita o egresso para planejar e executar estratégia s de marketing, branding, comunicação integrada, marketing digital e análise de me rcado, com forte embasamento em dados e comportamento do consumidor.
+
+### Trilha do Profissional em Mecânica (TRL-CNCT-014)
+- Área CNCT: Mecânica Geral
+- Capacita o egresso para atuar no projeto, operação e manut enção de sistemas mecânicos, incluindo elementos de máquinas, estruturas, sistemas térmicos, fluidos e processos de fabricação, com base em normas ASME, ABNT e boas práticas de engenharia.
+- Etapas:
+  - M1 — Fundamentos de Mecânica e Desenho Técnico: SENAI (Mecânica); IFs (Desenho Técnico)
+  - M2 — Elementos de Máquinas e Sistemas Mecânicos: SENAI (Elementos de Máquinas); WEG (Manuais)
+  - M3 — Processos de Fabricação e Materiais: SENAI (Processos de Fabricação); ABIMAQ (Manuais)
+  - M4 — Termodinâmica e Mecânica dos Fluidos: SENAI (Termodinâmica); Crane (Manual do Hidráulico)
+  - M5 — Projeto Final: Sistema Mecânico: Mentoria SENAI / ABIMAQ
+
+### Trilha do Profissional em Mecatrônica (TRL-CNCT-015)
+- Área CNCT: Mecatrônica
+- Capacita o egresso para atuar na integração de sistemas me cânicos, eletrônicos, de controle e computação, abrangendo robótica, automação, se nsores, atuadores, CLP, e sistemas embarcados, com base em tecnologias de Indústri a 4.0 e IoT.
+- Etapas:
+  - M1 — Fundamentos de Mecatrônica e Sistemas Integrados: SENAI (Mecatrônica); IFs (Mecatrônica)
+  - M2 — Eletrônica e Microcontroladores: Arduino (Documentação); SENAI (Microcontroladores)
+  - M3 — Controle e Automação (CLP, Redes Industriais): Siemens (TIA Portal); SENAI (Automação)
+  - M4 — Robótica e Sistemas Mecatrônicos: SENAI (Robótica); MIT OCW (Robótica)
+  - M5 — Projeto Final: Sistema Mecatrônico Integrado: Mentoria SENAI / IFs
+
+### Trilha do Profissional em Meio Ambiente (TRL-CNCT-010)
+- Área CNCT: Gestão Ambiental
+- Capacita o egresso para atuar na gestão ambiental de empresas e empreendimentos, incluindo licenciamento, monitoramento de qualidade ambiental, gestão de resíduos, recursos hídricos, e controle de emissões, com base na legislação ambiental e ISO 14001.
+- Etapas:
+  - M1 — Fundamentos de Gestão Ambiental: EV.G (Gestão Ambiental); CONAMA 237/1997
+  - M2 — Licenciamento e Estudos Ambientais: IBAMA (Licenciamento); SENAI (Licenciamento)
+  - M3 — Gestão de Resíduos e Recursos Hídricos: EV.G (Resíduos); ANA (Outorga)
+  - M4 — Monitoramento Ambiental e Indicadores: ABNT ISO 14001; SENAI (Monitoramento)
+  - M5 — Projeto Final: Plano de Gestão Ambiental: Mentoria SENAI / IBAMA
+
+### Trilha do Profissional em Metalurgia (TRL-CNCT-016)
+- Área CNCT: Metalurgia
+- Capacita o egresso para atuar nos processos de extração, r efino, conformação e tratamento de metais, incluindo siderurgia, metalurgia de pó s, tratamentos térmicos, e controle de qualidade, com base em normas ASTM, ABNT e boas práticas metalúrgicas.
+- Etapas:
+  - M1 — Fundamentos de Metalurgia e Ciência dos Materiais: SENAI (Metalurgia); IFs (Ciência dos Materiais)
+  - M2 — Siderurgia e Processos de Obtenção de Metais: SENAI (Siderurgia); ABM (Publicações)
+  - M3 — Conformação e Soldagem de Metais: SENAI (Conformação); ESAB (Knowledge Hub)
+  - M4 — Tratamentos Térmicos e Controle de Qualidade: SENAI (Tratamentos Térmicos); ABNT (Ensaios Mecânicos)
+  - M5 — Projeto Final: Especificação de Ligas e Processos: Mentoria SENAI / ABM
+
+### Trilha do Profissional em Metalurgia (TRL-CNCT-039)
+- Área CNCT: Metalurgia e Materiais
+- Capacita o egresso para atuar em processos de extração, re fino, conformação e tratamento de metais, incluindo siderurgia, metalurgia de pós, tratamentos térmicos, e controle de qualidade, com base em normas ASTM, ABNT e boa s práticas metalúrgicas.
+- Etapas:
+  - M1 — Fundamentos de Metalurgia e Ciência dos Materiais: ABM (Siderurgia 360°); SENAI (Metalurgia)
+  - M2 — Siderurgia e Obtenção de Metais: ABM (Siderurgia); SENAI (Siderurgia)
+  - M3 — Conformação e Tratamentos Térmicos: SENAI (Conformação); ABM (Tratamentos Térmicos)
+  - M4 — Ensaios Mecânicos e Controle de Qualidade: ABNT (Ensaios Mecânicos); INMETRO (Metrologia)
+  - M5 — Projeto Final: Especificação de Ligas e Processos: Mentoria ABM / SENAI
+
+### Trilha do Profissional em Metrologia e Calibração (TRL-MET-025)
+- Área CNCT: Metrologia e Garantia da Qualidade
+- Capacita o egresso para atuar em laboratórios de calibração e metrologia, realizando medições, calibrações, gestão da rastreabilidade, controle de incerteza, e aplicação de normas ISO 17025 e procedimentos INMETRO, com foco em instrumentos dimensionais, elétricos, térmicos e de pressão.
+- Etapas:
+  - M1 — Fundamentos de Metrologia e Sistema Internacional de Unidades: INMETRO (Legislação e Documentos); RBC (Rede Brasileira de Calibração); SENAI (Técnico em Metrologia)
+  - M2 — Instrumentos de Medição e Calibração Dimensional: INMETRO (Procedimentos de Calibração); SENAI (Metrologia Dimensional); UTFPR (Metrologia Aplicada)
+  - M3 — Calibração de Instrumentos Elétricos e Térmicos: INMETRO (RBC); IPEM (Publicações Estaduais); Endress+Hauser (Calibração)
+  - M4 — Gestão da Qualidade, Acreditação e ISO 17025: ABNT (NBR ISO/IEC 17025); INMETRO (Acreditação RBC); SENAI (Gestão da Qualidade)
+  - M5 — Projeto Final: Plano de Calibração e Metrologia: Mentoria SENAI / INMETRO
+
+### Trilha do Profissional em Modelagem do Vestuário (TRL-MODV-012)
+- Área CNCT: Produção Cultural e Design
+- Capacita o egresso para desenvolver modelagem plana e tridimensional (3D), interpretar croquis e fichas técnicas, realizar provas e ajus tes, e produzir moldes industriais para confecção em escala, integrando tecnologia s digitais e sustentabilidade.
+
+### Trilha do Profissional em Movimentação de Cargas e Içamento (TRL-MOV-030)
+- Área CNCT: Movimentação de Cargas e Içamento
+- Capacita o egresso para atuar na operação segura de equipa mentos de movimentação e içamento de cargas (pontes rolantes, talhas, guindastes, pórticos, empilhadeiras), com domínio de acessórios (eslingas, grampos, manilhas), análise de riscos, cálculo de capacidade de carga, sinalização, manutençã
+- Etapas:
+  - M1 — Fundamentos de Movimentação de Cargas e Equipamentos: SENAI (Movimentação de Cargas e Içamento); NR-11 (Transporte, Movimentação e Armazenagem); Portos do Paraná (Operação de Guindastes e Pórticos)
+  - M2 — Acessórios de Içamento e Cálculo de Carga: IPIRANGA (Manual de Içamento); CSTT (Movimentação de Cargas); ABER (Associação Brasileira de Elevadores)
+  - M3 — Operação Segura, Sinalização e Comunicação: NR-11 (Transporte, Movimentação e Armazenagem); SENAI (Movimentação de Cargas); ABER (Guias de Inspeção)
+  - M4 — Manutenção, Inspeção e Confiabilidade: ABER (Normas Técnicas); Portos do Paraná (Treinamento); CSTT (Manutenção de Equipamentos)
+  - M5 — Projeto Final: Plano de Içamento e Movimentação: IPIRANGA (Manual de Içamento); Mentoria SENAI / ABER
+
+### Trilha do Profissional em Operações Offshore (TRL-OPL-017)
+- Área CNCT: Operação e Manutenção Offshore
+- Capacita o egresso para atuar em plataformas offshore, com preendendo projeto estrutural, sistemas de ancoragem, dutos submarinos, integridade de equipamentos e segurança operacional, com base em normas ISO, API e DNV.
+- Etapas:
+  - M1 — Fundamentos de Engenharia Offshore: ISO 19901 Series; Petrobras (Engenharia Submarina)
+  - M2 — Sistemas de Ancoragem e Dutos Submarinos: DNV Standards; COPPE/UFRJ (LAMCSO)
+  - M3 — Estruturas e Topside: ISO 19901-3:2024; API RP 2A-WSD
+  - M4 — Integridade e Inspeção Offshore: ISO 19901-9:2019; Marinha do Brasil (Procedimentos)
+  - M5 — Projeto Final: Sistema Offshore: Mentoria COPPE / Petrobras
+
+### Trilha do Profissional em Panificação e Confeitaria (TRL-CNCT-021)
+- Área CNCT: Panificação e Confeitaria
+- Capacita o egresso para atuar na produção de pães, bolos, massas e produtos de confeitaria, com domínio de técnicas de fermentação, formulaç ão, controle de qualidade, segurança alimentar (BPF, APPCC), e gestão de panificad oras, com base em boas práticas do setor e legislação sanitária.
+- Etapas:
+  - M1 — Fundamentos de Panificação e Matérias-Primas: SENAI (Panificação); IFs (Panificação)
+  - M2 — Técnicas de Fermentação e Processamento de Massas: SENAI (Técnicas de Panificação); SEBRAE (Panificação)
+  - M3 — Confeitaria e Produtos Especiais: SENAI (Confeitaria); EV.G (Alimentação)
+  - M4 — Controle de Qualidade e Segurança Alimentar: ANVISA (RDC 216); SENAI (Qualidade)
+  - M5 — Projeto Final: Plano de Negócio e Produção: Mentoria SENAI / SEBRAE (Mentoria SENAI / Sebrae)
+
+### Trilha do Profissional em Petróleo e Gás (TRL-CNCT-038)
+- Área CNCT: Produção de Petróleo e Gás
+- Capacita o egresso para atuar na exploração, produção, tra nsporte e processamento de petróleo e gás natural, com competências em geologia de reservatórios, perfuração, completação, elevação, tratamento de fluidos, e seguran ça operacional, com base em normas ANP, API e boas práticas da indústria.
+- Etapas:
+  - M1 — Fundamentos de Petróleo e Gás: UP Cursos (Petróleo e Gás); Portal Ideia (Curso Introdutório)
+  - M2 — Perfuração e Completação de Poços: UniPetro (Petrobras) (Perfuração); SENAI (Perfuração)
+  - M3 — Produção, Elevação e Tratamento: SENAI (Produção); SPE (Artigos Técnicos)
+  - M4 — Transporte e Processamento de Gás Natural: ANP (Gás Natural); IBP (Publicações)
+  - M5 — Projeto Final: Plano de Produção: Mentoria IBP / SENAI
+
+### Trilha do Profissional em Portos (TRL-CNCT-036)
+- Área CNCT: Operações Portuárias e Logística
+- Capacita o egresso para atuar em operações portuárias, gestão de terminais, movimentação de cargas, segurança portuária, e legislação (Lei 12.815/2013), com base em normas da ANTAQ e boas práticas de logística por tuária.
+- Etapas:
+  - M1 — Fundamentos de Portos e Legislação Portuária: SENAI Paraná (Operações Portuárias (EAD)); ANTAQ (Legislação)
+  - M2 — Operações e Movimentação de Cargas: Portos do Paraná (Escola Portuária); SENAI (Logística Portuária)
+  - M3 — Segurança Portuária e Meio Ambiente: Marinha do Brasil (NORMAM); EV.G (Segurança Portuária)
+  - M4 — Gestão de Terminais e Logística Portuária: Portos do Paraná (Gestão); SENAI (Gestão Portuária)
+  - M5 — Projeto Final: Plano de Operações Portuárias: Mentoria SENAI / Portos do Paraná
+
+### Trilha do Profissional em Produção e Gestão de Moda (TRL-PM-013)
+- Área CNCT: Produção Cultural e Design
+- Capacita o egresso para planejar, coordenar e executar a produção de coleções de moda, integrando design, gestão da cadeia produtiva, pla nejamento de coleções, controle de qualidade, logística, eventos e mercado, com vi são estratégica e empreendedora.
+
+### Trilha do Profissional em Química e Petroquímica (TRL-QUIM-022)
+- Área CNCT: Processos Químicos e Petroquímicos
+- Capacita o egresso para atuar em indústrias químicas e pet roquímicas, compreendendo a cadeia produtiva (1ª, 2ª e 3ª geração), processos de t ransformação (craqueamento, reforma, polimerização), normas técnicas (ABNT NBR 147 25/ISO 20815/ISO 28300), segurança de processo e inovação tecnológica.
+- Etapas:
+  - M1 — Fundamentos da Química e Petroquímica: ABIQUIM (Estudos Setoriais); EPE (Panorama de Refino)
+  - M2 — Processos de Transformação: Nupeg/UFRN (Pesquisas); Petrobras (Cenpes)
+  - M3 — Normas Técnicas e Segurança de Processo: ABNT (Catálogo); CCPS (Guidelines)
+  - M4 — Controle de Qualidade e Inovação: SENAI (Química); ABIQUIM (Tendências)
+  - M5 — Projeto Final: Processo Químico Integrado: Mentoria SENAI / ABIQUIM
+
+### Trilha do Profissional em Recursos Florestais (TRL-CNCT-024)
+- Área CNCT: Recursos Florestais
+- Capacita o egresso para atuar na gestão e manejo de flores tas, produção de mudas, colheita florestal, inventário florestal, e atividades de conservação e recuperação de áreas degradadas, com base em legislação ambiental, m anejo sustentável, e certificações (FSC, CERFLOR).
+- Etapas:
+  - M1 — Fundamentos de Silvicultura e Ecologia Florestal: SENAI (Florestas); IBAMA (Gestão Florestal)
+  - M2 — Manejo Florestal e Colheita: SENAI (Colheita Florestal); IFs (Florestas)
+  - M3 — Inventário Florestal e Geoprocessamento: SENAI (Inventário); QGIS (Geoprocessamento)
+  - M4 — Conservação, Restauração e Certificações: EV.G (Sustentabilidade); FSC (Certificação)
+  - M5 — Projeto Final: Plano de Manejo Florestal: Mentoria SENAI / IBAMA
+
+### Trilha do Profissional em Recursos Hídricos (TRL-CNCT-033)
+- Área CNCT: Gestão de Recursos Hídricos
+- Capacita o egresso para atuar na gestão, monitoramento e conservação de recursos hídricos, incluindo hidrologia, qualidade da água, gestão de bacias hidrográficas, outorga e licenciamento, com base em normas da ANA, CONAMA e boas práticas de gestão ambiental.
+- Etapas:
+  - M1 — Fundamentos de Hidrologia e Ciclo da Água: ANA (AVA (Agência Virtual de Água)); EV.G (Recursos Hídricos)
+  - M2 — Qualidade da Água e Controle de Poluição: ANA (Curso de Qualidade da Água); CONAMA 357/2005
+  - M3 — Gestão de Bacias Hidrográficas: ANA (Gestão de Bacias); EV.G (Gestão Ambiental)
+  - M4 — Outorga e Licenciamento de Recursos Hídricos: ANA (Outorga); IBAMA (Licenciamento)
+  - M5 — Projeto Final: Plano de Gestão de Recursos Hídricos: Mentoria ANA / SENAI
+
+### Trilha do Profissional em Recursos Humanos (TRL-CNCT-006)
+- Área CNCT: Gestão de Pessoas e Recursos Humanos
+- Capacita o egresso para atuar nos processos de gestão de pessoas, recrutamento, seleção, treinamento, desenvolvimento, avaliação de desempenho, administração de pessoal, e legislação trabalhista, alinhado às boas práticas de gestão de pessoas e cultura organizacional.
+- Etapas:
+  - M1 — Fundamentos de Gestão de Pessoas: SENAI (Gestão de Pessoas); EV.G (Comportamento Organizacional)
+  - M2 — Recrutamento, Seleção e Treinamento: SENAI (Recrutamento); Fundação Bradesco (RH)
+  - M3 — Administração de Pessoal e Legislação Trabalhista: EV.G (Legislação Trabalhista); MTE (Normas)
+  - M4 — Avaliação de Desempenho e Gestão por Competências: SENAI (Avaliação de Desempenho); SEBRAE (Gestão de Pessoas)
+  - M5 — Projeto Final: Plano de Gestão de Pessoas: Mentoria SENAI / SEBRAE (Mentoria SENAI / Sebrae)
+
+### Trilha do Profissional em Redes de Computadores (Industrial) (TRL-CNCT-031)
+- Área CNCT: Redes OT e IoT Industrial
+- Capacita o egresso para atuar em redes de computadores com foco em ambientes industriais (OT, IoT), incluindo infraestrutura de rede, protoco los industriais (Profinet, Modbus, Ethernet/IP), segurança de redes (IEC 62443), e integração com sistemas de automação (CLP, SCADA).
+- Etapas:
+  - M1 — Fundamentos de Redes de Computadores: SENAI SP (Redes de Computadores (EAD)); MIT OCW (Redes)
+  - M2 — Protocolos Industriais e OT: SENAI (Redes Industriais); Profibus (Guia Técnico)
+  - M3 — Segurança de Redes Industriais (IEC 62443): ISA (IEC 62443); SENAI (Cibersegurança Industrial)
+  - M4 — Infraestrutura de Redes e Gestão: SENAI (Infraestrutura de Redes); WEG (Manuais)
+  - M5 — Projeto Final: Rede Industrial Segura: Mentoria SENAI / ISA
+
+### Trilha do Profissional em Refrigeração e Climatização (TRL-CNCT-003)
+- Área CNCT: Refrigeração e Climatização
+- Capacita o egresso para atuar em projetos, instalação, manutenção e operação de sistemas de refrigeração, climatização e bombas de calor, incluindo sistemas de expansão direta, água gelada, centrais de ar condicionado, e certificação em fluidos refrigerantes.
+- Etapas:
+  - M1 — Fundamentos de Termodinâmica e Refrigeração: SENAI (Refrigeração); IFs (Climatização)
+  - M2 — Equipamentos e Componentes de Sistemas: SENAI (Componentes de Refrigeração); Schulz (Compressores)
+  - M3 — Instalação e Manutenção de Sistemas: SENAI (Manutenção); EV.G (Segurança)
+  - M4 — Fluidos Refrigerantes e Certificação: ABNT (Normas de Refrigeração); EV.G (Sustentabilidade)
+  - M5 — Projeto Final: Sistema de Climatização: Mentoria SENAI
+
+### Trilha do Profissional em Regulação Setorial e Compliance (TRL-REG-021)
+- Área CNCT: Gestão Pública e Regulação
+- Capacita o egresso para atuar na gestão pública e regulaçã o de setores estratégicos (petróleo, energia, mineração, portos, meio ambiente), a plicando normas da ANP, ANEEL, ANM, ANTAQ, CONAMA e procedimentos de licenciament o, com foco em governança, compliance e transparência.
+- Etapas:
+  - M1 — Fundamentos da Regulação e Agências Reguladoras: Portal da Regulação; ANP (Legislação)
+  - M2 — Regulação de Petróleo, Gás e Biocombustíveis (ANP): ANP (Sistema de Legislação)
+  - M3 — Regulação de Energia, Mineração e Portos (ANEEL, ANM, ANTAQ): ANEEL (PRODIST); ANM (Legislação); ANTAQ (Legislação)
+  - M4 — Licenciamento Ambiental e Compliance: CONAMA 237/1997; IBAMA (Licenciamento)
+  - M5 — Projeto Final: Plano de Compliance Regulatório: Mentoria ENAP / Portal da Regulação
+
+### Trilha do Profissional em Saneamento (TRL-CNCT-019)
+- Área CNCT: Saneamento Básico
+- Capacita o egresso para atuar na gestão e operação de sistemas de abastecimento de água, esgotamento sanitário, drenagem, resíduos sólidos e controle de poluição, com base em normas ABNT, legislação ambiental e boas práticas de saneamento.
+- Etapas:
+  - M1 — Fundamentos de Saneamento e Recursos Hídricos: SENAI (Saneamento); FUNASA (Publicações)
+  - M2 — Sistemas de Abastecimento de Água e Esgotamento: SENAI (Água e Esgoto); ABNT NBR 12266
+  - M3 — Drenagem e Controle de Inundações: SENAI (Drenagem); ANA (Drenagem)
+  - M4 — Gestão de Resíduos Sólidos e Controle de Poluição: EV.G (Resíduos); IBAMA (Licenciamento)
+  - M5 — Projeto Final: Plano de Saneamento: Mentoria SENAI / FUNASA
+
+### Trilha do Profissional em Secretariado e Assessoria Executiva (TRL-SEC-005)
+- Área CNCT: Gestão e Negócios
+- Capacita para atuar como suporte estratégico à gestão, organizando agendas, fluxos de informação, documentos, eventos e relacionamentos i nternos e externos, com domínio de ferramentas digitais e protocolos.
+
+### Trilha do Profissional em Segurança do Trabalho (TRL-CNCT-027)
+- Área CNCT: Segurança e Saúde no Trabalho
+- Capacita o egresso para atuar na prevenção de acidentes e doenças ocupacionais, gestão de riscos, implantação de programas de segurança (PCM SO, PPRA, PGR), e cumprimento das Normas Regulamentadoras (NRs), com base na legislação trabalhista e boas práticas de SST.
+- Etapas:
+  - M1 — Fundamentos de Segurança e Saúde no Trabalho: SENAC EAD (Segurança do Trabalho); MTE (Normas Regulamentadoras)
+  - M2 — Programas de Segurança (PCMSO, PPRA, PGR): Fundacentro (PCMSO e PPRA); EV.G (Gestão de SST)
+  - M3 — Análise de Riscos e Investigação de Acidentes: SENAI (Análise de Riscos); CCPS (Guidelines)
+  - M4 — Ergonomia, Higiene Ocupacional e EPIs: Fundacentro (Ergonomia); SENAI (Higiene Ocupacional)
+  - M5 — Projeto Final: Plano de Gestão de Segurança: Mentoria SENAC / Fundacentro
+
+### Trilha do Profissional em Segurança Industrial e de Processos (TRL-SEG-018)
+- Área CNCT: Segurança e Saúde no Trabalho
+- Capacita o egresso para gerenciar riscos ocupacionais e de processo, aplicando normas regulamentadoras (NRs), metodologias de análise de risco (HAZOP, LOPA, SIL) e planos de resposta a emergências, com base em padrões nacionais e internacionais.
+- Etapas:
+  - M1 — Fundamentos de Segurança e Saúde no Trabalho: MTE (Normas Regulamentadoras); Fundacentro (Cursos)
+  - M2 — Análise de Riscos e Segurança de Processo: CCPS (Guidelines); IEC 61511
+  - M3 — Gestão de Emergências e Planos de Resposta: ABNT NBR 15219/16570; SENAI (Segurança)
+  - M4 — Sistemas de Gestão e Indicadores de Desempenho: ISO 45001; API RP 754
+  - M5 — Projeto Final: Plano de Gestão de Segurança: Mentoria ABENDI / SENAI
+
+### Trilha do Profissional em Simulação de Processos Industriais (TRL-SIM-027)
+- Área CNCT: Simulação e Otimização de Processos
+- Capacita o egresso para atuar na modelagem, simulação e otimização de processos industriais (refino, petroquímica, energia, utilidades), utilizando ferramentas computacionais gratuitas e comerciais, com foco em análise de sensibilidade, otimização de parâmetros, integração energética, e suporte
+- Etapas:
+  - M1 — Fundamentos de Modelagem e Simulação: MIT OpenCourseWare (Modelagem); NeqSim (Documentação); SENAI (Simulação)
+  - M2 — Simulação Estática com Softwares Open-Source: NeqSim; DWSIM; COCO Simulator
+  - M3 — Simulação Dinâmica e Controle de Processos: Scilab (Xcos); Honeywell (Unisim Training); Inprocess (OTS)
+  - M4 — Otimização e Análise de Viabilidade: ABEQ (Publicações); AspenTech (Training); AVEVA (Education)
+  - M5 — Projeto Final: Simulação e Otimização de Processo: Mentoria ABEQ / SENAI
+
+### Trilha do Profissional em Sistemas de Vapor e Geração Térmica (TRL-VAP-029)
+- Área CNCT: Sistemas Térmicos e Geração de Vapor
+- Capacita o egresso para atuar na operação, manutenção e gestão de sistemas de geração e distribuição de vapor industrial, abrangendo caldeiras, trocadores de calor, utilidades térmicas, eficiência energética, segurança operacional (NR-13) e normas ASME, com foco em otimização de processos e sustentabilidade.
+- Etapas:
+  - M1 — Fundamentos de Geração de Vapor e Termodinâmica: UniSenai PR (Gerenciamento de Sistemas Térmicos); EcuRed (Sistema de Vapor)
+  - M2 — Caldeiras e Equipamentos Auxiliares: Fupai Treinamentos (Geração de Vapor Industrial); SENAI TO (Treinamento NR-13)
+  - M3 — Operação, Controle e Manutenção de Caldeiras: Sistema Fiep (Aperfeiçoamento em NR-13); NR-13 (Caldeiras e Vasos de Pressão)
+  - M4 — Segurança, NR-13 e Eficiência Energética: NR-13 (Texto Completo); IFES (Pós-Graduação em Eficiência Energética)
+  - M5 — Projeto Final: Sistema de Geração e Distribuição de Vapor: Mentoria SENAI / IFES
+
+### Trilha do Profissional em Soldagem e Caldeiraria (TRL-SOL-026)
+- Área CNCT: Soldagem, Caldeiraria e Integridade Estrutural
+- Capacita o egresso para atuar em processos de soldagem, caldeiraria e inspeção de juntas soldadas, com domínio de técnicas de soldagem (MIG/MAG, TIG, eletrodo revestido, arco submerso), qualificação de soldadores (AWS/ASME), procedimentos de soldagem (WPS), metalurgia da solda, ensaios não destrutivos e gestão da integridade estrutural.
+- Etapas:
+  - M1 — Fundamentos de Soldagem e Metalurgia da Solda: Labsolda/UFSC (Publicações); SENAI (Técnico em Soldagem); ABENDI (Soldagem e Inspeção)
+  - M2 — Processos de Soldagem e Equipamentos: ESAB (Welding Knowledge Hub); AWS (Educational Resources); SENAI (Soldagem)
+  - M3 — Qualificação e Procedimentos de Soldagem: AWS D1.1 (Código de Soldagem); ASME (BPVC Seção IX); ABIMAQ (Caldeiraria)
+  - M4 — Inspeção e Ensaios Não Destrutivos em Soldagem: ASME (Seção V); API 577 (Inspeção de Soldagem); ABENDI (END)
+  - M5 — Projeto Final: Procedimento de Soldagem: Mentoria SENAI / ABENDI
+
+### Trilha do Profissional em Tecnologia Digital para Indústria 4.0 (TRL-DIG-019)
+- Área CNCT: Sistemas Digitais e Automação
+- Capacita o egresso para aplicar tecnologias digitais na indústria, como gêmeos digitais, IoT, manutenção preditiva, simulação de processos, e segurança cibernética industrial (IEC 62443), integrando hardware e software em ambientes de produção.
+- Etapas:
+  - M1 — Fundamentos de Sistemas Digitais e Redes: MIT OpenCourseWare (Computação); SENAI (Informática)
+  - M2 — IoT Industrial e Coleta de Dados: Dynamox (IoT Industrial); SENAI (Indústria 4.0)
+  - M3 — Simulação e Gêmeos Digitais: NeqSim; DWSIM; Industrial Digital Twin Platform
+  - M4 — Cibersegurança Industrial (IEC 62443): IEC 62443 Series; IEC Webstore
+  - M5 — Projeto Final: Solução Digital para a Indústria: Mentoria SENAI / FIEMG Lab
+
+### Trilha do Profissional em Transações Imobiliárias e Avaliações (TRL-IMO-007)
+- Área CNCT: Gestão e Negócios
+- Capacita para atuar como intermediador na compra, vend a, permuta e locação de imóveis, com competências em captação, vistoria, demonstra ção, avaliação de imóveis, financiamento e registro imobiliário, incluindo aspecto s legais e de mercado.
+
+### Trilha do Profissional em Transição Energética e Energias Renovávei s (TRL-TRANS-020)
+- Área CNCT: Energias Renováveis e Sustentabilidade
+- Capacita o egresso para atuar no planejamento, implantação e operação de sistemas de energias renováveis (solar, eólica, biomassa, hidrogênio verde), integrando eficiência energética, políticas públicas (RenovaBio, PTE) e sustentabilidade, com base em atlas setoriais e normas técnicas.
+- Etapas:
+  - M1 — Fundamentos da Transição Energética: MME (Atlas Brasileiro da Transição Energética); EPE (Estudos Setoriais)
+  - M2 — Energia Solar e Eólica: CRESESB/CEPEL (Manual Solar); ABEEólica (Guia de Segurança)
+  - M3 — Biocombustíveis e Hidrogênio Verde: IPEA (Hidrogênio Verde); SENAI-RN (H-TEC)
+  - M4 — Eficiência Energética e Gestão Ambiental: EPE (Atlas de Eficiência Energética); CONAMA 237/1997
+  - M5 — Projeto Final: Plano de Transição Energética: Mentoria SENAI / ABEEólica
+
+### Trilha do Profissional em Válvulas e Bombas Industriais (TRL-MEC-015)
+- Área CNCT: Mecânica de Manutenção e Projetos
+- Capacita o egresso para selecionar, operar e manter bombas e válvulas industriais, com base em normas API, ASME e boas práticas de engenharia de fluidos, incluindo dimensionamento, selagem e análise de falhas.
+- Etapas:
+  - M1 — Fundamentos de Hidráulica e Mecânica dos Fluidos: Crane Co. (Manual do Hidráulico); SENAI (Mecânica dos Fluidos)
+  - M2 — Bombas Centrífugas e de Deslocamento Positivo: API (Standards Store); Schulz (Manuais de Compressores)
+  - M3 — Válvulas Industriais e Atuadores: ASME B16.34; Metalúrgica Riva (Catálogos)
+  - M4 — Manutenção e Confiabilidade: SENAI (Manutenção Industrial); WEG (Manuais Técnicos)
+  - M5 — Projeto Final: Sistema de Bombeamento: Mentoria SENAI / ABIMAQ
+
+### Trilha do Profissional em Vendas e Atendimento (TRL-VEN-008)
+- Área CNCT: Gestão e Negócios
+- Capacita para atuar em funções de prospecção, negoc iação e gestão de carteira de clientes, com foco em vendas consultivas, B2B e B 2C, utilizando técnicas de persuasion, gestão de relacionamento e ferramentas d e CRM.
+
+### Trilha do Profissional em Zootecnia (TRL-CNCT-028)
+- Área CNCT: Zootecnia Industrial
+- Capacita o egresso para atuar na produção animal, manejo d e rebanhos, nutrição, reprodução, sanidade, e gestão de propriedades rurais, com f oco em eficiência produtiva, bem-estar animal e sustentabilidade, com base em boas práticas agropecuárias.
+- Etapas:
+  - M1 — Fundamentos de Zootecnia e Produção Animal: SENAR EAD (Zootecnia); IFs (Zootecnia)
+  - M2 — Nutrição Animal e Forragicultura: SENAR EAD (Nutrição Animal); EMATER (Forragicultura)
+  - M3 — Reprodução e Sanidade Animal: SENAR EAD (Reprodução); MAPA (Sanidade Animal)
+  - M4 — Gestão e Sustentabilidade na Produção Animal: EV.G (Sustentabilidade); SEBRAE (Agropecuária)
+  - M5 — Projeto Final: Plano de Produção Animal: Mentoria SENAR / Sebrae
+
+## Perfis técnicos — CNCT (111)
+
+- Completação e Integridade de Poços [T1-89, T1, 40 h] CBO 3111-05
+- Energia Eólica — Operação e Manutenção [T1-92, T1, 32 h]
+- Inspeção Baseada em Risco (RBI) [T1-90, T1, 40 h]
+- Instrumentação e Controle de Campo [T1-95, T1, 225 h] CBO 3111-05
+- Logística de Petróleo, Gás e Derivados [T1-93, T1, 410 h] CBO 1422-05
+- Metrologia e Calibração Industrial [T1-100, T1, sem referencia confiavel h] CBO 3134-05
+- Movimentação de Cargas e Içamento Industrial [T1-96, T1, 24 h] CBO 7243-15
+- Perfuração de Poços de Petróleo e Gás [T1-97, T1, sem referencia confiavel h]
+- Regulação Setorial — ANP, ANEEL e ANM [T1-99, T1, 100-280 h] CBO 1115-05
+- Simulação e Modelagem de Processos Industriais [T1-98, T1, sem referencia confiavel h] CBO 3111-05
+- Sistemas de Vapor e Utilidades Industriais [T1-94, T1, 36-48 h] CBO 7243-15
+- Soldagem Industrial e Inspeção de Juntas [T1-101, T1, 180 h] CBO 3146-20
+- Técnico em Açúcar e Álcool [T5-63, T5, 1200 h] CBO 311105. Qualificações: Auxiliar Técnico em Biotecnologia
+- Técnico em Administração [T6-81, T6, 1000 h] CBO 351305. Qualificações: Agente de Microcrédito
+- Técnico em Agrimensura [T5-48, T5, 1200 h] CBO 312320. Qualificações: Editor de Maquetes Eletrônicas
+- Técnico em Agroindústria [T5-55, T5, 1200 h] CBO 325205. Qualificações: Produtor de Bebidas Alcoólicas
+- Técnico em Alimentos [T5-56, T5, 1200 h] CBO 325205. Qualificações: Produtor de Bebidas Alcoólicas
+- Técnico em Análises Químicas [T3-19, T3, 1200 h] CBO 311105. Qualificações: Auxiliar de Laboratório de Saúde
+- Técnico em Apicultura [T5-57, T5, 1200 h] CBO 325205. Qualificações: Apicultor
+- Técnico em Automação Industrial [T1-02, T1, 1200 h] CBO 300105. Qualificações: Montador de Equipamentos Eletroeletrônicos; Operador em Linha de Montagem de Equipamentos Eletroeletrônicos; Reparador de Circuitos Eletrônicos; Instrumentista Industrial
+- Técnico em Biocombustíveis [T4-30, T4, 1200 h]. Qualificações: Auxiliar Técnico em Biotecnologia
+- Técnico em Biotecnologia [T3-18, T3, 1200 h] CBO 325305. Qualificações: Auxiliar de Biotecnologia
+- Técnico em Calçados [T5-64, T5, 1200 h] CBO 319105. Qualificações: Operador de CAD para Calçados
+- Técnico em Celulose e Papel [T5-65, T5, 1200 h] CBO 311110. Qualificações: Auxiliar de Produção de Celulose
+- Técnico em Cerâmica [T5-66, T5, 1200 h] CBO 311305. Qualificações: Operador de Forno Cerâmico
+- Técnico em Cervejaria [T5-58, T5, 1200 h] CBO 325205. Qualificações: Cervejeiro
+- Técnico em Comércio [T6-102, T6, 800 h] CBO 354205
+- Técnico em Comércio Exterior [T6-84, T6, 800 h] CBO 351310. Qualificações: Assistente de Despachante Aduaneiro
+- Técnico em Computação Gráfica [T5-45, T5, 1000 h] CBO 317120. Qualificações: Desenhista de Produtos Gráficos Web
+- Técnico em Condomínio [T6-103, T6, 800 h] CBO 510110
+- Técnico em Confeitaria [T5-59, T5, 800 h] CBO 840120. Qualificações: Confeiteiro
+- Técnico em Construção Naval [T5-67, T5, 1200 h] CBO 318215. Qualificações: Acoplador
+- Técnico em Contabilidade [T6-83, T6, 800 h] CBO 351105. Qualificações: Agente de Microcrédito
+- Técnico em Controle Ambiental [T5-34, T5, 1200 h] CBO 311505. Qualificações: Operador de Aterro Sanitário de Resíduos Sólidos Urbanos
+- Técnico em Cooperativismo [T6-104, T6, 800 h] CBO ---
+- Técnico em Curtimento [T5-68, T5, 1200 h] CBO 311115. Qualificações: Trabalhador Polivalente do Curtimento de Couros e Peles
+- Técnico em Desenho de Construção Civil [T5-49, T5, 1200 h] CBO 318005. Qualificações: Editor de Maquetes Eletrônicas
+- Técnico em Desenvolvimento de Sistemas [T1-05, T1, 1200 h] CBO 317105
+- Técnico em Design de Calçados [T5-110, T5, 800 h] CBO 318815
+- Técnico em Design de Embalagens [T5-88, T5, 800 h] CBO 318430. Qualificações: Editor de Projeto Visual Gráfico
+- Técnico em Design de Joias [T5-111, T5, 800 h] CBO 7510-10
+- Técnico em Design de Móveis [T5-112, T5, 800 h] CBO 318425
+- Técnico em Edificações [T5-50, T5, 1200 h] CBO 312105. Qualificações: Aplicador de Revestimentos Assoalhados
+- Técnico em Eletroeletrônica [T2-08, T2, 1200 h] CBO 313105. Qualificações: Eletricista de Veículos; Montador de Equipamentos Eletroeletrônicos; Instalador de Sistemas Eletroeletrônicos; Mantenedor de Sistemas Eletroeletrônicos
+- Técnico em Eletromecânica [T2-09, T2, 1200 h] CBO 300305. Qualificações: Eletromecânico de Automóveis; Eletromecânico de Manutenção de Elevadores; Eletromecânico de Manutenção de Escadas Rolantes; Mecânico de Manutenção de Máquinas; Operador Eletromecânico
+- Técnico em Eletrônica [T1-03, T1, 1200 h] CBO 313205. Qualificações: Montador de Equipamentos Eletroeletrônicos; Operador em Linha de Montagem de Equipamentos Eletroeletrônicos; Reparador de Circuitos Eletrônicos
+- Técnico em Eletrotécnica [T2-07, T2, 1200 h] CBO 313105. Qualificações: Instalador de Sistemas Elétricos Prediais; Instalador de Sistemas Elétricos Industriais; Instalador de Sistemas de Potência; Instalador de Sistemas de Acionamentos Elétricos; Instalador de Sistemas de Automação Industrial; Inspetor de Qualidade do Sistema Elétrico; Eletricista de Veículos
+- Técnico em Fabricação Mecânica [T2-14, T2, 1200 h] CBO 314110. Qualificações: Operador de Torno com Comando Numérico; Funileiro Industrial; Instalador de Acessórios Automotivos
+- Técnico em Finanças [T6-85, T6, 800 h] CBO 353205. Qualificações: Agente de Microcrédito
+- Técnico em Geologia [T5-78, T5, 1200 h] CBO 316110. Qualificações: Amostrador de Minérios
+- Técnico em Geoprocessamento [T5-51, T5, 1200 h] CBO 312320. Qualificações: Editor de Maquetes Eletrônicas
+- Técnico em Impressão Offset [T5-69, T5, 1200 h] CBO 7651-15. Qualificações: Mecânico de Máquinas Gráficas
+- Técnico em Impressão Rotográfica e Flexográfica [T5-70, T5, 1200 h] CBO 7662-35. Qualificações: Mecânico de Máquinas Gráficas
+- Técnico em Informática [T2-16, T2, 1200 h] CBO 317110. Qualificações: Programador de Sistemas
+- Técnico em Joalheria [T5-71, T5, 1200 h] CBO 7510-10. Qualificações: Cravejador de Joias
+- Técnico em Logística [T4-23, T4, 800 h] CBO 391125. Qualificações: Almoxarife; Assistente Administrativo; Estoquista; Assistente de Logística; Assistente de Suprimento; Assistente de Planejamento da Produção; Assistente de Distribuição
+- Técnico em Manutenção Automotiva [T5-38, T5, 1200 h] CBO 314305. Qualificações: Eletromecânico de Automóveis
+- Técnico em Manutenção de Aeronaves em Aviônicos [T5-39, T5, 1200 h] CBO 314310. Qualificações: Agente de Peso e Balanceamento de Aeronaves
+- Técnico em Manutenção de Aeronaves em Célula [T5-40, T5, 1200 h] CBO 314310. Qualificações: Chapeador de aeronaves
+- Técnico em Manutenção de Aeronaves em Grupo Motopropulsor [T5-41, T5, 1200 h] CBO 314310. Qualificações: Montador de estruturas de aeronaves
+- Técnico em Manutenção de Máquinas Industriais [T2-12, T2, 1200 h] CBO 314410. Qualificações: Mecânico de Máquinas Industriais; Mecânico de Bombas Hidráulicas; Mecânico de Bombas Centrífugas; Ajustador Mecânico; Torneiro Mecânico; Fresador Mecânico; Mecânico de Usinagem Convencional
+- Técnico em Manutenção de Máquinas Navais [T5-42, T5, 1200 h] CBO 314315. Qualificações: Mecânico de Instrumentos de Precisão
+- Técnico em Manutenção de Máquinas Pesadas [T5-37, T5, 1200 h] CBO 314410. Qualificações: Ajustador Mecânico
+- Técnico em Manutenção de Sistemas Metroferroviários [T5-43, T5, 1200 h] CBO 914305. Qualificações: Mantenedor Ferroviário de Via Permanente
+- Técnico em Manutenção e Suporte em Informática [T4-26, T4, 1000 h] CBO 313220. Qualificações: Instalador e Reparador de Redes de Computadores; Montador e Reparador de Computadores; Montador e Reparador de Periféricos
+- Técnico em Marketing [T6-105, T6, 800 h] CBO 354140
+- Técnico em Mecânica [T2-11, T2, 1200 h] CBO 314110. Qualificações: Desenhista Mecânico; Fresador Mecânico; Mecânico de Bombas Centrífugas e Hidráulicas; Mecânico de Instrumentos de Precisão; Mecânico de Máquinas de Usinagem e Industriais; Mecânico de Refrigeração e Climatização Industrial; Retificador Mecânico; Torneiro Mecânico; Programador de Manutenção
+- Técnico em Mecânica de Precisão [T1-06, T1, 1200 h] CBO 314110. Qualificações: Mecânico de Instrumentos de Precisão; Ajustador de Instrumentos de Precisão; Montador de Instrumentos de Precisão; Mestre de Usinagem; Supervisor de Mecânica de Precisão; Operador de Torno com Comando Numérico
+- Técnico em Mecatrônica [T1-01, T1, 1200 h] CBO 300110. Qualificações: Bobinador Eletricista; Eletricista Industrial; Mecânico de Instrumentos de Precisão; Reparador de Circuitos Eletrônicos; Mestre de Usinagem; Mecânico de Manutenção de Máquinas Ferramentas; Eletromecânico de Manutenção (elevadores, escadas rolantes, portas automáticas); Operador Eletromecânico
+- Técnico em Meio Ambiente [T5-35, T5, 1200 h] CBO 311505. Qualificações: Operador de Aterro Sanitário de Resíduos Sólidos Urbanos
+- Técnico em Metalurgia [T2-13, T2, 1200 h] CBO 314705. Qualificações: Revitalizador de Estruturas e Construções em Metal; Fresador Mecânico; Torneiro Mecânico
+- Técnico em Metrologia [T2-10, T2, 1200 h] CBO 352305. Qualificações: Mecânico de Instrumentos de Precisão
+- Técnico em Mineração [T5-79, T5, 1200 h] CBO 316305. Qualificações: Amostrador de Minérios
+- Técnico em Modelagem do Vestuário [T5-113, T5, 800 h] CBO 318810
+- Técnico em Móveis [T5-72, T5, 1200 h] CBO 319205. Qualificações: Pintor de Móveis
+- Técnico em Panificação [T5-60, T5, 800 h] CBO 325205. Qualificações: Confeiteiro
+- Técnico em Petróleo e Gás [T3-21, T3, 1200 h] CBO 301115. Qualificações: Operador em Petróleo e Gás
+- Técnico em Petroquímica [T4-27, T4, 1200 h] CBO 311205. Qualificações: Operador em Petróleo e Gás
+- Técnico em Plásticos [T5-73, T5, 1200 h] CBO 311410. Qualificações: Operador de Injetores para Termoplásticos
+- Técnico em Pré-impressão Gráfica [T5-74, T5, 1200 h] CBO 371310. Qualificações: Mecânico de Máquinas Gráficas
+- Técnico em Processamento da Madeira [T5-44, T5, 1200 h] CBO 321205. Qualificações: Cubador de Madeira
+- Técnico em Processamento de Pescado [T5-61, T5, 1000 h] CBO 325205. Qualificações: Preparador de Pescado
+- Técnico em Processos Gráficos [T5-75, T5, 1200 h] CBO 3713-10. Qualificações: Pré-impressor Gráfico
+- Técnico em Produção de Moda [T5-114, T5, 800 h] CBO 375110
+- Técnico em Qualidade [T4-24, T4, 800 h] CBO 391205. Qualificações: Assistente de Planejamento e Controle de Produção; Assistente de Controle de Qualidade
+- Técnico em Química [T3-20, T3, 1200 h] CBO 311105. Qualificações: Operador de Processos Químicos Industriais; Auxiliar de Laboratório de Análises Químicas; Assistente de Análises em Processos Químicos; Assistente de Produção em Processos Químicos
+- Técnico em Reciclagem [T5-36, T5, 1200 h] CBO 311505. Qualificações: Agente de Gestão de Resíduos Sólidos
+- Técnico em Recursos Humanos [T6-82, T6, 800 h] CBO 351315. Qualificações: Assistente Administrativo
+- Técnico em Recursos Minerais [T5-80, T5, 1200 h] CBO 316315. Qualificações: Amostrador de Minérios
+- Técnico em Redes de Computadores [T1-04, T1, 1000 h] CBO 313220
+- Técnico em Refrigeração e Climatização [T4-28, T4, 1200 h] CBO 314105. Qualificações: Instalador de Refrigeração e Climatização Doméstica; Mecânico de Refrigeração e Climatização Industrial; Mecânico em Refrigeração Comercial; Calculista de Carga Térmica; Mecânico de Manutenção de Sistemas de Refrigeração e Climatização
+- Técnico em Saneamento [T5-52, T5, 1200 h] CBO 312210. Qualificações: Operador de Aterro Sanitário de Resíduos Sólidos Urbanos
+- Técnico em Secretariado [T6-106, T6, 800 h] CBO 351505
+- Técnico em Segurança do Trabalho [T4-25, T4, 1200 h] CBO 351605. Qualificações: Agente de Observação de Segurança
+- Técnico em Seguros [T6-86, T6, 800 h] CBO 351740. Qualificações: Vendedor
+- Técnico em Serviços Jurídicos [T6-87, T6, 800 h] CBO 351430. Qualificações: Atendente de Judiciário
+- Técnico em Serviços Públicos [T6-107, T6, 800 h] CBO 1115-05
+- Técnico em Sistemas a Gás [T4-29, T4, 1200 h] CBO 314130. Qualificações: Instalador de Aquecedores Residenciais a Gás; Instalador Predial de Tubulações de Gás Combustível; Instalador de Tubulações; Instalador de Tubulações a Vapor
+- Técnico em Sistemas de Comutação [T5-46, T5, 1200 h] CBO 313310. Qualificações: Instalador reparador de equipamentos de comutação em telefonia
+- Técnico em Sistemas de Energia Renovável [T3-17, T3, 1200 h] CBO 313110. Qualificações: Instalador de Sistemas de Geração de Energias Renováveis; Montador de Sistemas de Geração de Energias Renováveis; Operador de Sistemas de Geração de Energias Renováveis; Instalador de Sistemas de Transmissão de Energias Renováveis
+- Técnico em Sistemas de Transmissão [T5-47, T5, 1200 h] CBO 313320
+- Técnico em Soldagem [T3-22, T3, 1200 h] CBO 314620. Qualificações: Soldador no Processo Arco Submerso; Soldador no Processo MAG; Soldador no Processo TIG; Soldador no Processo MIG/MAG; Soldador no Processo Eletrodo Revestido; Soldador no Processo Oxiacetilênico; Soldador no Processo Arame Tubular; Soldador (Solda Branca); Operador e Programador de Sistemas Automatizados de Soldagem
+- Técnico em Telecomunicações [T2-15, T2, 1200 h] CBO 313315. Qualificações: Instalador e Reparador de Redes, Cabos e Equipamentos Telefônicos; Instalador Reparador de Fibras Óticas; Instalador e Reparador de Redes de Computadores; Instalador e Reparador de Redes; Cabos e Equipamentos Telefônicos
+- Técnico em Têxtil [T5-76, T5, 1200 h] CBO 311605. Qualificações: Assistente de Designer Têxtil
+- Técnico em Transações Imobiliárias [T6-108, T6, 800 h] CBO 354605
+- Técnico em Transporte de Cargas [T5-53, T5, 1000 h] CBO 342305. Qualificações: Arrumador e Conferente de Cargas
+- Técnico em Transporte Dutoviário [T5-54, T5, 1000 h] CBO 342120. Qualificações: Curvador
+- Técnico em Vendas [T6-109, T6, 800 h] CBO 354135
+- Técnico em Vestuário [T5-77, T5, 1200 h] CBO 319110. Qualificações: Costureiro
+- Técnico em Viticultura e Enologia [T5-62, T5, 1200 h] CBO 325005. Qualificações: Sommelier
+- Válvulas e Atuadores Industriais [T1-91, T1, 40 h] CBO 7243-15
+
+## Empresas (970)
+
+- 3M Brasil (SP) — https://www.3m.com.br
+- 4BIO (SP)
+- 4Bios IT Academy (SP)
+- 4C Offshore
+- A&C CONTACT CENTER (MG)
+- ABAG (SP)
+- ABB (–) — Máquinas, Equipamentos e Eletroeletrônicos — https://new.abb.com/brasil
+- ABB Measurement & Analytics (SP)
+- ABB Robotics (SP)
+- ABEEólica (BR)
+- ABEMI (SP)
+- ABENDI (BR)
+- ABEQ (SP)
+- Aberko (SP)
+- ABGP (RJ)
+- ABILITY TECNOLOGIA (MG)
+- ABIMAQ (SP)
+- ABNT (RJ)
+- ABRACO (BR) — https://www.abraco.org.br
+- ABRAMAN (SP) — https://www.abraman.org.br
+- ABREE
+- ABSOLAR (BR)
+- Academia Assaí (SP)
+- Academia Assaí - Cursos gratuitos (SP)
+- ACCIONA (SP)
+- ACCIONA CONSTRUCCION (SP)
+- Aché
+- Achilles (Plataforma JQS) (SP)
+- Aço Verde do Brasil (MA) — Siderurgia e Metalurgia — https://avb.com.br
+- Açúcar Alegre (PB)
+- Adama Brasil (PR)
+- ADAMI MADEIRAS (SC)
+- Adata Electronics (SP)
+- Adecco (SP)
+- Adecoagro (SP)
+- AESC (Associação Educadora São Carlos) (RS)
+- Agência Espacial Brasileira (AEB)
+- Agência FAPESP (SP)
+- Agibank (SP)
+- AGIS CONSTRUCAO (SP)
+- Agrícola Famosa (RN)
+- AGRO AMAZONIA (MT)
+- AGROPALMA (SP)
+- AGROSUL (RS)
+- AGROVALE (BA)
+- Águas de Manaus (AM)
+- Águas de Teresina (PI)
+- AGUAS DO RIO 4 (RJ)
+- Águas Guariroba (MS)
+- AIChE — Center for Chemical Process Safety (–)
+- AIHA
+- Air Products / Linde (Divisão Hidrogênio) (SP)
+- AkzoNobel (Tintas International) (SP)
+- ALADON Network (SP)
+- ALCOA (SP)
+- ALE Combustíveis (SP)
+- ALELO (SP)
+- AlfaCon (PR)
+- ALGAS (AL)
+- Alison
+- ALL NATIONS (RJ)
+- Alpargatas / Instituto (SP) — Têxtil, Calçados e Couro — https://www.alpargatas.com.br
+- ALPEK POLYESTER
+- Altus Sistemas (RS)
+- ALUBAR METAIS E CABOS (PA)
+- ALUNORTE (UNINORTE) (PA)
+- Alura (SP)
+- Amazon Seller University
+- Ambev (SP) — Alimentos e Bebidas — https://www.ambev.com.br
+- AMBIENTAL SC (SC)
+- Amcor Brasil (SP) — Papel, Embalagem e Gráfica Industrial
+- Amcor Rigid Packaging (SP)
+- AMPP (Fusão NACE + SSPC)
+- AMSTED MAXION (SP)
+- ANEEL (DF)
+- Anglo American Brasil (MG) — Mineração — https://www.angloamerican.com.br
+- ANGLO FERROUS MINAS-RIO (RJ)
+- AngloGold Ashanti Brasil (MG)
+- Anhanguera Educacional (SP)
+- Anistia Internacional Brasil (RJ)
+- ANP (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis) (DF)
+- Ansys (SC)
+- ANTT (DF)
+- Aparem (SP)
+- APC (PUC-PR) (PR)
+- Aperam South America (MG) — Siderurgia e Metalurgia
+- API — American Petroleum Institute (RJ)
+- Applus+ (Velosi) (RJ)
+- ArcelorMittal Brasil (ES) — Siderurgia e Metalurgia — https://brasil.arcelormittal.com
+- ARMAC (SP)
+- Arpel (Associação Regional de Empresas de Petróleo, Gás e Energia Renovável da América Latina)
+- ASAV (RJ)
+- ASCM / ex-APICS
+- ASCO (Grupo Emerson) (SP)
+- ASME (American Society of Mechanical Engineers)
+- ASNT — American Society for NDT (–)
+- Aspen Technology (SP)
+- ATACADÃO (SP)
+- Ativa Salvatagem (SP)
+- Atlantic Nickel (MG) — Mineração — https://www.atlanticnickel.com
+- Atlas Services Group (Atlas Professionals) (RJ)
+- Aura Minerals (SP)
+- AUTO VIACAO 1001 LTDA (RJ)
+- Autonomia e Renda - IFRS/IFSul (RS)
+- AUTOPISTA FLUMINENSE (RJ)
+- AVEVA Learning (SP) — https://www.aveva.com/pt-br/learn/training/
+- AWS
+- AWS — American Welding Society (–)
+- AWS Training
+- B. BRAUN (RJ)
+- B&R Industrial Automation (SP)
+- B3 (SP)
+- BAHIAGAS (BA)
+- Baker Hughes (RJ)
+- Baldan
+- BALDO (RS)
+- Banco do Nordeste (CE)
+- BASF (SP) — Química — https://www.basf.com/br/pt.html
+- BAYER (SP)
+- BDO
+- Beamex Academy
+- Beckhoff University (SP)
+- BELGO ARAMES (MG)
+- Beneficência Portuguesa (BP) (SP)
+- Bentley Systems (SP)
+- BETO CARRERO WORLD (SC)
+- BETTANIN (SP)
+- BH AIRPORT (MG)
+- BINDT
+- BLENDPAPER (SP)
+- BNDES (DF)
+- Bosch Brasil (SP) — https://www.bosch.com.br
+- BR AUTOPARTS (SP)
+- BR SUPPLY (RS)
+- Bracell (SP) — https://www.bracell.com
+- BRACELL PAPEIS NE (BA)
+- BRADO LOGISTICA (PR)
+- BRASILATA (SP)
+- Braskem (SP) — Petróleo, Gás e Petroquímica — https://www.braskem.com.br
+- BRAVANTE (RJ)
+- BRAVIUM (SP)
+- Bray International (SP)
+- Brenntag Brasil (SP) — Química — https://www.brenntag.com/pt-br/
+- BRF S.A. (SP) — Alimentos e Bebidas
+- BRF/M. Dias Branco (CE)
+- BROTO LEGAL (SP)
+- BRQ SOLUCOES (SP)
+- Brunel / Airswift (RJ)
+- Buddemeyer
+- BUNGE (SP)
+- Bureau Veritas (Industrial) (SP)
+- C&A (SP)
+- Cabopec / WireCo (PR)
+- Cacique Doble (RS)
+- Caedu (SP)
+- CAEM (USP) (SP)
+- CAESB (DF)
+- CAFE SAO BRAZ (PB)
+- CAGECE (CE)
+- CAGEPA (PB)
+- CAIXA SEGURIDADE (DF)
+- Cambridge English
+- Camil (São Camilo) (SP)
+- Camil Alimentos (SP)
+- Capacita MDS (Governo Federal) (DF)
+- Capgemini (SP)
+- CAPRICCHE (PE)
+- CARBEL - WOLKSWAGEN (MG)
+- CARBEL (VOLKSWAGEN) (MG)
+- Carboline
+- Cargill Brasil (SP) — Alimentos e Bebidas — https://www.cargill.com.br
+- Carrefour
+- CART (Concessionária Auto Raposo Tavares) (SP)
+- CASAN (SC)
+- CAST INFORMÁTICA
+- Cattalini Terminais Marítimos (PR)
+- CBC (SP)
+- CBF GUSA (MG)
+- CBMM (MG) — Mineração
+- CBO (SP)
+- CBSI — Companhia Brasileira de Serviços de Infraestrutura (RJ) — Montagem Industrial e Engenharia
+- CCAB AGRO (SP)
+- CCR RODOANEL OESTE (SP)
+- CDHU
+- CDP (PA)
+- CEDRO TEXTIL (MG)
+- CEEE-D (Equatorial) (RS)
+- CEFET-MG / Portal do Professor (MG)
+- Celulose Irani (RS) — Papel, Celulose e Embalagens — https://www.irani.com.br
+- CENIBRA (MG) — https://www.cenibra.com.br
+- Centro Paula Souza
+- Cepel (Eletrobras)
+- CERISE UFG
+- CERRADINHOBIO (SP)
+- CERVEJARIA CIDADE IMPERIAL (RJ)
+- CFF
+- CHEMCAD (SP)
+- Chesterton (SP)
+- CI&T SOFTWARE (SP)
+- CIBRAFERTIL (BA)
+- CIEE
+- CIELO (SP)
+- CIMENTO APODI (CE)
+- CIMENTO ITAMBE (PR)
+- CISA (SC)
+- Cisco (–)
+- CLARO (SP)
+- CLEALCO
+- CLUB MED (RJ)
+- CMPC Brasil (RS) — https://www.cmpc.com/br/
+- CNEN (RJ)
+- CNH Industrial Brasil (MG) — Material de Transporte e Automotivo — https://www.cnhindustrial.com/pt-br
+- COAGRU (PR)
+- COAMO (PR)
+- COCATREL (MG)
+- COCO Simulator
+- CODESYS GmbH (–)
+- COELBA (BA)
+- COLUMBIA TRADING (ES)
+- COMGAS (SP)
+- CONCES. SPMAR (SP)
+- ConvergenciaDigital (MG)
+- COPAGRIL (PR)
+- Copel (PR)
+- Copeland (Emerson Climate Technologies) (SP)
+- Copersucar (SP) — Petróleo, Gás e Petroquímica — https://www.copersucar.com.br
+- CORR PLASTIK (SP)
+- CORREIOS (DF)
+- CORSAN (adicional) (RS)
+- Cosanpa (PA)
+- Coteminas / G2 Têxtil (MG) — Têxtil, Calçados e Couro
+- COTRIPAL
+- Coupa Software (SP)
+- COURSERA
+- CPFL COMERCIALIZACAO (SP)
+- CPFL Energia (SP)
+- CREMER (SC)
+- CRESESB / CEPEL — Eletrobras (BR)
+- CRQ-SP Qualifica (BR) — https://www.crqsp.org.br
+- CRUZEIRO DO SUL EDUC (SP)
+- Cruzeiro do Sul Virtual (SP)
+- CSN — Companhia Siderúrgica Nacional (RJ) — Siderurgia e Metalurgia — https://www.csn.com.br
+- CSN Cimentos (SP) — Materiais de Construção e Cimento
+- CSTT - Movimentação de Cargas (BA)
+- CTIR Gov (DF)
+- CULTSP PRO + Escoteiros SP (SP)
+- Cummins Brasil (SP)
+- Cursa (SP)
+- Curso em Vídeo
+- CVC (SP)
+- DAE JUNDIAI (SP)
+- DAKOTA (RS)
+- Danfoss (Industrial Automation) (SP)
+- DASA (SP)
+- Data Science Academy (DF)
+- DATAPREV
+- DEICMAR (SP)
+- DESKTOP (SP)
+- DETEN (BA)
+- Dexco (SP) — Papel, Celulose e Embalagens; Materiais de Construção e Cimento — https://www.dex.co
+- dGB Earth Sciences (OpendTect) (RJ)
+- DNV (Det Norske Veritas) (RJ)
+- DOE H2 Tools
+- DOF SUBSEA BRASIL (RJ)
+- DOL (PA)
+- Dow (SP) — Química — https://www.dow.com/pt-br.html
+- Dräger (Safety Division) (SP)
+- Dragos
+- DROGARIAS NISSEI (PR)
+- DROGARIAS PACHECO (RJ)
+- DUFRIO
+- DWSIM / CAPES (BR) — https://dwsim.org
+- Eaton (SP)
+- EBAC (SP)
+- ECB (MG)
+- ECOVIAS (SP)
+- ED&F MAN (SP)
+- EDE (KROTON) (MG)
+- EDP (SP)
+- EESC-USP
+- EGMA (MA)
+- EGTC INFRA (MG)
+- EIXO SP (SP)
+- Eldorado Brasil Celulose (SP) — Papel, Celulose e Embalagens
+- ELECTRA COMERCIALIZADORA (SP)
+- Electro Aço Altona (SC) — Siderurgia e Metalurgia
+- Elekeiroz S.A. (SP) — Química — https://www.elekeiroz.com.br
+- Eletrobras / PROCEL (BR)
+- ELETROBRAS CGTEE (RS)
+- ELETROMIDIA (SP)
+- ELETROPAULO (ENEL SP) (SP)
+- ELEVACOES PORTUARIAS (SP)
+- Eliis (PaleoScan) (RJ)
+- Elipse Software (RS)
+- Embasa
+- Embraer (SP) — Máquinas, Equipamentos e Eletroeletrônicos — https://www.embraer.com
+- Embrapa - e-Campo-19 (DF)
+- Embrapa Agroenergia (DF)
+- Embratur + Sebrae
+- EMBU (SP)
+- Emerson (–) — https://www.emerson.com/pt-br
+- EMS (Academia EMS)
+- EMUSA (SP)
+- Endress+Hauser (–)
+- Endress+Hauser Academy (SP)
+- Energisa Rondônia
+- ENERGISA SUL- SUDESTE (SP)
+- Enesa Engenharia (SP) — Montagem Industrial e Engenharia
+- ENEVA (RJ)
+- Engeteles (RJ)
+- ENGIE (SC)
+- ENISA (PR)
+- Ensino Einstein (SP)
+- EPE (DF)
+- EPR TRIANGULO (MG)
+- Equatorial Pará (PA)
+- Equinor (RJ)
+- ES Engenharia (ES)
+- ESAB (–)
+- Escola de Gestão do Paraná (EGP) (PR)
+- Escola do Trabalhador 4.0 / Microsoft — https://www.senai.org.br/escola-do-trabalhador-4.0
+- Escola Nacional de Administração Pública — Gov.br (BR)
+- Escola Virtual Gov (ENAP) (DF) — https://www.escolavirtual.gov.br
+- Escolegis (ALERR)
+- Escult (Ministério da Cultura)
+- ESMPU
+- ESP-MG (MG)
+- Espro (SP)
+- Estácio (RJ)
+- Estaleiro EBR (Estaleiros do Brasil) (RS)
+- Estaleiro Jurong Aracruz (EJA) / Seatrium (ES)
+- ESTAPAR (SP)
+- Eternit S.A. (SP) — Materiais de Construção e Cimento
+- EUROBIKE (SP)
+- EUROFARMA (SP)
+- Expander / JPX Equipamentos (SP)
+- EXPRESSO SAO JOSE (RS)
+- FAAP (SP)
+- Faculdade FaSouza (MG)
+- Faculdade Prominas (MG)
+- FAEPA (SP)
+- Fanuc Academy (SP)
+- Favela Hope - fotografia, vídeo e roteiro (RJ)
+- FBTS (RJ)
+- FEBASE + SINDHRIO (RJ)
+- FERBASA (BA)
+- FERROPORT (RJ)
+- Festo Brasil (SP) — https://www.festo.com/br/pt/
+- FGCoop (DF)
+- FGV (RJ)
+- FGV - Saúde, ESG e inclusão social (RJ)
+- FGV Direito Rio (RJ)
+- FGV Educação Executiva (RJ)
+- FGV Energia (Fundação Getulio Vargas) (RJ)
+- FIAP Nano Courses (SP) — https://www.fiap.com.br
+- FIEB/SENAI Bahia (BA)
+- FIEP - SENAI
+- Fiocruz Brasília e UNA-SUS
+- Firjan SENAI
+- FLORA HIGIENE E LIMPEZA (SP)
+- FLORESTAL (RS)
+- Flowserve (RJ)
+- Fluke Calibration (SP)
+- Forship Engenharia (RJ)
+- FOSSEE IIT Bombay
+- Fras-le (RS)
+- FRICON (PE)
+- Fronius (–)
+- Fronius Solar Academy (SP)
+- FTD EDUCACAO (SP)
+- FUGA COUROS (RS)
+- Fundação Bradesco
+- Fundação Bradesco – Escola Virtual (SP)
+- Fundação Casas Bahia - Jornada Dona de Si (SP)
+- Fundação CSN (SP)
+- Fundação Dom Cabral (MG)
+- Fundação Itaú
+- Fundacentro (BR) — https://www.gov.br/fundacentro
+- Fupai (MG)
+- FURUKAWA ELECTRIC (PR)
+- Futuro Digital
+- Galp (RJ)
+- GASMIG (MG)
+- GE Digital (SP)
+- General Motors do Brasil (SP) — Material de Transporte e Automotivo
+- GEOLAB (GO)
+- GEP Worldwide (SP)
+- Gerdau (RS) — Siderurgia e Metalurgia — https://www.gerdau.com
+- GETNET S/A (SP)
+- GFT (SP)
+- GHG Protocol Brasil (SP)
+- GIGA+ FIBRA (PR)
+- GIMP (GNU Image Manipulation Program)
+- Global CCS Institute (–)
+- GOL LINHAS AEREAS (SP)
+- Google Cloud (SP)
+- Google Skills (SP)
+- Governo de MS (MS)
+- Governo de SP (Qualifica SP)
+- Governo do Ceará
+- Governo do Maranhão (MA)
+- Governo Federal (Gov.br) (DF)
+- Graco (Divisão Industrial)
+- Grau Social
+- GRAZZIOTIN (RS)
+- GRÊMIO (RS)
+- Grendene (CE) — Têxtil, Calçados e Couro
+- GRI (SP)
+- Grundfos (SP)
+- GRUPO CASAS BAHIA (SP)
+- GRUPO CRM (SP)
+- Grupo Savegnago (SP)
+- Grupo Soma + Arezzo (SP) — Têxtil, Calçados e Couro
+- GRUPO ZDA (SP)
+- GRUPO ZELO (MG)
+- GS1 Brasil (SP)
+- Gupy Academy (SP)
+- GWEC
+- GWO (Global Wind Organisation)
+- Halliburton (RJ)
+- HAVAN (SC)
+- HC PNEUS (DF)
+- HELIBRAS (MG)
+- HERING (SC)
+- Hidrovias do Brasil (SP)
+- HMS Networks
+- Honda do Brasil (SP) — Material de Transporte e Automotivo
+- Honeywell (RJ) — https://www.honeywell.com/br/pt
+- HOSPITAL ERASTO GAERTNER (PR)
+- HOSPITAL MATER DEI (MG)
+- HOSPITAL SÃO RAFAEL (BA)
+- HOTELARIA ACCORINVEST (SP)
+- HTB (SP)
+- HubSpot (SP)
+- HYDRGEN Insights
+- Hydro Extrusion
+- Hydro Paragominas (PA) — Mineração — https://www.hydro.com/pt-BR/sobre-a-hydro/hydro-no-brasil/
+- Hydrogen Council (–)
+- HYPERA PHARMA (SP)
+- Hytron (Grupo NEA) (SP) — Máquinas, Equipamentos e Eletroeletrônicos — https://www.hytron.com.br/
+- I-SYSTEMS (SP)
+- IATA
+- IBEMA (PR)
+- IBICT
+- IBM (SkillsBuild) (SP)
+- IBM SkillsBuild e CIEE (SP)
+- IBP (BR)
+- Icofort (BA)
+- IEA (SP)
+- IEC (SP)
+- IEC Engenharia (RJ)
+- IEEE Power & Energy Society (–)
+- IF Goiano (GO)
+- IF Sudeste MG (MG)
+- IFF (Instituto Federal Fluminense) via Consórcio CEDERJ (RJ)
+- IFM Electronic (BR)
+- IFMS (MS)
+- IFMT (MT)
+- IFPR / Itaipu Parquetec (PR)
+- IFRS (RS)
+- IFs / AVAMEC (DF) — https://avamec.mec.gov.br
+- IFSP Barretos
+- IFSP São Carlos (SP)
+- IFSP São José do Rio Preto
+- IFSULDEMINAS - Inglês Básico II (MG)
+- IGESP (SP)
+- IGUA RJ (SP)
+- IIW
+- ILOS (Instituto de Logística e Supply Chain) (SP)
+- IMAPOR (Instituto Mar e Portos) (RJ)
+- IMI Critical Engineering (SP)
+- IMO
+- IMPACTA (SP)
+- Indicium (SC)
+- Inkscape
+- INMETRO (RJ)
+- Instituto Abequar (ES)
+- Instituto Althaia
+- Instituto Árvore da Vida (MG)
+- Instituto Atlântico + Softex + MCTI (CE)
+- Instituto Federal de Brasília (IFB) (DF)
+- Instituto J&F (SP)
+- Instituto SENAI de Inovação em Energias Renováveis (ISI-ER) (BA)
+- Intelbras (SC)
+- InterCement Brasil (SP) — Materiais de Construção e Cimento — https://www.intercement.com
+- International CCS Knowledge Centre (–)
+- Intertek (Divisão END) (SP)
+- Intervias (Arteris) (SP)
+- Intitula Cursos (SP)
+- íon Edu (Itaú)
+- IPG (SP)
+- IRENA (–)
+- ISA (SP)
+- ISA - International Society of Automation (SP)
+- ISA Energia
+- ISM (PR)
+- ISO 55001
+- ITATIAIA (MG)
+- ITAU CORR SEGUROS (SP)
+- IWCF
+- IWCF - International Well Control Forum
+- J. MACEDO (CE)
+- Jalles Machado (GO)
+- JAZAM ALIMENTOS (SP)
+- JBS S.A. + Instituto J&F (SP) — Alimentos e Bebidas — https://www.jbs.com.br
+- Jornal A Matéria - UFSCar (SP)
+- Jotun (Protective Coatings) (RJ)
+- Kaefer Brasil (MG)
+- Kaefer Engenharia (SP) — Montagem Industrial e Engenharia
+- KALUNGA (SP)
+- KBC (Yokogawa) (SP)
+- Kearney (Divisão de Energia) (SP)
+- Khan Academy PT (SP)
+- KICALDO (RJ)
+- Kidde / Edwards (Divisão Industrial) (SP)
+- KILLING (RS)
+- Kinross Brasil (MG) — Mineração — https://www.kinross.com.br
+- Klabin (PR) — Papel, Celulose e Embalagens — https://www.klabin.com.br
+- Krita (KDE)
+- KROHNE (SP)
+- KSB (SP)
+- KUHN DO BRASIL (PR)
+- KUKA Academy (SP)
+- Kultivi (PR)
+- Labsolda — UFSC (SC)
+- LCM CONSTRUCAO (MG)
+- Lean Institute Brasil (SP)
+- LearnToDrill (RJ)
+- LEGISWEB (SP)
+- LEITESOL (LA SERENISSIMA) (SP)
+- LIASA (MG)
+- LINCK (RS)
+- Lincoln Electric (–)
+- LINHAUNI (SP)
+- LINX (SP)
+- LIOTECNICA (SP)
+- LITUCERA (SP)
+- Localiza Fleet
+- LOCAMERICA (UNIDAS) (SP)
+- LOCAR (SP)
+- LOCAWEB (PR)
+- LOG-IN (RJ)
+- LOGUM LOGISTICA (SP)
+- LOJA DO MECANICO (SP)
+- LOJAS COLOMBO (RS)
+- LOJAS MARISA (SP)
+- LOJAS QUERO QUERO (RS)
+- Lojas Renner
+- LOPES SUPERMERCADOS (SP)
+- LORENZETTI (SP)
+- LUBRIZOL DO BRASIL (RJ)
+- M-TECH 2026 (GDF) (DF)
+- M. Dias Branco (CE) — Alimentos e Bebidas — https://www.mdiasbranco.com.br
+- Magazine Luiza + Santander + Lupo (SP)
+- MAGNESITA REFRATÁRIOS (RHI Magnesita) (MG)
+- Marcopolo S.A. (RS) — Máquinas, Equipamentos e Eletroeletrônicos
+- Marfrig Global Foods (SP) — Alimentos e Bebidas
+- Mattos Filho / Pinheiro Neto / Tauil & Chequer (SP)
+- MEC
+- MEC Idiomas (DF)
+- MECASUL (RS)
+- MEDLIVE (SP)
+- Mercedes-Benz do Brasil (SP) — Material de Transporte e Automotivo — https://www.mercedes-benz.com.br
+- MERCK (RJ)
+- Metalfrio Solutions (SP) — Máquinas, Equipamentos e Eletroeletrônicos
+- METASA (RS)
+- METRO (DF)
+- METRÔ (SP)
+- METRORIO (RJ)
+- Microsoft (SP)
+- Miller Electric (–)
+- MILLS (RJ)
+- Milplan (Consórcio MRF) (MG)
+- Milplan Engenharia (BA) — Montagem Industrial e Engenharia
+- MINASMAQUINAS (MG)
+- MINERACAO APOENA (MT)
+- Mineração Caraíba (BA) — Mineração
+- Minerva Foods (SP) — Alimentos e Bebidas — https://www.minervafoods.com
+- Ministério da Cultura - Fotografia (DF)
+- MINUANO (RS)
+- MIP Engenharia (MG) — Montagem Industrial e Engenharia
+- MIT MicroMasters Supply Chain
+- MIT OCW — https://ocw.mit.edu
+- MIT OpenCourseWare
+- Mitsubishi Electric (SP)
+- mLabs (SP)
+- MORLAN (SP)
+- Mosaic Fertilizantes (SP) — Mineração — https://www.mosaicco.com/brasil
+- Motiva (SP)
+- Mottanet (PR)
+- Moxa (SP)
+- MPE Montagens e Projetos Especiais (RJ) — Montagem Industrial e Engenharia
+- MRV + SESI SENAI
+- MSA Safety (SP)
+- MSG TRANSMISSAO (SP)
+- MULTILASER (SP)
+- MULTILOG BRASIL (SC)
+- Na Prática (RJ)
+- NADIR FIGUEIREDO (SP)
+- Nativos do Futuro - Inatel (MG)
+- NAV BRASIL (RJ)
+- NEO QUIMICA (RJ)
+- NEOBPO (SP)
+- Nexa Resources (MG) — Mineração — https://www.nexaresources.com
+- NEXANS (RJ)
+- NEXT MOBILIDADE (SP)
+- NFPA (–)
+- Nidec Global Appliance (SC)
+- NIOSH / CDC (–)
+- NOKIA SOLUTIONS (SP)
+- NORSKAN (RJ)
+- NOV (RJ)
+- NOVA AMERICA AGRICOLA (SP)
+- Nova Escola (SP)
+- Novozymes (PR)
+- NRCursos (SC)
+- NREL
+- NX GOLD (SP)
+- OAB/RJ (RJ)
+- OBA HORTIFRUTI (SP)
+- Oceânica Engenharia (RJ)
+- OEP
+- Oi (RJ)
+- Oi Futuro (RJ)
+- Oiltanking Brasil (ES)
+- Olympus - Soluções NDT
+- Olympus / Evident Scientific (SP)
+- Omron Industrial Automation (SP)
+- ONCA PUMA (PA)
+- ONCOCLÍNIC AS DO BRASIL (SP)
+- ONCOCLINICAS DO BRASIL (SP)
+- ONIP (Organização Nacional da Indústria do Petróleo) (RJ)
+- OPC Foundation
+- Open OABRJ (RJ)
+- OPITO
+- Oracle SCM Cloud Learning (SP)
+- Oxiteno / Indorama Ventures (SP) — Química
+- Pactiv Evergreen — Papel, Embalagem e Gráfica Industrial
+- PADTEC (SP)
+- PAINCO (SP)
+- PAMPLONA ALIMENTOS (SC)
+- PAO DE ACUCAR (SP)
+- Papirus Indústria de Papel (SP) — Papel, Embalagem e Gráfica Industrial — https://www.papirus.com.br
+- Paquetá Calçados (RS) — Têxtil, Calçados e Couro — https://www.paqueta.com.br
+- Parker Hannifin (Parker Academy) (SP)
+- PASCHOALOTTO (SP)
+- PASTIFICIO VILMA (MG)
+- Patient Transfer - HCX FMUSP (SP)
+- PECCIN (RS)
+- Petrobras (RJ) — Petróleo, Gás e Petroquímica — https://petrobras.com.br
+- Petrofab (SC)
+- PETRONAS (RJ)
+- Petronect (RJ)
+- PetroRecôncavo (BA)
+- PETZ (SP)
+- Phoenix Contact (SP)
+- PICCADILLY COMPANY (RS)
+- PICPAY (SP)
+- Pincéis Atlas (RS)
+- Planem Engenharia (SP) — Montagem Industrial e Engenharia — https://www.planem.com.br
+- Plant Engineering Magazine
+- PLUXEE (SP)
+- PNNL / US Department of Energy (–)
+- Portal da Indústria (SENAI SC)
+- Portal do Estagiário (Ilhabela)
+- Portal IDEA (BR)
+- Porto de Santos (SP)
+- PORTO SEGURO ASSISTENCIA (SP)
+- Portobello S.A. (SC) — Materiais de Construção e Cimento — https://www.portobello.com.br
+- Portos do Paraná (PR)
+- Portos e Navios (RJ)
+- Prefeitura da Serra (ES)
+- Prefeitura de Biguaçu (SC)
+- Prefeitura de Bom Jardim (MA)
+- Prefeitura de Caçapava (SP)
+- Prefeitura de Campina Grande (PB)
+- Prefeitura de Campinas (SP)
+- Prefeitura de Canoas (RS)
+- Prefeitura de Curitiba (PR)
+- Prefeitura de Jundiaí (SP)
+- Prefeitura de Macaé + Senai/Firjan (RJ)
+- Prefeitura de Maringá (PR)
+- Prefeitura de Porto Alegre (RS)
+- Prefeitura de Praia Grande (SP)
+- Prefeitura de São José dos Campos (SP)
+- Prefeitura de São Pedro da Aldeia (RJ)
+- Prefeitura de SP
+- Prefeitura de Vitória (ES) (ES)
+- Prefeitura de Vitória da Conquista (BA)
+- Prevenção Viva (ES)
+- PRIMATO
+- Prime Control (PR)
+- PROA Platform (SP)
+- Procurement Leaders
+- PROFIBUS International (SP)
+- Programa Senac de Gratuidade - RS (RS)
+- Projeto High Tech Course (DF)
+- PROLAGOS (SP)
+- PROSEGUR (MG)
+- PTC (RJ)
+- PUC CAMPINAS (SP)
+- PUC RIO (RJ)
+- PVGIS
+- QI Faculdade (RS)
+- Qualifica SP
+- Quartzolit / Weber (SP) — Materiais de Construção e Cimento — https://www.weber.com.br
+- Química Amparo Ltda. (SP) — Química — https://www.ype.com.br
+- Radix Engenharia (RJ)
+- Raízen (RJ)
+- RANDON (RS)
+- Randon S.A. Implementos e Participações (RS) — Material de Transporte e Automotivo
+- Ranpak Brasil (PR) — Papel, Embalagem e Gráfica Industrial
+- RASSINI (SP)
+- RBC (SP)
+- RD SAÚDE
+- RD STATION (SC)
+- Receita Federal do Brasil (DF)
+- RECORD TV (SP)
+- Rede Globo
+- REDECARD (SP)
+- Refinaria de Manguinhos (RJ) — Petróleo, Gás e Petroquímica — https://www.refit.com.br
+- ReliabilityWeb (SP)
+- Rigesa (SP) — Papel, Celulose e Embalagens — https://www.westrock.com
+- RIMA (SP)
+- RINA (RJ)
+- RIVESA (PR)
+- Rocha Terminais
+- ROCHE FARMA
+- ROCK WORLD (RJ)
+- Rockwell (SP) — https://www.rockwellautomation.com/pt-br
+- Rockwell Automation (–)
+- Rocky Mountain Institute (RMI)
+- ROGGA CONSTRUTORA (SC)
+- Romi S.A. (SP) — Máquinas, Equipamentos e Eletroeletrônicos — https://www.romi.com
+- Rosemount / Emerson (SP)
+- ROTA DAS BANDEIRAS (SP)
+- ROTA DO OESTE (MT)
+- Routledge
+- RS Qualificação Recomeçar (RS)
+- RUBI S/A (GO)
+- RUMO MALHA SUL
+- SABESP (SP)
+- SABIN MEDICINA DIAGNOSTICA (DF)
+- SACI - UFSCar
+- SAFIRA COMERCIALIZADORA (AM)
+- SAMA (MT)
+- Samarco (MG) — Mineração — https://www.samarco.com
+- Samson Control (SP)
+- Samsung (SP)
+- Sandvik Coromant (SP)
+- SANOFI MEDLEY (SP)
+- SANS ICS
+- SANSUY (SP)
+- SANTA MARIA (RS)
+- Santander + Alura + FIAP (SP)
+- Santander Open Academy
+- Santander Universidades (Becas Santander) (SP)
+- Santos Brasil (SP)
+- Santos Brasil Participações (SP)
+- SAO PAULO FC (SP)
+- SAP (SP)
+- SAPORE (SP)
+- SAPURA NAVEGACAO (RJ)
+- SASCAR (SP)
+- SBM Offshore (RJ)
+- Schneider Electric Brasil (SP) — https://www.se.com/br/pt/
+- SCHULER (SP)
+- Schuler Prensas (SP) — Máquinas, Equipamentos e Eletroeletrônicos
+- Schweitzer Engineering Laboratories (–) — https://www.selinc.com/br
+- Sealed Air Brasil (SP) — Papel, Embalagem e Gráfica Industrial
+- Sebrae (DF)
+- Sebrae - marketing digital e redes sociais (DF)
+- Sebrae - Venda em Marketplaces (DF)
+- Sebrae Play
+- Secretaria da Mulher do RJ (RJ)
+- Secult-MG (MG)
+- SEDET-DF (Governo do Distrito Federal) (DF)
+- SEEDF (Secretaria de Educação do DF) (DF)
+- Seequent (Leapfrog) (RJ)
+- Senac - Plataforma Orango-30 (DF)
+- Senac Sergipe (SE)
+- SENAI (DF)
+- SENAI / SESI EaD (ES)
+- SENAI Ceará
+- SENAI CETIQT - Programa Mover (RJ)
+- SENAI CIMATEC (Bahia) (BA)
+- SENAI Rio Grande do Sul (RS)
+- Senai-DF (DF)
+- SENAI-RN / FAETI (RN)
+- Senar
+- Senar Goiás - Sensoriamento Remoto (GO)
+- SENCE (Chile)
+- Serasa Experian / Transforme-se (SP)
+- Sesc Digital (SP)
+- Sesc Doca (PA) (PA)
+- SESI ES
+- SESI SP
+- SG COMERCIO EXTERIOR (MG)
+- SGA NITEROI (RJ)
+- SGS Industrial (Divisão END) (SP)
+- Shearwater GeoServices (RJ)
+- Shell (Projetos de Baixo Carbono) (RJ)
+- Sherwin (SP)
+- Sicredi na Comunidade
+- Sicredi UniEstados
+- Siemens (–) — https://www.siemens.com/br/pt
+- Siemens Gamesa (SP)
+- Siemens Xcelerator Academy (SP)
+- Sigma Lithium (SP) — Mineração
+- SIMM EMPREENDIMENTOS (BA)
+- Sindicato dos Bancários da Baixada
+- Sinobras — Siderúrgica Norte Brasil (PA) — Siderurgia e Metalurgia
+- Sistema Fiep (PR)
+- Sistema FIERGS (RS)
+- SLB (Schlumberger) (RJ)
+- SMA Solar Academy (SP)
+- SMA Solar Technology (–)
+- SMARTFIT (SP)
+- SMC Automação do Brasil (SP)
+- Smurfit Westrock Brasil (SC) — Papel, Celulose e Embalagens; Papel, Embalagem e Gráfica Industrial — https://www.smurfitwestrock.com
+- Solar Energy International (–)
+- Solvay / Rhodia Brasil (SP)
+- SOORO (PR)
+- Sotreq (Divisão de Petróleo e Marítimo) (RJ)
+- SPE (RJ)
+- Spirax Sarco (–)
+- SPS Ceará (CE)
+- STATKRAFT COMERCIALIZACAO (SC)
+- Stellantis (RJ) — Material de Transporte e Automotivo — https://www.stellantis.com/br
+- Stolthaven Terminais (Grupo Stolt-Nielsen) (SP)
+- Suatrans (Grupo Ambipar) (SP)
+- Subsea7 (RJ)
+- Subsea7 Gestão Brasil (RJ)
+- SUPER ABC (MG)
+- SUPER IMEC (RS)
+- SUPERVIA (RJ)
+- Survitec Group
+- Suzano (SP) — Papel, Celulose e Embalagens — https://www.suzano.com.br
+- Swagelok (SP)
+- SYLVAMO (SP)
+- TABOCAS (MG)
+- TANAC S/A (RS)
+- Teadit (RJ)
+- TECBAN (SP)
+- TechnipFMC (Serviços de Processo) (RS)
+- Teclog (Tecnologia e Logística) (SP)
+- Tecnotextil (Linha Levtec) (SP)
+- TECON SUAPE (PE)
+- TEGMA (SP)
+- TELEFÔNICA (VIVO) (SP)
+- Telemont Engenharia de Telecomunicações (MT) — Montagem Industrial e Engenharia
+- TEMA (Tubular Exchanger Manufacturers Association)
+- Tenaris (SP)
+- TENDA ATACADO (SP)
+- TERMOMECANICA (SP)
+- Ternium Brasil (RS) — Siderurgia e Metalurgia — https://www.ternium.com.br
+- TERRACAP (DF)
+- Tetra Pak Brasil (SP) — Papel, Embalagem e Gráfica Industrial — https://www.tetrapak.com/pt-br
+- TEVISA (RJ)
+- TGS / CGG / PGS (RJ)
+- TICKET (SP)
+- TIM S/A (RJ)
+- Tinkercad + Arduino — https://www.tinkercad.com
+- TIVIT + DIO (SP)
+- TLV (SP)
+- TODESCHINI (RS)
+- TOK & STOK (SP)
+- Topsoe (Haldor Topsoe) (RJ)
+- Toyota Brasil (SP) — Material de Transporte e Automotivo — https://www.toyota.com.br
+- Tractian (SP)
+- TRAMONTINA CUTELARIA (RS)
+- Tramontina S.A. (RS) — Têxtil, Calçados e Couro
+- Transpetro (RJ)
+- TRATORNEW (PR)
+- TRINITY ENERGIA (SP)
+- Trybe (SP)
+- TSEA Energia (MG)
+- Tupy S.A. (SC) — Siderurgia e Metalurgia
+- TWI — The Welding Institute (–)
+- U&M (RJ)
+- UCS (RS)
+- Udemy (SP)
+- UEMA - Plataforma Eskada (MA)
+- UFES - Moocqueca-46 (ES)
+- UFMG (MG)
+- UFRGS Lúmina (BR) — https://www.ufrgs.br/lumina
+- UFRN
+- UFSC
+- UFSM - MOOC Acolhimento (RS)
+- UFT e UFMG - Dislexia (TO)
+- ULTRACARGO LOGISTICA (SP)
+- Ultrapar (Ultragaz) (SP)
+- Ultrapar / Ipiranga (SP) — Petróleo, Gás e Petroquímica
+- UNESP Aberta (SP)
+- UnIBP (RJ)
+- UNICAFE (SP)
+- Unicamp
+- Unicamp - Rumo ao Cálculo (SP)
+- Unieducar (CE)
+- Unifor (CE) (CE)
+- Unigel (SP) — Petróleo, Gás e Petroquímica — https://www.unigel.com.br
+- UNINASSAU (PE)
+- Uninter (PR)
+- Unipar (SP) — Química — https://www.unipar.com
+- UNIPAR INDUPA - ELCLOR (SP)
+- UniPetro (SP)
+- UNISA (SP)
+- UNISAGRADO - Inteligência Emocional (SP)
+- UNISANTOS (SP)
+- UNISANTOS — Direito Marítimo (SP)
+- UniSenai PR (PR)
+- Universal Robots (–)
+- UOL (SP)
+- Usiminas (MG) — Siderurgia e Metalurgia
+- Usina Jacarezinho (PR)
+- USINA SANTO ANTÔNIO
+- USINA SAO JOAO (SP)
+- USINA SÃO JOÃO
+- USINA SAO MANOEL (SP)
+- USP (SP)
+- USP e-Aulas / Coursera (SP) — https://eaulas.usp.br
+- USP/ESALQ (SP)
+- V.Ships Brasil (V.Group) (RJ)
+- Vale S.A. (RJ) — Mineração — https://vale.com
+- Vallourec Soluções Tubulares do Brasil (MG) — Siderurgia e Metalurgia
+- VALORE (SP)
+- Valve World Academy
+- Vaportec (SP)
+- VAST INFRAESTRUTURA
+- VEDACIT (OTTO BAUMGART)
+- Veduca (SP)
+- VEGA (–)
+- VERRA
+- Vestas (–)
+- Vestas Academy (SP)
+- Via Certa (SP)
+- VIAÇÃO METRÓPOLE PAULISTA (SP)
+- Viacao Metropole Paulista S/A (SP)
+- VIACAO PIRACICABANA (SP)
+- Vibra Energia (RJ) — Petróleo, Gás e Petroquímica — https://www.vibraenergia.com.br
+- Vicunha (SP)
+- Vicunha Têxtil (CE) — Têxtil, Calçados e Couro — https://www.vicunha.com.br
+- VIGOR (SP)
+- Viking Life (RJ)
+- Villares Metals (SP) — Siderurgia e Metalurgia — https://www.villaresmetals.com.br
+- VINICULA SALTON (RS)
+- VISION ENGENHARIA (MG)
+- VITORIA DIESEL (ES)
+- Vivo (SP)
+- VLI Logística (MG)
+- VLI Multimodal (MG)
+- Voestalpine Böhler Welding (RS)
+- Volkswagen do Brasil (SP) — Material de Transporte e Automotivo — https://www.vw.com.br
+- Votorantim Cimentos (SP) — Materiais de Construção e Cimento — https://www.votorantimcimentos.com.br
+- VR BENEFICIOS (SP)
+- Waygate Technologies (ex-GE Inspection) (RJ)
+- WDC NETWORKS (SP)
+- Weatherford (RJ)
+- WEG (SC) — Máquinas, Equipamentos e Eletroeletrônicos — https://www.weg.net/institutional/BR/pt/
+- Well Intervention Association
+- WHIRLPOOL
+- Wilson Sons (Apoio Marítimo) (RJ)
+- WINE.COM.BR (ES)
+- WLM (RJ)
+- WOMA (Grupo Kärcher) / NLB Corporation
+- Wood (Wood Group) (RJ)
+- YAKULT (SP)
+- Yokogawa (SP) — https://www.yokogawa.com/br/
+- Zumbi Digital (SP)
+- Zurich (MG)
+
+## Normas e referências (266)
+
+A lista não é repetida aqui; está em https://projetoindustrial.github.io/industriaedu/texto/normas.html e em https://projetoindustrial.github.io/industriaedu/texto/dados/normas.csv (só metadados; normas pagas não são reproduzidas).
+
+## Aviso
+Dados do banco do portal (exportação de 22/07/2026, versão v226). Gerado em 2026-11-29. Links externos e ofertas de cursos mudam: confirme antes de contar com eles. Detalhes de cada perfil (campo de atuação, graduações, normas) em https://projetoindustrial.github.io/industriaedu/texto/dados/perfis.jsonl.
