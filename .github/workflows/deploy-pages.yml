@@ -27,7 +27,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Montar o artefato só com o que o navegador usa
         # O app carrega index.html, app.bundle.js, vendor/ e favicon (a aba de Vagas aponta para o Painel; D16).
         # O código-fonte (App.jsx, views/, components/, context/, data/, utils/, theme/, lib/, apiClient.js, db.js)
