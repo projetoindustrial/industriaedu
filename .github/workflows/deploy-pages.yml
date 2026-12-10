@@ -37,7 +37,7 @@ jobs:
           cp portal/index.html portal/app.bundle.js portal/favicon.svg portal/og.png portal/llms.txt portal/robots.txt portal/sitemap.xml _site/
           cp -r portal/texto portal/legal portal/vendor _site/
       - name: Upload _site/ as Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: "_site"
       - name: Deploy to GitHub Pages
