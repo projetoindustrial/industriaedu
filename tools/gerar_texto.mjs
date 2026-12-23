@@ -194,7 +194,7 @@ gravar("llms.txt", `# IndústriaEDU
 - [Projeto Industrial](https://projetoindustrial.github.io/llms.txt): demais sites da família
 
 ## Relacionados
-- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt): 13 mil cursos em 62 trilhas
+- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt): cursos gratuitos em 62 trilhas
 - [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/llms.txt): cursos e instituições da Rede Federal EPCT
 - [Painel de Vagas](https://projetoindustrial.github.io/vagas/llms.txt): vagas e canais de candidatura do setor
 - [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt): fontes de palestras, webinars e eventos
