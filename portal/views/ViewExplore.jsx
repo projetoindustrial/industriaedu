@@ -35,7 +35,7 @@ export function ViewExplore({favorites,toggleFav,globalQ=""}){
       if(layer!=="all"&&s.layer!==layer) return false;
       if(sector!=="Todos"&&s.sector!==sector) return false;
       if(fmt!=="Todos"&&s.format!==fmt) return false;
-      if(dataLayer==="free"&&s.data_layer!=="primary") return false;
+      if(dataLayer==="free"&&s.free!=null&&!s.free) return false;
       if(onlyFav&&!favorites.has(s.id)) return false;
       if(noReg&&s.cadastro!==false) return false;
       if(lang!=="Todos"&&!(s.lang&&s.lang.includes(lang))) return false;
@@ -157,7 +157,7 @@ export function ViewExplore({favorites,toggleFav,globalQ=""}){
             {filtered.length===0&&(
               <div style={{gridColumn:"1/-1",textAlign:"center",color:C.faint,padding:"50px 20px",fontSize:14}}>
                 Nenhuma fonte com esses filtros.<br/>
-                <button onClick={()=>{setLayer("all");setSector("Todos");setFmt("Todos");setLang("Todos");setNoReg(false);setDataLayer("free");setFav(false);setQ("");}}
+                <button onClick={()=>{setLayer("all");setSector("Todos");setFmt("Todos");setLang("Todos");setNoReg(false);setDataLayer("all");setFav(false);setQ("");}}
                   style={{...btn(C.border,C.muted),marginTop:12}}>Limpar filtros</button>
               </div>
             )}
