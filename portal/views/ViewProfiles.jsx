@@ -3,7 +3,7 @@
 // Extraído de App.jsx na Etapa 7 da quebra do monólito (D98/D105, 05/07/2026).
 // Extração feita por script a partir do texto original (lição do D104: nunca reconstruir de
 // memória) — só a assinatura da função (function -> export function) foi tocada.
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo, useEffect, useRef } from "react";
 import { C, pill, card, btn, SEL } from "../theme/tokens.js";
 import { useData } from "../context/DataContext.js";
 import { TierBadge } from "../components/badges.jsx";
@@ -15,6 +15,16 @@ import { fmtMoeda, fmtNum } from "../utils/helpers.js";
 export function ViewProfiles({pendingProfile, onPendingConsumed}){
   const {profiles,atlasTrails,technical,mercadoTrabalho,navigateTo,eliteProfiles}=useData();
   const [selected,setSelected]=useState(null);
+  // Link direto: #/profiles/<id>
+  const idDaURL=useRef((/^#\/profiles\/(.+)$/.exec(window.location.hash)||[])[1]);
+  useEffect(()=>{
+    if(idDaURL.current && profiles.length){
+      const p=profiles.find(x=>String(x.id)===decodeURIComponent(idDaURL.current));
+      idDaURL.current=undefined; if(p) setSelected(p);
+    } else if(!idDaURL.current && window.location.hash.startsWith("#/profiles")){
+      window.history.replaceState(null,"",selected?"#/profiles/"+encodeURIComponent(selected.id):"#/profiles");
+    }
+  },[selected,profiles]); // eslint-disable-line
   const [filterTier,setTier]=useState("all");
   const [trailDetail,setTrailDetail]=useState(null);
   const [q,setQ]=useState("");

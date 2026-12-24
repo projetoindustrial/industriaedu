@@ -1,7 +1,7 @@
 // components/TrailCard.jsx — card de uma trilha do catálogo CNCT, com etapas expansíveis.
 // Extraído de App.jsx na Etapa 3 da quebra do monólito (D98/D101, 05/07/2026).
 // SP-45 (15/07): cada etapa pode mostrar "onde estudar" (trail_escola_links+escola_sources).
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { C, pill, card, btn } from "../theme/tokens.js";
 import { useData } from "../context/DataContext.js";
 import { SourceCard } from "./SourceCard.jsx";
@@ -24,7 +24,12 @@ const sectionText = { margin:"0 0 8px", fontSize:11, color:C.dim, lineHeight:1.6
 
 export function TrailCard({trail,favorites,toggleFav}){
   const {sourceMap} = useData();
-  const [open,setOpen]=useState(false);
+  // Link direto: #/trails/<id>
+  const link = "#/trails/" + encodeURIComponent(trail.id);
+  const [open,setOpen]=useState(()=>window.location.hash===link);
+  const ref=useRef(null);
+  useEffect(()=>{ if(window.location.hash===link && ref.current) ref.current.scrollIntoView(); },[]); // eslint-disable-line
+  const alternar=()=>{ window.history.replaceState(null,"",open?"#/trails":link); setOpen(!open); };
   const [stepSel,setStepSel]=useState(null);
   const [showProjeto,setShowProjeto]=useState(false);
   const projeto = PROJETOS_FINAIS[trail.id];
@@ -37,7 +42,7 @@ export function TrailCard({trail,favorites,toggleFav}){
   const hasPT=trail.steps.some(s=>s.ids.some(id=>sourceMap[id]?.lang?.includes("PT")));
   const hasFree=trail.steps.some(s=>s.ids.some(id=>!sourceMap[id]?.cadastro));
   return (
-    <div style={{...card(trail.color+"44"),transition:"border-color .2s"}}>
+    <div ref={ref} style={{...card(trail.color+"44"),transition:"border-color .2s",scrollMarginTop:60}}>
       <div style={{height:3,background:`linear-gradient(90deg,${trail.color},${trail.color}44,transparent)`}}/>
       <div style={{padding:"16px 18px"}}>
         <div style={{display:"flex",alignItems:"flex-start",justifyContent:"space-between",gap:10,marginBottom:10}}>
@@ -111,7 +116,7 @@ export function TrailCard({trail,favorites,toggleFav}){
             </div>
           </div>
         )}
-        <button onClick={()=>setOpen(o=>!o)}
+        <button onClick={alternar}
           style={{...btn(open?trail.color+"33":C.surface,trail.color,trail.color+"44"),width:"100%"}}>
           {open?"▲ Fechar trilha":"▼ Ver etapas da trilha"}
         </button>
