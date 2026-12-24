@@ -45,7 +45,7 @@ import { ViewVagas } from "./views/ViewVagas.jsx";
 export default function App(){
   // Link direto por seção: #/explore, #/trails etc.
   const secaoDaURL = () => {
-    const m = /^#\/([a-z]+)$/.exec(window.location.hash);
+    const m = /^#\/([a-z]+)(?:\/.+)?$/.exec(window.location.hash);
     const v = m && m[1];
     return ["explore","trails","catalogo","profiles","gaps","sectors","guide","empresas","mercado","vagas"].includes(v) ? v : "home";
   };
