@@ -31,13 +31,15 @@ export async function loadCore() {
   // ACHADOS_QUALIDADE_DADO_SESSAO_SITE_26-09.md na branch docs-internos) — filtro aqui
   // no cliente pra não depender de redeploy do Worker; worker/src/loadTrails.js já
   // recebeu o mesmo filtro do lado do servidor pra quando o Worker for republicado.
+  const comSetor = (s) => (s.sector ? s : { ...s, sector: "Sem setor" });
+
   const trailsSemStub = trails.filter((t) => t.id !== "TRL-TI-007");
 
   return {
-    social: socialBundle.social,
+    social: socialBundle.social.map(comSetor),
     tagColors: socialBundle.tagColors,
     formatMeta: socialBundle.formatMeta,
-    technical: technicalBundle.technical,
+    technical: technicalBundle.technical.map(comSetor),
     trails: trailsSemStub, profiles, guideBlocks, atlasTrails, eliteProfiles, normasCatalogo,
     complementarity, sectorFato, companies, mercadoTrabalho, sinaisMercado, panoramaUF,
   };

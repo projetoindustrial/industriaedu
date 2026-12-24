@@ -43,7 +43,26 @@ import { ViewVagas } from "./views/ViewVagas.jsx";
 // ─── ROOT ─────────────────────────────────────────────────────────────────────
 
 export default function App(){
-  const [view,setView]   = useState("home");
+  // Link direto por seção: #/explore, #/trails etc.
+  const secaoDaURL = () => {
+    const m = /^#\/([a-z]+)$/.exec(window.location.hash);
+    const v = m && m[1];
+    return ["explore","trails","catalogo","profiles","gaps","sectors","guide","empresas","mercado","vagas"].includes(v) ? v : "home";
+  };
+  const [view,setView]   = useState(secaoDaURL);
+  useEffect(()=>{
+    const h = () => { if(!window.location.hash || window.location.hash.startsWith("#/")) setView(secaoDaURL()); };
+    window.addEventListener("hashchange", h);
+    return () => window.removeEventListener("hashchange", h);
+  },[]);
+  useEffect(()=>{
+    if(view !== secaoDaURL()) window.history.pushState(null,"", view==="home" ? window.location.pathname+window.location.search : "#/"+view);
+  },[view]);
+  useEffect(()=>{
+    const h = () => setView(secaoDaURL());
+    window.addEventListener("popstate", h);
+    return () => window.removeEventListener("popstate", h);
+  },[]);
   const [favs,setFavs]   = useState(new Set());
 
   // ── Carregamento de dados (M-01): via API do Worker (fato-portal-api), ponto de entrada único ──
