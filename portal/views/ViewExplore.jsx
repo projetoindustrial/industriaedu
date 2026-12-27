@@ -39,11 +39,11 @@ export function ViewExplore({favorites,toggleFav,globalQ=""}){
       if(onlyFav&&!favorites.has(s.id)) return false;
       if(noReg&&s.cadastro!==false) return false;
       if(lang!=="Todos"&&!(s.lang&&s.lang.includes(lang))) return false;
-      if(q){const qL=q.toLowerCase();return s.company.toLowerCase().includes(qL)||s.program.toLowerCase().includes(qL)||s.sector.toLowerCase().includes(qL)||(s.tags||[]).some(t=>t.toLowerCase().includes(qL))||(s.cnct||[]).some(t=>t.toLowerCase().includes(qL));}
+      if(q){const qL=q.toLowerCase();return [s.company,s.program,s.sector,...(s.tags||[]),...(s.cnct||[])].some(v=>String(v??"").toLowerCase().includes(qL));}
       return true;
     });
-    if(sortBy==="company")  out=[...out].sort((a,b)=>a.company.localeCompare(b.company,"pt"));
-    if(sortBy==="sector")   out=[...out].sort((a,b)=>a.sector.localeCompare(b.sector,"pt"));
+    if(sortBy==="company")  out=[...out].sort((a,b)=>String(a.company??"").localeCompare(String(b.company??""),"pt"));
+    if(sortBy==="sector")   out=[...out].sort((a,b)=>String(a.sector??"").localeCompare(String(b.sector??""),"pt"));
     if(sortBy==="no-reg")   out=[...out].sort((a,b)=>(a.cadastro?1:0)-(b.cadastro?1:0));
     if(sortBy==="pt-first") out=[...out].sort((a,b)=>(b.lang?.includes("PT")?1:0)-(a.lang?.includes("PT")?1:0));
     return out;
