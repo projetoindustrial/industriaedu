@@ -2,6 +2,7 @@
 // Extraído de App.jsx na Etapa 5 da quebra do monólito (D98/D103, 05/07/2026).
 import { C, pill, btn } from "../theme/tokens.js";
 import { useData } from "../context/DataContext.js";
+import { CardHistoria } from "../components/CardHistoria.jsx";
 
 export function ViewHome({setView}){
   const {all,trails,sectorsTech} = useData();
@@ -41,6 +42,7 @@ export function ViewHome({setView}){
           </div>
         ))}
       </div>
+      <CardHistoria/>
       <div style={{marginBottom:12,display:"flex",alignItems:"center",gap:10}}>
         <div style={{width:3,height:18,background:C.purple,borderRadius:2}}/>
         <span style={{fontSize:14,fontWeight:700,color:C.text}}>Trilhas de Carreira</span>
