@@ -1,0 +1,410 @@
+[
+ {
+  "id": 1,
+  "tema": "rolamentos",
+  "titulo": "Esferas nos cadernos de Da Vinci",
+  "texto": "Entre 1493 e 1497, no Códice Madrid I, Leonardo da Vinci desenhou um mancal de empuxo com esferas mantidas afastadas por roletes, para que não se chocassem.",
+  "fonte": "https://museoleonardiano.it/en/?p=7118",
+  "status": "corrigido"
+ },
+ {
+  "id": 2,
+  "tema": "rolamentos",
+  "titulo": "Patente para carruagens",
+  "texto": "Em 1794, o britânico Philip Vaughan patenteou um rolamento de esferas para eixos de carruagens.",
+  "fonte": "https://en.wikipedia.org/wiki/Philip_Vaughan",
+  "status": "confirmado"
+ },
+ {
+  "id": 3,
+  "tema": "rolamentos",
+  "titulo": "Esferas quase perfeitas",
+  "texto": "Em 1883, o alemão Friedrich Fischer desenvolveu uma máquina para retificar esferas de aço em grande quantidade.",
+  "fonte": "https://en.wikipedia.org/wiki/Friedrich_Fischer",
+  "status": "confirmado"
+ },
+ {
+  "id": 4,
+  "tema": "hidraulica",
+  "titulo": "Princípio de Pascal",
+  "texto": "No século XVII, Blaise Pascal descreveu que a pressão aplicada a um fluido confinado se transmite em todas as direções.",
+  "fonte": "https://en.wikipedia.org/wiki/Pascal%27s_law",
+  "status": "confirmado"
+ },
+ {
+  "id": 5,
+  "tema": "hidraulica",
+  "titulo": "A prensa de Bramah",
+  "texto": "Em 1795, o inglês Joseph Bramah patenteou uma prensa hidráulica.",
+  "fonte": "https://en.wikipedia.org/wiki/Joseph_Bramah",
+  "status": "confirmado"
+ },
+ {
+  "id": 6,
+  "tema": "hidraulica",
+  "titulo": "Equação de Bernoulli",
+  "texto": "Em 1738, Daniel Bernoulli publicou o livro Hydrodynamica, base da relação entre pressão e velocidade nos fluidos.",
+  "fonte": "https://www.britannica.com/topic/Hydrodynamica",
+  "status": "confirmado"
+ },
+ {
+  "id": 7,
+  "tema": "hidraulica",
+  "titulo": "Número de Reynolds",
+  "texto": "Em 1883, Osborne Reynolds usou um filete de tinta em um tubo de vidro para estudar a passagem do escoamento laminar ao turbulento.",
+  "fonte": "https://www.aps.org/apsnews/2020/03/this-month-in-physics-history",
+  "status": "confirmado"
+ },
+ {
+  "id": 8,
+  "tema": "pneumatica",
+  "titulo": "Correio por ar",
+  "texto": "No século XIX, cidades como Londres e Paris usaram tubos pneumáticos para enviar mensagens.",
+  "fonte": "https://secretparisien.com/en/la-poste-pneumatique-de-paris/",
+  "status": "confirmado"
+ },
+ {
+  "id": 9,
+  "tema": "pneumatica",
+  "titulo": "Freio a ar",
+  "texto": "George Westinghouse patenteou em 1869 um freio a ar comprimido para trens.",
+  "fonte": "https://www.wired.com/2012/03/march-5-1872-westinghouse-gives-railroads-a-brake/",
+  "status": "confirmado"
+ },
+ {
+  "id": 10,
+  "tema": "vapor",
+  "titulo": "A máquina de Newcomen",
+  "texto": "Em 1712, a máquina a vapor de Thomas Newcomen começou a bombear água de minas na Inglaterra.",
+  "fonte": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine",
+  "status": "confirmado"
+ },
+ {
+  "id": 11,
+  "tema": "vapor",
+  "titulo": "Condensador separado",
+  "texto": "Em 1769, James Watt patenteou o condensador separado, que reduziu muito o consumo de carvão.",
+  "fonte": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+  "status": "confirmado"
+ },
+ {
+  "id": 12,
+  "tema": "vapor",
+  "titulo": "Explosão do Sultana",
+  "texto": "Em 1865, caldeiras do navio a vapor Sultana explodiram no rio Mississippi, matando mais de mil pessoas.",
+  "fonte": "https://www.battlefields.org/learn/articles/sultana-disaster",
+  "status": "confirmado"
+ },
+ {
+  "id": 13,
+  "tema": "vapor",
+  "titulo": "Código de caldeiras",
+  "texto": "A ASME publicou a primeira edição de seu código de caldeiras no período de 1914 a 1915, após muitos acidentes.",
+  "fonte": "https://www.asme.org/about-asme/engineering-history/landmarks/138-asme-boiler-and-pressure-vessel-code",
+  "status": "confirmado"
+ },
+ {
+  "id": 14,
+  "tema": "petroleo",
+  "titulo": "Poço de Drake",
+  "texto": "Em 1859, Edwin Drake perfurou em Titusville, nos EUA, um poço que marcou o início da indústria moderna do petróleo.",
+  "fonte": "https://en.wikipedia.org/wiki/Edwin_Drake",
+  "status": "confirmado"
+ },
+ {
+  "id": 15,
+  "tema": "petroleo",
+  "titulo": "Lobato",
+  "texto": "Em janeiro de 1939, o petróleo jorrou em Lobato, em Salvador, de um poço de 210 metros: a primeira descoberta no Brasil.",
+  "fonte": "https://revistapesquisa.fapesp.br/retrato-das-rochas-que-formam-o-pais/",
+  "status": "corrigido"
+ },
+ {
+  "id": 16,
+  "tema": "petroleo",
+  "titulo": "Nasce a Petrobras",
+  "texto": "A Petrobras foi criada em 3 de outubro de 1953, pela Lei 2.004.",
+  "fonte": "https://pt.wikipedia.org/wiki/Lei_Federal_do_Brasil_2004_de_1953",
+  "status": "confirmado"
+ },
+ {
+  "id": 17,
+  "tema": "petroleo",
+  "titulo": "Craqueamento Burton",
+  "texto": "Em 1913, o processo de craqueamento térmico de William Burton aumentou o rendimento de gasolina nas refinarias.",
+  "fonte": "https://www.britannica.com/biography/William-Merriam-Burton",
+  "status": "confirmado"
+ },
+ {
+  "id": 18,
+  "tema": "petroquimica",
+  "titulo": "Gás olefiante",
+  "texto": "Em 1795, químicos holandeses estudaram o eteno obtido do etanol. O líquido oleoso que ele forma com cloro inspirou o nome gás olefiante.",
+  "fonte": "https://www.newworldencyclopedia.org/entry/Ethylene",
+  "status": "confirmado"
+ },
+ {
+  "id": 19,
+  "tema": "petroquimica",
+  "titulo": "Plástico verde",
+  "texto": "Em 2010, a Braskem inaugurou em Triunfo (RS) uma planta de eteno de etanol com capacidade de 200 mil toneladas por ano.",
+  "fonte": "https://www.braskem.com.br/europe/circular-economy-detail/Braskem-Inaugurates-Green-Ethylene-Plant-Triunfo-Becoming-Global-Biopolymer-Leader",
+  "status": "confirmado"
+ },
+ {
+  "id": 20,
+  "tema": "polimeros",
+  "titulo": "Polietileno por acaso",
+  "texto": "Em 1933, pesquisadores da ICI obtiveram polietileno em um experimento sob alta pressão.",
+  "fonte": "https://www.wired.com/2012/03/march-27-1933-just-one-word-plastics/",
+  "status": "confirmado"
+ },
+ {
+  "id": 21,
+  "tema": "polimeros",
+  "titulo": "Baquelite",
+  "texto": "Em 1907, Leo Baekeland desenvolveu a baquelite, um dos primeiros plásticos totalmente sintéticos.",
+  "fonte": "https://www.acs.org/education/whatischemistry/landmarks/bakelite.html",
+  "status": "confirmado"
+ },
+ {
+  "id": 22,
+  "tema": "polimeros",
+  "titulo": "Náilon",
+  "texto": "Wallace Carothers e sua equipe na DuPont criaram o náilon nos anos 1930.",
+  "fonte": "https://www.sciencehistory.org/historical-profile/wallace-hume-carothers",
+  "status": "confirmado"
+ },
+ {
+  "id": 23,
+  "tema": "polimeros",
+  "titulo": "Teflon",
+  "texto": "Em 1938, Roy Plunkett descobriu o PTFE ao abrir um cilindro que deveria conter apenas gás.",
+  "fonte": "https://en.wikipedia.org/wiki/Roy_J._Plunkett",
+  "status": "confirmado"
+ },
+ {
+  "id": 24,
+  "tema": "polimeros",
+  "titulo": "Vulcanização",
+  "texto": "Em 1839, Charles Goodyear descobriu que o aquecimento com enxofre tornava a borracha mais estável.",
+  "fonte": "https://corporate.goodyear.com/en-US/about/history/charles-goodyear-story.html",
+  "status": "confirmado"
+ },
+ {
+  "id": 25,
+  "tema": "espectroscopia",
+  "titulo": "Luz invisível",
+  "texto": "Em 1800, William Herschel detectou radiação infravermelha usando termômetros além do vermelho do espectro solar.",
+  "fonte": "https://www.aps.org/apsnews/2024/02/william-herschel-invisible-light",
+  "status": "confirmado"
+ },
+ {
+  "id": 26,
+  "tema": "espectroscopia",
+  "titulo": "A transformada rápida",
+  "texto": "O algoritmo FFT, publicado por Cooley e Tukey em 1965, ajudou a tornar prática a espectroscopia FT-IR.",
+  "fonte": "https://research.ibm.com/blog/how-ibm-research-first-demonstrated-the-revolutionary-cooley-tukey-fft",
+  "status": "confirmado"
+ },
+ {
+  "id": 27,
+  "tema": "quimica",
+  "titulo": "Haber-Bosch",
+  "texto": "Em 1913, a BASF iniciou em Oppau a produção industrial de amônia pelo processo Haber-Bosch.",
+  "fonte": "https://www.basf.com/ie/en/media/science-around-us/fertilizer-out-of-thin-air",
+  "status": "confirmado"
+ },
+ {
+  "id": 28,
+  "tema": "metalurgia",
+  "titulo": "Conversor Bessemer",
+  "texto": "Em 1856, Henry Bessemer patenteou um processo que barateou a produção de aço em grande escala.",
+  "fonte": "https://www.britannica.com/biography/Henry-Bessemer",
+  "status": "confirmado"
+ },
+ {
+  "id": 29,
+  "tema": "metalurgia",
+  "titulo": "Aço inoxidável",
+  "texto": "Em 1913, Harry Brearley produziu em Sheffield uma liga de aço com cromo resistente à corrosão.",
+  "fonte": "https://www.wired.com/2010/08/0813first-stainless-steel/",
+  "status": "confirmado"
+ },
+ {
+  "id": 30,
+  "tema": "automacao",
+  "titulo": "Regulador centrífugo",
+  "texto": "Em 1788, Watt adotou um regulador de esferas para controlar a velocidade de máquinas a vapor.",
+  "fonte": "https://en.wikipedia.org/wiki/Centrifugal_governor",
+  "status": "confirmado"
+ },
+ {
+  "id": 31,
+  "tema": "rolamentos",
+  "titulo": "Rolamento cônico de Timken",
+  "texto": "Em 1898, Henry Timken patenteou um rolamento de rolos cônicos capaz de suportar cargas radiais e axiais em eixos de veículos.",
+  "fonte": "https://patents.google.com/patent/US606635",
+  "status": "confirmado"
+ },
+ {
+  "id": 32,
+  "tema": "hidraulica",
+  "titulo": "Turbina Pelton",
+  "texto": "Em 1880, Lester Pelton patenteou uma turbina de ação em que jatos d'água incidem sobre conchas duplas.",
+  "fonte": "https://en.wikipedia.org/wiki/Lester_Allan_Pelton",
+  "status": "confirmado"
+ },
+ {
+  "id": 33,
+  "tema": "pneumatica",
+  "titulo": "Metrô pneumático de Beach",
+  "texto": "Em 1870, Alfred Beach abriu em Nova York um curto túnel de metrô movido a ar comprimido como demonstração.",
+  "fonte": "https://www.scientificamerican.com/article/the-first-subway-in-new-york-city-was-a-cylindrical-car-pushed-by-air/",
+  "status": "confirmado"
+ },
+ {
+  "id": 34,
+  "tema": "vapor",
+  "titulo": "Turbina de Parsons",
+  "texto": "Em 1884, Charles Parsons patenteou uma turbina a vapor de múltiplos estágios, mais compacta que as máquinas alternativas da época.",
+  "fonte": "https://en.wikipedia.org/wiki/Charles_Algernon_Parsons",
+  "status": "confirmado"
+ },
+ {
+  "id": 35,
+  "tema": "petroleo",
+  "titulo": "Craqueamento catalítico Houdry",
+  "texto": "Em 1937, a Sun Oil colocou em operação, em Marcus Hook (EUA), a primeira unidade comercial de craqueamento catalítico pelo processo Houdry.",
+  "fonte": "https://findingaids.library.upenn.edu/records/SCIHIST_1998.016",
+  "status": "corrigido"
+ },
+ {
+  "id": 36,
+  "tema": "petroquimica",
+  "titulo": "PVC",
+  "texto": "Em 1913, Fritz Klatte patenteou o PVC; sua produção em escala industrial ganhou força nos anos 1930.",
+  "fonte": "https://en.wikipedia.org/wiki/Fritz_Klatte",
+  "status": "confirmado"
+ },
+ {
+  "id": 37,
+  "tema": "polimeros",
+  "titulo": "Poliestireno",
+  "texto": "Em 1839, Eduard Simon isolou o estireno; o poliestireno passou a ser produzido industrialmente no século XX.",
+  "fonte": "https://en.wikipedia.org/wiki/Eduard_Simon",
+  "status": "confirmado"
+ },
+ {
+  "id": 38,
+  "tema": "espectroscopia",
+  "titulo": "Espectroscopia de emissão",
+  "texto": "Em 1859, Kirchhoff e Bunsen mostraram que as linhas espectrais podiam identificar elementos químicos.",
+  "fonte": "https://www.sciencehistory.org/education/scientific-biographies/robert-bunsen-and-gustav-kirchhoff/",
+  "status": "confirmado"
+ },
+ {
+  "id": 39,
+  "tema": "quimica",
+  "titulo": "Processo Solvay",
+  "texto": "Em 1861, Ernest Solvay patenteou um processo para produzir carbonato de sódio a partir de salmoura e calcário.",
+  "fonte": "https://www.britannica.com/biography/Ernest-Solvay",
+  "status": "confirmado"
+ },
+ {
+  "id": 40,
+  "tema": "metalurgia",
+  "titulo": "Forno elétrico a arco",
+  "texto": "Em 1900, Paul Héroult desenvolveu um forno elétrico a arco para a produção de aço.",
+  "fonte": "https://www.britannica.com/biography/Paul-Louis-Toussaint-Heroult",
+  "status": "confirmado"
+ },
+ {
+  "id": 41,
+  "tema": "automacao",
+  "titulo": "CLP Modicon",
+  "texto": "Em 1968, Dick Morley e sua equipe desenvolveram o Modicon 084, considerado um dos primeiros controladores lógicos programáveis.",
+  "fonte": "https://mikekalil.com/blog/modicon-084-plc/",
+  "status": "confirmado"
+ },
+ {
+  "id": 43,
+  "tema": "rolamentos",
+  "titulo": "Rolamento autocompensador",
+  "texto": "Em 1907, Sven Wingquist, da SKF, desenvolveu um rolamento de esferas autocompensador capaz de acomodar desalinhamentos de eixo.",
+  "fonte": "https://www.moma.org/collection/works/2682",
+  "status": "confirmado"
+ },
+ {
+  "id": 44,
+  "tema": "hidraulica",
+  "titulo": "Guindaste hidráulico de Armstrong",
+  "texto": "Em 1846, William Armstrong instalou um guindaste hidráulico em Newcastle, usando pressão de água para movimentar cargas.",
+  "fonte": "https://en.wikipedia.org/wiki/William_Armstrong,_1st_Baron_Armstrong",
+  "status": "confirmado"
+ },
+ {
+  "id": 45,
+  "tema": "pneumatica",
+  "titulo": "Martelo pneumático",
+  "texto": "Em 1871, Simon Ingersoll patenteou um martelo de perfuração movido a ar comprimido, usado em minas e obras.",
+  "fonte": "https://en.wikipedia.org/wiki/Simon_Ingersoll",
+  "status": "confirmado"
+ },
+ {
+  "id": 46,
+  "tema": "vapor",
+  "titulo": "Locomotiva de Trevithick",
+  "texto": "Em 1804, Richard Trevithick colocou em trilhos uma locomotiva a vapor que puxou vagões em uma linha no País de Gales.",
+  "fonte": "https://en.wikipedia.org/wiki/Richard_Trevithick",
+  "status": "confirmado"
+ },
+ {
+  "id": 47,
+  "tema": "petroleo",
+  "titulo": "Spindletop",
+  "texto": "Em 1901, o poço Spindletop, no Texas, produziu um jato de petróleo que impulsionou a indústria petrolífera nos EUA.",
+  "fonte": "https://en.wikipedia.org/wiki/Spindletop",
+  "status": "confirmado"
+ },
+ {
+  "id": 48,
+  "tema": "petroquimica",
+  "titulo": "Craqueamento a vapor",
+  "texto": "Nos anos 1940, o craqueamento a vapor com nafta se consolidou como rota para produzir eteno e propeno em escala industrial.",
+  "fonte": "https://en.wikipedia.org/wiki/Steam_cracking",
+  "status": "confirmado"
+ },
+ {
+  "id": 49,
+  "tema": "polimeros",
+  "titulo": "PET",
+  "texto": "Em 1941, John Whinfield e James Dickson patentearam o poli(tereftalato de etileno), o PET.",
+  "fonte": "https://en.wikipedia.org/wiki/Polyethylene_terephthalate",
+  "status": "confirmado"
+ },
+ {
+  "id": 50,
+  "tema": "espectroscopia",
+  "titulo": "Espectroscopia Raman",
+  "texto": "Em 1928, C. V. Raman e K. S. Krishnan observaram o espalhamento inelástico da luz, base da espectroscopia Raman.",
+  "fonte": "https://en.wikipedia.org/wiki/Raman_spectroscopy",
+  "status": "confirmado"
+ },
+ {
+  "id": 51,
+  "tema": "rolamentos",
+  "titulo": "Esferas no lago Nemi",
+  "texto": "Nos navios romanos recuperados do lago Nemi, na Itália, no século XX, havia uma plataforma giratória apoiada em esferas, parente antiga do rolamento de empuxo.",
+  "fonte": "https://www.aveva.com/en/our-industrial-life/type/article/history-of-ball-bearings-from-logs-to-bicycles",
+  "status": "confirmado"
+ },
+ {
+  "id": 52,
+  "tema": "petroleo",
+  "titulo": "Candeias",
+  "texto": "Perfurado em 1941, o poço Candeias-1, na Bahia, deu origem ao primeiro campo comercial de petróleo do Brasil.",
+  "fonte": "https://en.wikipedia.org/wiki/Candeias_Oil_Well_(C-1)",
+  "status": "confirmado"
+ }
+]
