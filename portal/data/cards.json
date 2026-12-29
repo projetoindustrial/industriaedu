@@ -3,10 +3,9 @@
   "id": 1,
   "tema": "rolamentos",
   "titulo": "Esferas nos cadernos de Da Vinci",
-  "texto": "Por volta de 1490-1500, Leonardo da Vinci desenhou em seus cadernos (notadamente Codex Madrid I) esferas e rolos separados por elementos rotativos para reduzir o atrito em mancais de empuxo, ideia próxima da gaiola dos rolamentos atuais.",
-  "fonte": "https://journals.sagepub.com/doi/10.1177/13506501231217022",
-  "status": "revisar",
-  "observacao": "Fonte bloqueou o acesso; não conferida."
+  "texto": "Entre 1493 e 1497, no Códice Madrid I, Leonardo da Vinci desenhou um mancal de empuxo com esferas mantidas afastadas por roletes, para que não se chocassem.",
+  "fonte": "https://museoleonardiano.it/en/?p=7118",
+  "status": "corrigido"
  },
  {
   "id": 2,
@@ -116,9 +115,9 @@
   "id": 15,
   "tema": "petroleo",
   "titulo": "Lobato",
-  "texto": "Em 1939, o petróleo jorrou em Lobato, em Salvador, na primeira descoberta reconhecida no Brasil.",
-  "fonte": "https://clickpetroleoegas.com.br/quem-descobriu-o-petroleo-no-brasil/",
-  "status": "confirmado"
+  "texto": "Em janeiro de 1939, o petróleo jorrou em Lobato, em Salvador, de um poço de 210 metros: a primeira descoberta no Brasil.",
+  "fonte": "https://revistapesquisa.fapesp.br/retrato-das-rochas-que-formam-o-pais/",
+  "status": "corrigido"
  },
  {
   "id": 16,
@@ -276,9 +275,9 @@
   "id": 35,
   "tema": "petroleo",
   "titulo": "Craqueamento catalítico Houdry",
-  "texto": "Em 1937, a Houdry Process Corporation iniciou a operação de uma unidade de craqueamento catalítico em escala industrial nos EUA.",
-  "fonte": "https://www.acs.org/education/whatischemistry/landmarks/houdry.html",
-  "status": "confirmado"
+  "texto": "Em 1937, a Sun Oil colocou em operação, em Marcus Hook (EUA), a primeira unidade comercial de craqueamento catalítico pelo processo Houdry.",
+  "fonte": "https://findingaids.library.upenn.edu/records/SCIHIST_1998.016",
+  "status": "corrigido"
  },
  {
   "id": 36,
@@ -390,6 +389,22 @@
   "titulo": "Espectroscopia Raman",
   "texto": "Em 1928, C. V. Raman e K. S. Krishnan observaram o espalhamento inelástico da luz, base da espectroscopia Raman.",
   "fonte": "https://en.wikipedia.org/wiki/Raman_spectroscopy",
+  "status": "confirmado"
+ },
+ {
+  "id": 51,
+  "tema": "rolamentos",
+  "titulo": "Esferas no lago Nemi",
+  "texto": "Nos navios romanos recuperados do lago Nemi, na Itália, no século XX, havia uma plataforma giratória apoiada em esferas, parente antiga do rolamento de empuxo.",
+  "fonte": "https://www.aveva.com/en/our-industrial-life/type/article/history-of-ball-bearings-from-logs-to-bicycles",
+  "status": "confirmado"
+ },
+ {
+  "id": 52,
+  "tema": "petroleo",
+  "titulo": "Candeias",
+  "texto": "Perfurado em 1941, o poço Candeias-1, na Bahia, deu origem ao primeiro campo comercial de petróleo do Brasil.",
+  "fonte": "https://en.wikipedia.org/wiki/Candeias_Oil_Well_(C-1)",
   "status": "confirmado"
  }
 ]
