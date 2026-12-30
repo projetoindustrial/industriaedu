@@ -406,5 +406,117 @@
   "texto": "Perfurado em 1941, o poço Candeias-1, na Bahia, deu origem ao primeiro campo comercial de petróleo do Brasil.",
   "fonte": "https://en.wikipedia.org/wiki/Candeias_Oil_Well_(C-1)",
   "status": "confirmado"
+ },
+ {
+  "id": 53,
+  "tema": "seguranca",
+  "titulo": "As primeiras NRs",
+  "texto": "Em 8 de junho de 1978, a Portaria 3.214 aprovou as Normas Regulamentadoras de segurança e medicina do trabalho.",
+  "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/portaria_3214_aprova_as_nrs.pdf",
+  "status": "confirmado"
+ },
+ {
+  "id": 54,
+  "tema": "seguranca",
+  "titulo": "NR-13 ganha as tubulações",
+  "texto": "Em 2018, a Portaria 1.082 incluiu as tubulações no título da NR-13, que antes se chamava Caldeiras e Vasos de Pressão.",
+  "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2018/portaria_mtb_1-082_-altera_nr_13.pdf",
+  "status": "confirmado"
+ },
+ {
+  "id": 55,
+  "tema": "seguranca",
+  "titulo": "Recipientes sob pressão",
+  "texto": "Na revisão de 1984, a NR-13 tinha o título Caldeiras e Recipientes sob Pressão.",
+  "fonte": "https://www.legisweb.com.br/legislacao/?id=181125",
+  "status": "confirmado"
+ },
+ {
+  "id": 56,
+  "tema": "seguranca",
+  "titulo": "Espaço confinado",
+  "texto": "A NR-33, publicada em dezembro de 2006, preencheu uma lacuna sobre trabalho em espaços confinados.",
+  "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/manuais-e-publicacoes/guia_tecnico_da_nr_33.pdf",
+  "status": "confirmado"
+ },
+ {
+  "id": 57,
+  "tema": "instrumentacao",
+  "titulo": "Efeito Seebeck",
+  "texto": "Em 1821, Thomas Seebeck observou o efeito termoelétrico, princípio usado nos termopares.",
+  "fonte": "https://www.thechemicalengineer.com/features/taking-a-look-back-at-control-part-2/",
+  "status": "confirmado"
+ },
+ {
+  "id": 58,
+  "tema": "instrumentacao",
+  "titulo": "Termopar industrial",
+  "texto": "Em 1887, Henry Le Chatelier produziu o primeiro instrumento prático com termopar.",
+  "fonte": "https://www.thechemicalengineer.com/features/taking-a-look-back-at-control-part-2/",
+  "status": "confirmado"
+ },
+ {
+  "id": 59,
+  "tema": "instrumentacao",
+  "titulo": "Tubo de Bourdon",
+  "texto": "Em 1849, Eugène Bourdon criou o manômetro de tubo curvo que leva seu nome.",
+  "fonte": "https://www.wikipedia.org/wiki/Timeline_of_temperature_and_pressure_measurement_technology",
+  "status": "confirmado"
+ },
+ {
+  "id": 60,
+  "tema": "instrumentacao",
+  "titulo": "A teoria do PID",
+  "texto": "Em 1922, Nicolas Minorsky publicou a primeira análise teórica de um controlador PID, a partir de estudos sobre pilotagem de navios.",
+  "fonte": "https://www.controleng.com/evolving-pid-tuning-rules",
+  "status": "confirmado"
+ },
+ {
+  "id": 61,
+  "tema": "instrumentacao",
+  "titulo": "Ziegler e Nichols",
+  "texto": "Em 1942, J. G. Ziegler e N. B. Nichols publicaram regras de sintonia de controladores ainda ensinadas hoje.",
+  "fonte": "https://skoge.folk.ntnu.no/puublications_others/1993_Bennett_Development_of_the_PID_controller.pdf",
+  "status": "confirmado"
+ },
+ {
+  "id": 62,
+  "tema": "industria_brasil",
+  "titulo": "Aprendizes Artífices",
+  "texto": "Em 1909, o presidente Nilo Peçanha criou as Escolas de Aprendizes Artífices, origem da rede federal de ensino técnico.",
+  "fonte": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/eventos/educacaoprofissionaltecnologica/documentos/linhadotempo/@@download/file",
+  "status": "confirmado"
+ },
+ {
+  "id": 63,
+  "tema": "industria_brasil",
+  "titulo": "Nasce o SENAI",
+  "texto": "O SENAI foi criado em 22 de janeiro de 1942, com o nome de Serviço Nacional de Aprendizagem dos Industriários.",
+  "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del4048.htm",
+  "status": "confirmado"
+ },
+ {
+  "id": 64,
+  "tema": "industria_brasil",
+  "titulo": "SENAI muda de nome",
+  "texto": "Em novembro de 1942, o SENAI passou a se chamar Serviço Nacional de Aprendizagem Industrial.",
+  "fonte": "https://planalto.gov.br/ccivil_03/Decreto-Lei/1937-1946/Del4936.htm",
+  "status": "confirmado"
+ },
+ {
+  "id": 65,
+  "tema": "industria_brasil",
+  "titulo": "Aço em Volta Redonda",
+  "texto": "A CSN foi constituída em abril de 1941 e inaugurada em 1946.",
+  "fonte": "https://revistapesquisa.fapesp.br/uma-cidade-feita-de-suor-e-a%C3%A7o/",
+  "status": "confirmado"
+ },
+ {
+  "id": 66,
+  "tema": "industria_brasil",
+  "titulo": "Polo de Camaçari",
+  "texto": "O Polo Petroquímico de Camaçari, na Bahia, começou a operar em 29 de junho de 1978.",
+  "fonte": "https://www.correio24horas.com.br/economia/momentos-marcantes-da-historia-do-polo-0619",
+  "status": "confirmado"
  }
 ]
