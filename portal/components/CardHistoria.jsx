@@ -12,6 +12,8 @@ const TEMAS = {
   quimica:["Química","#4ade80"], metalurgia:["Metalurgia","#f87171"],
   automacao:["Automação","#2dd4bf"], seguranca:["Segurança","#facc15"],
   instrumentacao:["Instrumentação","#a3e635"], industria_brasil:["Indústria brasileira","#34d399"],
+  tubulacoes:["Tubulações e válvulas","#38bdf8"], manutencao:["Lubrificação e manutenção","#fb923c"],
+  profissoes:["Profissões","#e879f9"],
 };
 
 const visiveis = cards.filter(c => c.status !== "revisar");

@@ -590,5 +590,117 @@
   "texto": "Em 1959 foi implantada em Cubatão a Companhia Siderúrgica Paulista, a Cosipa.",
   "fonte": "https://www.al.sp.gov.br/spl/2007/04/Propositura/9074048_706687_propositura_RequerimentodeCongratula%3F%3Fes_706687%5B1%5D.doc",
   "status": "confirmado"
+ },
+ {
+  "id": 76,
+  "tema": "tubulacoes",
+  "titulo": "A primeira rosca nacional",
+  "texto": "Em 1841, Joseph Whitworth criou o padrão britânico de roscas, com perfil de 55 graus.",
+  "fonte": "https://www.wikipedia.org/wiki/British_Standard_Whitworth",
+  "status": "confirmado"
+ },
+ {
+  "id": 77,
+  "tema": "tubulacoes",
+  "titulo": "A rosca de Sellers",
+  "texto": "Em 1864, William Sellers propôs nos EUA uma rosca de 60 graus, mais fácil de usinar que a de Whitworth.",
+  "fonte": "https://www.asme.org/about-asme/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
+  "status": "confirmado"
+ },
+ {
+  "id": 78,
+  "tema": "tubulacoes",
+  "titulo": "Tubo sem costura",
+  "texto": "Em 1885, os irmãos Reinhard e Max Mannesmann pediram a patente de um processo de laminação de tubos de aço sem costura.",
+  "fonte": "https://geschichte.salzgitter-ag.com/en/history-of-the-business-units-and-sites/steel-processing-business-unit/it-began-with-a-revolutionary-invention.html",
+  "status": "confirmado"
+ },
+ {
+  "id": 79,
+  "tema": "tubulacoes",
+  "titulo": "Passo de peregrino",
+  "texto": "Na década de 1890, a laminação de passo de peregrino tornou o processo Mannesmann viável comercialmente.",
+  "fonte": "https://geschichte.salzgitter-ag.com/en/history-of-the-business-units-and-sites/steel-processing-business-unit/it-began-with-a-revolutionary-invention.html",
+  "status": "confirmado"
+ },
+ {
+  "id": 80,
+  "tema": "tubulacoes",
+  "titulo": "Válvula de diafragma",
+  "texto": "O engenheiro de minas P. K. Saunders desenvolveu a válvula de diafragma moderna para linhas de ar e água em minas.",
+  "fonte": "https://trutechvalve.com/?p=42",
+  "status": "confirmado"
+ },
+ {
+  "id": 81,
+  "tema": "manutencao",
+  "titulo": "O filme de óleo",
+  "texto": "Em 1883, os experimentos de Beauchamp Tower mostraram o mecanismo da lubrificação hidrodinâmica.",
+  "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3722018",
+  "status": "confirmado"
+ },
+ {
+  "id": 82,
+  "tema": "manutencao",
+  "titulo": "A teoria da lubrificação",
+  "texto": "Em 1886, Osborne Reynolds formulou matematicamente a lubrificação hidrodinâmica, com base nos estudos de Tower.",
+  "fonte": "https://journal.fi/tribologia/article/download/141565/89192",
+  "status": "confirmado"
+ },
+ {
+  "id": 83,
+  "tema": "manutencao",
+  "titulo": "Nasce a tribologia",
+  "texto": "Em 1966, o Relatório Jost apresentou a palavra tribologia: a ciência do atrito, do desgaste e da lubrificação.",
+  "fonte": "https://www.eng.cam.ac.uk/node/3459",
+  "status": "confirmado"
+ },
+ {
+  "id": 84,
+  "tema": "manutencao",
+  "titulo": "Confiabilidade",
+  "texto": "Em 1978, Stan Nowlan e Howard Heap publicaram o relatório Reliability-Centered Maintenance, base da manutenção centrada em confiabilidade.",
+  "fonte": "https://digitaleditions.walsworth.com/article/From+The+Editor/2761411/399787/article.html",
+  "status": "confirmado"
+ },
+ {
+  "id": 85,
+  "tema": "profissoes",
+  "titulo": "Liceus Industriais",
+  "texto": "Em 1937, a Lei 378 transformou as Escolas de Aprendizes Artífices em Liceus Industriais.",
+  "fonte": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/eventos/educacaoprofissionaltecnologica/documentos/linhadotempo/@@download/file",
+  "status": "confirmado"
+ },
+ {
+  "id": 86,
+  "tema": "profissoes",
+  "titulo": "Antes da CBO",
+  "texto": "Em 1971, o Cadastro Brasileiro de Ocupações descrevia 522 ocupações e serviu de base para a primeira CBO.",
+  "fonte": "https://concla.ibge.gov.br/documentacao/cronologia/cbo",
+  "status": "confirmado"
+ },
+ {
+  "id": 87,
+  "tema": "profissoes",
+  "titulo": "A primeira CBO",
+  "texto": "A primeira Classificação Brasileira de Ocupações foi oficializada em 1977, pela Portaria 3.654.",
+  "fonte": "https://cnae.ibge.gov.br/documentacao/cronologia/cbo.html",
+  "status": "confirmado"
+ },
+ {
+  "id": 88,
+  "tema": "profissoes",
+  "titulo": "CBO 2002",
+  "texto": "Em 2002, a Portaria 397 instituiu a CBO 2002, que trouxe o conceito de família ocupacional.",
+  "fonte": "https://ouvidoria.cofen.gov.br/coren-al/transparencia/65078/download/PDF",
+  "status": "confirmado"
+ },
+ {
+  "id": 89,
+  "tema": "profissoes",
+  "titulo": "Institutos Federais",
+  "texto": "Os Institutos Federais foram instituídos pela Lei 11.892, de 29 de dezembro de 2008.",
+  "fonte": "https://sites.pucgoias.edu.br/pos-graduacao/wp-content/uploads/sites/61/2018/05/Maria-Aparecida-Rodrigues-de-Souza.pdf",
+  "status": "confirmado"
  }
 ]
