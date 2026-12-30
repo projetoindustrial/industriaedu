@@ -518,5 +518,77 @@
   "texto": "O Polo Petroquímico de Camaçari, na Bahia, começou a operar em 29 de junho de 1978.",
   "fonte": "https://www.correio24horas.com.br/economia/momentos-marcantes-da-historia-do-polo-0619",
   "status": "confirmado"
+ },
+ {
+  "id": 67,
+  "tema": "seguranca",
+  "titulo": "A CIPA na lei",
+  "texto": "Em 1944, o Decreto-Lei 7.036 incluiu a CIPA na legislação brasileira.",
+  "fonte": "https://openaccess.blucher.com.br/download-pdf/297/19870",
+  "status": "confirmado"
+ },
+ {
+  "id": 68,
+  "tema": "seguranca",
+  "titulo": "Fundacentro",
+  "texto": "Em 1966, a Lei 5.161 criou a Fundacentro, dedicada à pesquisa em segurança e saúde no trabalho.",
+  "fonte": "https://openaccess.blucher.com.br/download-pdf/297/19870",
+  "status": "confirmado"
+ },
+ {
+  "id": 69,
+  "tema": "seguranca",
+  "titulo": "Nova CLT da segurança",
+  "texto": "Em 1977, a Lei 6.514 reformulou o capítulo da CLT sobre segurança e medicina do trabalho.",
+  "fonte": "https://openaccess.blucher.com.br/download-pdf/297/19870",
+  "status": "confirmado"
+ },
+ {
+  "id": 70,
+  "tema": "seguranca",
+  "titulo": "Trabalho em altura",
+  "texto": "A NR-35 foi aprovada em março de 2012, pela Portaria SIT 313.",
+  "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2012/portaria_313_aprova_a_nr_35.pdf",
+  "status": "confirmado"
+ },
+ {
+  "id": 71,
+  "tema": "instrumentacao",
+  "titulo": "Tubo de Pitot",
+  "texto": "Em 1732, Henri Pitot inventou o tubo que leva seu nome, usado até hoje para medir velocidade de escoamento.",
+  "fonte": "https://www.piprocessinstrumentation.com/home/article/15553999/a-primer-on-primary-elements",
+  "status": "confirmado"
+ },
+ {
+  "id": 72,
+  "tema": "instrumentacao",
+  "titulo": "Do Venturi ao medidor",
+  "texto": "Em 1887, Clemens Herschel usou o trabalho de Giovanni Venturi para criar o primeiro medidor de vazão comercial baseado nele.",
+  "fonte": "https://www.piprocessinstrumentation.com/home/article/15553999/a-primer-on-primary-elements",
+  "status": "confirmado"
+ },
+ {
+  "id": 73,
+  "tema": "industria_brasil",
+  "titulo": "ABNT",
+  "texto": "A Associação Brasileira de Normas Técnicas atua na normalização desde 1940.",
+  "fonte": "https://www.abnt.org.br/wp-content/docs/institucional/historia-abnt.pdf",
+  "status": "confirmado"
+ },
+ {
+  "id": 74,
+  "tema": "industria_brasil",
+  "titulo": "Refinaria de Cubatão",
+  "texto": "A Refinaria Presidente Bernardes, em Cubatão (SP), foi inaugurada em 1955.",
+  "fonte": "https://www.al.sp.gov.br/spl/2007/04/Propositura/9074048_706687_propositura_RequerimentodeCongratula%3F%3Fes_706687%5B1%5D.doc",
+  "status": "confirmado"
+ },
+ {
+  "id": 75,
+  "tema": "industria_brasil",
+  "titulo": "Cosipa",
+  "texto": "Em 1959 foi implantada em Cubatão a Companhia Siderúrgica Paulista, a Cosipa.",
+  "fonte": "https://www.al.sp.gov.br/spl/2007/04/Propositura/9074048_706687_propositura_RequerimentodeCongratula%3F%3Fes_706687%5B1%5D.doc",
+  "status": "confirmado"
  }
 ]
