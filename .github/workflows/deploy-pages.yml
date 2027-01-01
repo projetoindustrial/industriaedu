@@ -38,8 +38,6 @@ jobs:
           mkdir _site
           cp portal/index.html portal/app.bundle.js portal/favicon.svg portal/og.png portal/llms.txt portal/robots.txt portal/sitemap.xml _site/
           cp -r portal/texto portal/legal portal/vendor _site/
-          # Rede Federal: só entra no site depois da movimentação (#421). Até lá a pasta não existe.
-          if [ -d portal/rede-federal ]; then cp -r portal/rede-federal _site/; fi
       - name: Upload _site/ as Pages artifact
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
