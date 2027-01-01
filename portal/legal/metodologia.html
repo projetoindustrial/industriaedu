@@ -20,19 +20,21 @@
 <div class="draft">⚠️ Rascunho gerado automaticamente, aguardando revisão humana antes de ser
 considerado definitivo.</div>
 <h1>Metodologia — IndústriaEDU</h1>
-<p><em>Última atualização: 27 de setembro de 2026</em></p>
+<p><em>Última atualização: 1º de janeiro de 2027</em></p>
 <h2>Como uma fonte entra no catálogo</h2>
 <p>Cada curso, trilha ou programa listado passa por um processo de curadoria antes de entrar no
 banco:</p>
 <ol>
 <li><strong>Identificação da fonte</strong> — a partir de busca direta no site da instituição/empresa/órgão
    público, nunca de agregador de terceiro sem confirmar a fonte primária.</li>
-<li><strong>Confirmação de gratuidade</strong> — verificamos se o curso é de fato gratuito (não apenas com
-   "aula grátis" seguida de cobrança), e registramos o motivo quando a gratuidade é parcial ou
-   condicional (<code>gratuito_raw</code>, <code>cost_note</code>).</li>
+<li><strong>Gratuidade sinalizada, não presumida</strong> — a gratuidade é registrada a partir do campo
+   da fonte e exibida curso a curso: "gratuito", "gratuito · fonte direta" ou "gratuidade não
+   informada". Na vitrine atual, 7.460 de 7.917 cursos (94,2%) têm gratuidade confirmada e 457 não
+   informam; onde a fonte não informa, o selo diz isso em vez de presumir.</li>
 <li><strong>Registro de metadado</strong> — instituição, formato (EAD/presencial/híbrido), abrangência
-   (nacional/estadual), idioma, e o link direto pra página do curso (nunca a home genérica do
-   site).</li>
+   (nacional/estadual), idioma e link: cada curso aponta para a página da oferta quando ela foi
+   localizada; quando só o portal da instituição é conhecido, o link é rotulado "Ver portal"
+   (1.203 cursos na base de 30/09/2026).</li>
 <li><strong>Classificação</strong> — cada fonte é ligada a uma trilha de carreira (baseada na Classificação
    Nacional de Cursos Técnicos — CNCT) e, quando aplicável, a um CBO (Classificação Brasileira
    de Ocupações).</li>
@@ -55,6 +57,11 @@ banco:</p>
   fazemos verificação presencial nem confirmamos qualidade pedagógica dos cursos.</li>
 <li>Programas sazonais ou por edital podem aparecer temporariamente indisponíveis fora do
   período de inscrição — nesses casos, o registro é mantido com uma nota, não removido.</li>
+<li>Em 01/01/2027 retiramos da vitrine do catálogo 8.587 registros históricos da Rede Federal
+  (retrato estatístico PNP 2023, sem link de inscrição): eles não representavam oferta atual.
+  A Rede Federal continua representada pela oferta a distância catalogada. Parte das fontes
+  ainda está em revisão de curadoria e aparece identificada como tal; ofertas mudam — confirme
+  na instituição antes de se inscrever.</li>
 <li>A cobertura é maior para fontes de abrangência nacional e para os setores mais mapeados do
   catálogo (indústria, tecnologia, governo); setores menos mapeados têm cobertura mais
   incompleta e estão em expansão contínua.</li>

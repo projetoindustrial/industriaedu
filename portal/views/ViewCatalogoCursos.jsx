@@ -1,5 +1,6 @@
 // views/ViewCatalogoCursos.jsx — Catálogo de Cursos e Trilhas (tabelas cat_*, vitrine v19c).
-// Fonte: pacote catalogo_v19c_release_completo (30/09/2026). 16.504 cursos, 64 trilhas, 6 blocos.
+// Fonte: pacote catalogo_v19c_release_completo (30/09/2026). Vitrine: 7.917 cursos publicados, 64 trilhas, 6 blocos.
+// P0 01/01/2027: 8.587 registros históricos PNP 2023 ocultos da vitrine (não são oferta atual).
 // Endpoints em /api/cat/* (meta, trilhas, cursos), publicados no Worker `fato-portal-api` em 02/10/2026.
 // Dado é outra base (curso individual), distinta das `sources` que ViewExplore.jsx mostra —
 // por isso view própria em vez de misturar com o explorador de fontes existente.
@@ -9,8 +10,8 @@ import { getJSON } from "../apiClient.js";
 
 const PER_PAGE = 30;
 
-// Valores reais de gratuidade_status em cat_cursos (D1, v19c): ok 5.096 · ok_fonte_direta 2.364 ·
-// publico_federal_sem_campo_direto 8.587 · gratuidade_nao_informada 457. Nenhum é literalmente "gratuito".
+// Valores de gratuidade_status na vitrine publicada: ok 5.096 · ok_fonte_direta 2.364 ·
+// gratuidade_nao_informada 457. Confirmada: 7.460 de 7.917 (94,2%).
 function GratBadge({status}){
   if(status==="ok") return <span style={pill(C.greenDim,C.green,C.greenBorder)}>gratuito</span>;
   if(status==="ok_fonte_direta") return <span title="Gratuidade confirmada na fonte direta" style={pill(C.greenDim,C.green,C.greenBorder)}>gratuito · fonte direta</span>;
@@ -138,7 +139,13 @@ export function ViewCatalogoCursos(){
       <div style={{marginBottom:18}}>
         <h1 style={{fontSize:20,color:C.heading,margin:0}}>Catálogo de Cursos</h1>
         <div style={{fontSize:12,color:C.muted,marginTop:4}}>
-          {meta?.n_cursos?.toLocaleString("pt-BR")} cursos catalogados, em {trilhas.length} trilhas · {meta?.gerado_em?`atualizado em ${meta.gerado_em}`:""}
+          {meta?.n_cursos?.toLocaleString("pt-BR")} cursos catalogados, em {trilhas.length} trilhas · {meta?.gerado_em?`base gerada em ${meta.gerado_em}`:""}
+        </div>
+        <div style={{fontSize:11.5,color:C.muted,marginTop:6,lineHeight:1.55,maxWidth:820}}>
+          Gratuidade confirmada na fonte em 7.460 cursos (94,2%); 457 não informam — cada curso exibe seu selo.
+          Em 01/01/2027 retiramos da vitrine 8.587 registros históricos da Rede Federal (retrato estatístico
+          PNP 2023): não eram oferta atual, não tinham link de inscrição e inflavam o catálogo. A Rede Federal
+          continua representada pela oferta a distância catalogada.
         </div>
       </div>
 

@@ -1,10 +1,10 @@
 # IndústriaEDU
 
-> Catálogo gratuito de educação e mercado de trabalho para a indústria brasileira: 106 trilhas de carreira, 111 perfis técnicos do CNCT, 970 empresas e 266 normas/referências. O portal interativo precisa de JavaScript; esta é a versão em texto simples, legível sem JavaScript.
+> Portal de educação e mercado de trabalho para a indústria brasileira, com gratuidade sinalizada curso a curso. Números (base do catálogo gerada em 30/09/2026; revisão de 01/01/2027): catálogo com 7.917 cursos publicados em 64 trilhas de estudo e 6 blocos — gratuidade confirmada em 7.460 (94,2%), 457 sem informação; 107 trilhas de carreira mapeadas (86 com etapas detalhadas; a exportação em texto lista 106); 111 perfis técnicos do CNCT; 970 empresas (de 1.046 entidades mapeadas); 264 normas e referências válidas. "Trilha" aparece em três universos — carreira, catálogo e atlas (187 registros) — e os contadores não se somam. Em 01/01/2027, 8.587 registros históricos da Rede Federal (PNP 2023) saíram da vitrine do catálogo por não serem oferta atual. O portal interativo precisa de JavaScript; esta é a versão em texto simples, legível sem JavaScript.
 
 ## Páginas
 - [Índice em texto](https://projetoindustrial.github.io/industriaedu/texto/): ponto de partida
-- [Trilhas de carreira](https://projetoindustrial.github.io/industriaedu/texto/trilhas.html): 106 trilhas, uma página por trilha, com etapas e escolas/cursos
+- [Trilhas de carreira](https://projetoindustrial.github.io/industriaedu/texto/trilhas.html): 106 trilhas nesta exportação em texto (107 mapeadas na base), uma página por trilha, com etapas e escolas/cursos
 - [Perfis técnicos CNCT](https://projetoindustrial.github.io/industriaedu/texto/perfis.html): CBO, qualificações, campo de atuação
 - [Empresas](https://projetoindustrial.github.io/industriaedu/texto/empresas.html): empresas industriais, UF, setores
 - [Normas e referências](https://projetoindustrial.github.io/industriaedu/texto/normas.html): só metadados; normas pagas não são reproduzidas
@@ -27,4 +27,4 @@
 - [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt): fontes de palestras, webinars e eventos
 
 ## Aviso
-Dados do banco do portal (exportação de 22/07/2026, versão v226). Gerado em 2026-11-29. Links externos e ofertas de cursos mudam: confirme antes de contar com eles.
+Páginas em texto: exportação de 22/07/2026, versão v226. Catálogo de cursos: base gerada em 30/09/2026, vitrine revisada em 01/01/2027 (7.917 cursos publicados; indicador de demanda por UF corrigido na mesma data). Números do catálogo são reproduzíveis pela API pública (/api/cat/meta). Links externos e ofertas de cursos mudam: confirme antes de contar com eles.
