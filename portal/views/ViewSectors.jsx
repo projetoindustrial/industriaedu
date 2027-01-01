@@ -73,7 +73,7 @@ export function ViewSectors(){
                 {p.url&&<div style={{display:"flex",flexDirection:"column",gap:4,alignItems:"flex-end",flexShrink:0}}>
                   <a href={p.url} target="_blank" rel="noopener noreferrer"
                     style={{...btn(C.surface,C.blue),fontSize:10,textDecoration:"none"}}>Acessar →</a>
-                  <UrlStatusBadge status={p.url_status} checadoEm={p.url_checado_em}/>
+                  <UrlStatusBadge status={p.url_estado} checadoEm={p.url_checado_em}/>
                 </div>}
               </div>
             </div>

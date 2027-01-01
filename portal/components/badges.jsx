@@ -13,16 +13,16 @@ export const LAYER_META = {
 };
 // FORMAT_META removido (M-10/D61) — agora derivado da tabela `format_meta` via useData().formatMeta
 
-// SP-04A/B — badge de status de URL (sources.url_status), com tooltip da data de checagem (url_checado_em)
+// Badge de estado da URL (campo de produto url_estado da API), com tooltip da data de checagem
 export const URL_STATUS_META = {
-  validado_ok:{label:"✓ Verificado",color:C.emerald,bg:C.greenDim},
-  validado_pesquisa_externa:{label:"✓ Verificado (externo)",color:C.greenLight,bg:C.greenDim},
-  invalido_403:{label:"⚠ Bloqueado (403)",color:C.red,bg:C.redDim3},
-  invalido_404:{label:"⚠ Não encontrado (404)",color:C.red,bg:C.redDim3},
-  invalido_500:{label:"⚠ Erro do servidor",color:C.red,bg:C.redDim3},
-  invalido_dominio_inativo:{label:"⚠ Domínio inativo",color:C.red,bg:C.redDim3},
-  invalido_erro_conexao:{label:"⚠ Erro de conexão",color:C.orangeLight,bg:C.orangeDim3},
-  sem_url_pesquisado:{label:"— Sem URL",color:C.muted,bg:C.border},
+  verificado:{label:"✓ Verificado",color:C.emerald,bg:C.greenDim},
+  verificado_externo:{label:"✓ Verificado (externo)",color:C.greenLight,bg:C.greenDim},
+  bloqueado:{label:"⚠ Bloqueado (403)",color:C.red,bg:C.redDim3},
+  nao_encontrado:{label:"⚠ Não encontrado (404)",color:C.red,bg:C.redDim3},
+  erro_servidor:{label:"⚠ Erro do servidor",color:C.red,bg:C.redDim3},
+  dominio_inativo:{label:"⚠ Domínio inativo",color:C.red,bg:C.redDim3},
+  erro_conexao:{label:"⚠ Erro de conexão",color:C.orangeLight,bg:C.orangeDim3},
+  sem_url:{label:"— Sem URL",color:C.muted,bg:C.border},
 };
 export function UrlStatusBadge({status,checadoEm}){
   const meta = URL_STATUS_META[status];

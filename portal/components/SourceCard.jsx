@@ -8,7 +8,7 @@ export function SourceCard({s,favorites,toggleFav,expanded,onExpand,mini}){
   const {newIds,formatMeta,navigateTo,profiles} = useData();
   const lay=LAYER_META[s.layer]||LAYER_META.technical;
   const fmt=formatMeta[s.format]||{label:s.format||"EAD",color:C.green,bg:C.greenDim};
-  const isAtlas = s.source_doc==="atlas";
+  const isAtlas = s.origem_curadoria==="atlas";
   const isPending = s.verified===false;
 
   // SP-03: resolve profile id from cnct_hint string (e.g. "T1-02" → id 2)
@@ -96,7 +96,7 @@ export function SourceCard({s,favorites,toggleFav,expanded,onExpand,mini}){
           {s.bloco&&(
             <div style={{fontSize:10,color:C.faint,marginBottom:8}}>
               Bloco Guia: <span style={{color:C.tech}}>{s.bloco}</span>
-              {s.source_doc&&<span style={{marginLeft:8,color:s.source_doc==="atlas"?C.purpleLight:C.tech,fontSize:9}}>· {s.source_doc==="atlas"?"Atlas IndústriaEDU":"Guia v6.3"}</span>}
+              {s.origem_curadoria&&<span style={{marginLeft:8,color:s.origem_curadoria==="atlas"?C.purpleLight:C.tech,fontSize:9}}>· {s.origem_curadoria==="atlas"?"Atlas IndústriaEDU":"Guia"}</span>}
             </div>
           )}
           {s.url&&(
