@@ -25,9 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Configure Pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       - name: Montar o artefato só com o que o navegador usa
         # O app carrega index.html, app.bundle.js, vendor/ e favicon (a aba de Vagas aponta para o Painel; D16).
         # O código-fonte (App.jsx, views/, components/, context/, data/, utils/, theme/, lib/, apiClient.js, db.js)
@@ -39,9 +41,9 @@ jobs:
           # Rede Federal: só entra no site depois da movimentação (#421). Até lá a pasta não existe.
           if [ -d portal/rede-federal ]; then cp -r portal/rede-federal _site/; fi
       - name: Upload _site/ as Pages artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: "_site"
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
