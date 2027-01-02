@@ -28,3 +28,5 @@
 
 ## Aviso
 Páginas em texto: exportação de 22/07/2026, versão v226. Catálogo de cursos: base gerada em 30/09/2026, vitrine revisada em 01/01/2027 (8.964 cursos publicados; indicador de demanda por UF corrigido na mesma data). Números do catálogo são reproduzíveis pela API pública (/api/cat/meta). Links externos e ofertas de cursos mudam: confirme antes de contar com eles.
+
+Inscrições abertas (camada B, piloto 01/01/2027): editais/seleções com prazo verificados na fonte oficial, fora do contador de cursos; vencida sai da lista sozinha. Página: portal/oportunidades.html — API: /api/oportunidades (abertas e em breve ordenadas por prazo, status calculado por data).

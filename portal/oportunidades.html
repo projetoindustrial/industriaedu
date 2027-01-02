@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscrições abertas — IndústriaEDU</title>
+<meta name="description" content="Editais, seleções e bolsas com prazo de inscrição, verificados na fonte oficial. Oportunidade vencida sai da lista sozinha.">
+<style>
+  body{font-family:'IBM Plex Sans',system-ui,sans-serif;margin:0;background:#0f1420;color:#e8ecf4}
+  main{max-width:900px;margin:0 auto;padding:28px 20px}
+  h1{font-size:22px;margin:0 0 6px}
+  .sub{color:#9aa7bd;font-size:13px;line-height:1.6;margin:0 0 20px}
+  .card{background:#171f30;border:1px solid #26324a;border-radius:10px;padding:16px;margin:0 0 12px}
+  .card h2{font-size:16px;margin:0 0 4px}
+  .inst{color:#9aa7bd;font-size:13px;margin:0 0 10px}
+  .selos{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .selo{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#26324a;color:#cfe0ff}
+  .selo.aberta{background:#14532d;color:#bbf7d0}
+  .selo.em_breve{background:#713f12;color:#fde68a}
+  .obs{color:#c3cbdb;font-size:13px;line-height:1.55;margin:0 0 12px}
+  a.btn{display:inline-block;padding:9px 14px;border-radius:8px;background:#4f46e5;color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+  .meta{color:#7c8aa5;font-size:11px;margin-top:10px}
+  a{color:#93c5fd}
+</style>
+</head>
+<body>
+<main>
+  <h1>Inscrições abertas</h1>
+  <p class="sub">Editais, seleções e bolsas com prazo, verificados na fonte oficial na data indicada em cada item.
+  Oportunidade vencida sai desta lista sozinha — aqui não entra oferta histórica. Confirme as regras na página oficial antes de se inscrever.
+  <a href="./">Voltar ao portal</a></p>
+  <div id="lista">Carregando…</div>
+</main>
+<script>
+const API = "https://fato-portal-api.rubenia850.workers.dev/api/oportunidades";
+const fmt = (iso) => iso ? iso.split("-").reverse().join("/") : "—";
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+fetch(API).then(r => r.json()).then(d => {
+  const el = document.getElementById("lista");
+  if (!d.oportunidades || !d.oportunidades.length) {
+    el.innerHTML = "<p>Nenhuma inscrição aberta ou em breve no momento.</p>";
+    return;
+  }
+  el.innerHTML = d.oportunidades.map(o => `
+    <article class="card">
+      <h2>${esc(o.titulo)}</h2>
+      <p class="inst">${esc(o.instituicao)}</p>
+      <div class="selos">
+        <span class="selo ${esc(o.status)}">${o.status === "aberta" ? "Inscrições abertas" : "Em breve"}</span>
+        <span class="selo">Prazo: ${fmt(o.prazo_inscricao)}${o.dias_para_prazo != null ? ` (${o.dias_para_prazo} dias)` : ""}</span>
+        ${o.inicio_inscricao ? `<span class="selo">Abre: ${fmt(o.inicio_inscricao)}</span>` : ""}
+        ${o.vagas ? `<span class="selo">${o.vagas.toLocaleString("pt-BR")} vagas</span>` : ""}
+        ${o.selecao_tipo ? `<span class="selo">Com seleção</span>` : ""}
+        ${o.taxa_inscricao === 0 ? `<span class="selo">Sem taxa</span>` : ""}
+        ${o.modalidade ? `<span class="selo">${esc(o.modalidade)}</span>` : ""}
+      </div>
+      ${o.observacao ? `<p class="obs">${esc(o.observacao)}</p>` : ""}
+      <a class="btn" href="${esc(o.url_inscricao || o.url_edital || o.verificacao_fonte)}" rel="noopener">Página oficial</a>
+      <p class="meta">Verificado em ${fmt(o.data_verificacao)} na fonte oficial.</p>
+    </article>`).join("");
+}).catch(() => {
+  document.getElementById("lista").innerHTML = "<p>Não foi possível carregar agora. Tente de novo em alguns minutos.</p>";
+});
+</script>
+</body>
+</html>
