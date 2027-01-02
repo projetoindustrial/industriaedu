@@ -110,9 +110,12 @@ pagina("empresas.html", "Empresas", `${companies.length} empresas industriais br
   `<h1>Empresas (${companies.length})</h1><p>Empresas industriais brasileiras mapeadas. O site só aparece quando foi cadastrado.</p><table><thead><tr><th>Empresa</th><th>UF</th><th>Setores</th><th>Site</th></tr></thead><tbody>${ordena(companies, (c) => c.name).map((c) => `<tr><td>${esc(c.name)}</td><td>${esc(c.uf || "—")}</td><td>${esc((c.sectors || []).map((s) => s.name).join("; ") || "—")}</td><td>${c.url ? lk(c.url) : "—"}</td></tr>`).join("")}</tbody></table>`);
 
 // normas (só metadados; descrições de normas pagas não são reproduzidas)
+// Critério público (02/01/2027): 266 registros, 264 válidas — fora o placeholder
+// "-" e 1 duplicado. nl.length é o total de registros, NÃO o número válido.
 const nl = Object.values(normas);
-pagina("normas.html", "Normas e referências", `${nl.length} normas e referências legais ligadas a trilhas e perfis. Conteúdo pago não é reproduzido.`,
-  `<h1>Normas e referências (${nl.length})</h1><p>Apenas código, descrição pública e trilhas relacionadas. Normas pagas aparecem só como referência, sem o conteúdo.</p><table><thead><tr><th>Código</th><th>Descrição</th><th>Trilhas do Atlas</th></tr></thead><tbody>${ordena(nl, (n) => n.codigo).map((n) => `<tr><td>${esc(n.codigo)}</td><td>${PAGA(n.descricao) ? "<em>Norma paga: sem descrição pública no catálogo.</em>" : esc(n.descricao || "—")}</td><td>${esc([...new Set((n.trilhas || []).map(codTrilha))].join(", ") || "—")}</td></tr>`).join("")}</tbody></table>`);
+const NORMAS_VALIDAS = 264; // conferir se a base mudar; não derivar de nl.length
+pagina("normas.html", "Normas e referências", `${nl.length} registros, ${NORMAS_VALIDAS} normas e referências válidas (excluídos o placeholder "-" e 1 duplicado), ligadas a trilhas e perfis. Conteúdo pago não é reproduzido.`,
+  `<h1>Normas e referências (${NORMAS_VALIDAS} válidas de ${nl.length} registros)</h1><p>Critério da conta: ${nl.length} registros na base/API, ${NORMAS_VALIDAS} válidas (fora da conta o placeholder "-" e 1 registro duplicado). A tabela lista todos os registros. Apenas código, descrição pública e trilhas relacionadas. Normas pagas aparecem só como referência, sem o conteúdo.</p><table><thead><tr><th>Código</th><th>Descrição</th><th>Trilhas do Atlas</th></tr></thead><tbody>${ordena(nl, (n) => n.codigo).map((n) => `<tr><td>${esc(n.codigo)}</td><td>${PAGA(n.descricao) ? "<em>Norma paga: sem descrição pública no catálogo.</em>" : esc(n.descricao || "—")}</td><td>${esc([...new Set((n.trilhas || []).map(codTrilha))].join(", ") || "—")}</td></tr>`).join("")}</tbody></table>`);
 
 // índice
 pagina("index.html", "Versão em texto", "Versão em texto simples do IndústriaEDU: trilhas, perfis CNCT, empresas e normas da indústria brasileira, legível sem JavaScript.",
@@ -122,7 +125,8 @@ pagina("index.html", "Versão em texto", "Versão em texto simples do Indústria
 <li><a href="trilhas.html">Trilhas de carreira</a> — ${trilhas.length} trilhas, uma página cada, com etapas e fontes de estudo.</li>
 <li><a href="perfis.html">Perfis técnicos (CNCT)</a> — ${perfis.length} perfis com CBO, qualificações e campo de atuação.</li>
 <li><a href="empresas.html">Empresas</a> — ${companies.length} empresas industriais.</li>
-<li><a href="normas.html">Normas e referências</a> — ${nl.length} itens (sem conteúdo pago).</li>
+<li><a href="normas.html">Normas e referências</a> — ${nl.length} registros, ${NORMAS_VALIDAS} válidas (excluídos o placeholder "-" e 1 duplicado; sem conteúdo pago).</li>
+<li><a href="../oportunidades.html">Inscrições abertas</a> — editais/seleções com prazo, verificados na fonte oficial.</li>
 </ul>
 <h2>Dados para download</h2>
 <ul><li><a href="dados/trilhas.jsonl">trilhas.jsonl</a></li><li><a href="dados/perfis.jsonl">perfis.jsonl</a></li><li><a href="dados/empresas.csv">empresas.csv</a></li><li><a href="dados/normas.csv">normas.csv</a></li></ul>
@@ -150,7 +154,7 @@ const L1 = (x) => String(x ?? "").replace(/\s+/g, " ").trim();
 const etapasTxt = (t) => (t.steps || []).map((s) => `  - ${L1(s.phase)} — ${L1(s.note)}${s.escolas?.length ? ": " + s.escolas.map((e) => L1(e.escola_nome) + (e.curso_nome && e.curso_nome !== e.escola_nome ? " (" + L1(e.curso_nome) + ")" : "")).join("; ") : ""}`).join("\n");
 gravar("llms-full.txt", `# IndústriaEDU — texto completo
 
-> ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas da indústria brasileira, em um só arquivo; as ${nl.length} normas/referências ficam em ${D}dados/normas.csv. Resumo e links em ${SITE}llms.txt.
+> ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas da indústria brasileira, em um só arquivo; normas e referências: ${nl.length} registros, ${NORMAS_VALIDAS} válidas (excluídos o placeholder "-" e 1 duplicado), em ${D}dados/normas.csv. Inscrições abertas: ${SITE}oportunidades.html. Resumo e links em ${SITE}llms.txt.
 
 ## Trilhas de carreira (${trilhas.length})
 
@@ -164,7 +168,7 @@ ${ordena(perfis, (p) => p.name).map((p) => `- ${L1(p.name)} [${L1(p.cnct_code)}$
 
 ${ordena(companies, (c) => c.name).map((c) => `- ${L1(c.name)}${c.uf ? " (" + L1(c.uf) + ")" : ""}${(c.sectors || []).length ? " — " + c.sectors.map((s) => L1(s.name)).join("; ") : ""}${okUrl(c.url) ? " — " + c.url : ""}`).join("\n")}
 
-## Normas e referências (${nl.length})
+## Normas e referências (${NORMAS_VALIDAS} válidas de ${nl.length} registros)
 
 A lista não é repetida aqui; está em ${D}normas.html e em ${D}dados/normas.csv (só metadados; normas pagas não são reproduzidas).
 
@@ -173,14 +177,15 @@ ${NOTA} Gerado em ${HOJE}. Links externos e ofertas de cursos mudam: confirme an
 `);
 gravar("llms.txt", `# IndústriaEDU
 
-> Catálogo gratuito de educação e mercado de trabalho para a indústria brasileira: ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas e ${nl.length} normas/referências. O portal interativo precisa de JavaScript; esta é a versão em texto simples, legível sem JavaScript.
+> Catálogo gratuito de educação e mercado de trabalho para a indústria brasileira: ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas e ${NORMAS_VALIDAS} normas/referências válidas de ${nl.length} registros. O portal interativo precisa de JavaScript; esta é a versão em texto simples, legível sem JavaScript.
 
 ## Páginas
 - [Índice em texto](${D}): ponto de partida
 - [Trilhas de carreira](${D}trilhas.html): ${trilhas.length} trilhas, uma página por trilha, com etapas e escolas/cursos
 - [Perfis técnicos CNCT](${D}perfis.html): CBO, qualificações, campo de atuação
 - [Empresas](${D}empresas.html): empresas industriais, UF, setores
-- [Normas e referências](${D}normas.html): só metadados; normas pagas não são reproduzidas
+- [Inscrições abertas](${SITE}oportunidades.html): editais/seleções com prazo verificados na fonte oficial, fora do contador de cursos
+- [Normas e referências](${D}normas.html): ${NORMAS_VALIDAS} válidas de ${nl.length} registros; só metadados, normas pagas não são reproduzidas
 
 ## Dados
 - [trilhas.jsonl](${D}dados/trilhas.jsonl)
@@ -202,6 +207,6 @@ gravar("llms.txt", `# IndústriaEDU
 ## Aviso
 ${NOTA} Gerado em ${HOJE}. Links externos e ofertas de cursos mudam: confirme antes de contar com eles.
 `);
-const urls = [SITE, ...paginas.map((p) => p.url)];
+const urls = [SITE, SITE + "oportunidades.html", ...paginas.map((p) => p.url)];
 gravar("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${u}</loc><lastmod>${HOJE}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 console.log(`OK: ${paginas.length} páginas HTML, ${trilhas.length} trilhas, ${perfis.length} perfis, ${companies.length} empresas, ${nl.length} normas -> ${OUT}/`);

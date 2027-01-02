@@ -1,6 +1,6 @@
 # IndústriaEDU — texto completo
 
-> 107 trilhas de carreira mapeadas (106 nesta exportação em texto), 111 perfis técnicos do CNCT, 970 empresas da indústria brasileira, em um só arquivo; as 264 normas/referências válidas ficam em https://projetoindustrial.github.io/industriaedu/texto/dados/normas.csv. Catálogo de cursos: 8.964 publicados, gratuidade confirmada em 94,9% (revisão de 01/01/2027). Resumo e links em https://projetoindustrial.github.io/industriaedu/llms.txt.
+> 107 trilhas de carreira mapeadas (106 nesta exportação em texto), 111 perfis técnicos do CNCT, 970 empresas da indústria brasileira, em um só arquivo; normas e referências: 266 registros na base/API, 264 normas e referências válidas (fora da conta o placeholder "-" de "norma não especificada" e 1 registro duplicado), em https://projetoindustrial.github.io/industriaedu/texto/dados/normas.csv. Catálogo de cursos: 8.618 publicados, gratuidade confirmada com data e fonte de verificação em 4.508 cursos (52,3%), confirmada sem data registrada em 3.653 (42,4%, herança de curadoria) e não informada em 457 (5,3%) (revisão de 01/01/2027, contadores finais de 02/01/2027). Inscrições abertas (editais com prazo): https://projetoindustrial.github.io/industriaedu/oportunidades.html. Resumo e links em https://projetoindustrial.github.io/industriaedu/llms.txt.
 
 ## Trilhas de carreira (106)
 
@@ -2028,7 +2028,7 @@
 - Zumbi Digital (SP)
 - Zurich (MG)
 
-## Normas e referências (266)
+## Normas e referências (264 válidas de 266 registros)
 
 A lista não é repetida aqui; está em https://projetoindustrial.github.io/industriaedu/texto/normas.html e em https://projetoindustrial.github.io/industriaedu/texto/dados/normas.csv (só metadados; normas pagas não são reproduzidas).
 

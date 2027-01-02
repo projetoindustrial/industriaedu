@@ -78,6 +78,10 @@ export function Nav({view,setView,favCount,globalQ,setGlobalQ}){
                 : countFor(v)!==null && <span style={{fontSize:9,marginLeft:3,color:C.faint}}>{countFor(v)}</span>}
             </button>
           ))}
+          <a href="./oportunidades.html"
+             style={{padding:"14px 11px",fontSize:12,color:C.muted,textDecoration:"none",whiteSpace:"nowrap"}}>
+            Inscrições abertas
+          </a>
           <a href="https://projetoindustrial.github.io/" target="_blank" rel="noopener"
              style={{padding:"14px 11px",fontSize:12,color:C.faint,textDecoration:"none",whiteSpace:"nowrap"}}>
             Projeto Industrial ↗
@@ -143,6 +147,10 @@ export function Nav({view,setView,favCount,globalQ,setGlobalQ}){
                 : countFor(v)!==null && <span style={{fontSize:10,marginLeft:6,color:C.faint}}>{countFor(v)}</span>}
             </button>
           ))}
+          <a href="./oportunidades.html"
+             style={{textAlign:"left",padding:"12px 8px",color:C.text,fontSize:13,textDecoration:"none"}}>
+            Inscrições abertas
+          </a>
           <a href="https://projetoindustrial.github.io/" target="_blank" rel="noopener"
              style={{textAlign:"left",padding:"12px 8px",color:C.faint,fontSize:13,textDecoration:"none"}}>
             Projeto Industrial ↗
