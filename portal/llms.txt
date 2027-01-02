@@ -3,7 +3,7 @@
 > Portal de educação e mercado de trabalho para a indústria brasileira, com gratuidade sinalizada curso a curso. Números (base do catálogo gerada em 30/09/2026; revisão de 01/01/2027, contadores finais de 02/01/2027): catálogo com 8.618 cursos publicados em 64 trilhas de estudo e 6 blocos — gratuidade confirmada com data e fonte de verificação em 4.508 cursos (52,3%), confirmada sem data registrada em 3.653 (42,4%, herança de curadoria) e não informada em 457 (5,3%); 107 trilhas de carreira mapeadas (86 com etapas detalhadas; a exportação em texto lista 106); 111 perfis técnicos do CNCT; 970 empresas (de 1.046 entidades mapeadas); normas e referências: 266 registros na base/API, 264 válidas (fora da conta o placeholder "-" de "norma não especificada" e 1 registro duplicado). "Trilha" aparece em três universos — carreira, catálogo e atlas (187 registros) — e os contadores não se somam. Em 01/01/2027, 8.587 registros históricos da Rede Federal (PNP 2023) saíram da vitrine do catálogo por não serem oferta atual. O portal interativo precisa de JavaScript; esta é a versão em texto simples, legível sem JavaScript.
 
 ## Páginas
-- [Inscrições abertas](https://projetoindustrial.github.io/industriaedu/oportunidades.html): editais/seleções com prazo verificados na fonte oficial (piloto da camada B, 01/01/2027), fora do contador de cursos; oportunidade vencida sai da lista sozinha. Dados: [API /api/oportunidades](https://fato-portal-api.rubenia850.workers.dev/api/oportunidades) (abertas e em breve ordenadas por prazo, status calculado por data; seleção/taxa não verificadas são declaradas como tal)
+- [Inscrições abertas](https://projetoindustrial.github.io/industriaedu/texto/oportunidades.html): editais/seleções com prazo verificados na fonte oficial (piloto da camada B, 01/01/2027), fora do contador de cursos; oportunidade vencida sai da lista sozinha. Dados: [API /api/oportunidades](https://fato-portal-api.rubenia850.workers.dev/api/oportunidades) (abertas e em breve ordenadas por prazo, status calculado por data; seleção/taxa não verificadas são declaradas como tal)
 - [Índice em texto](https://projetoindustrial.github.io/industriaedu/texto/): ponto de partida
 - [Trilhas de carreira](https://projetoindustrial.github.io/industriaedu/texto/trilhas.html): 106 trilhas nesta exportação em texto (107 mapeadas na base), uma página por trilha, com etapas e escolas/cursos
 - [Perfis técnicos CNCT](https://projetoindustrial.github.io/industriaedu/texto/perfis.html): CBO, qualificações, campo de atuação
@@ -15,7 +15,7 @@
 - [perfis.jsonl](https://projetoindustrial.github.io/industriaedu/texto/dados/perfis.jsonl)
 - [empresas.csv](https://projetoindustrial.github.io/industriaedu/texto/dados/empresas.csv)
 - [normas.csv](https://projetoindustrial.github.io/industriaedu/texto/dados/normas.csv)
-- [llms-full.txt](https://projetoindustrial.github.io/industriaedu/llms-full.txt): trilhas, perfis e empresas em um só arquivo de texto
+- [llms-full.txt](https://projetoindustrial.github.io/industriaedu/texto/llms-full.txt): trilhas, perfis e empresas em um só arquivo de texto
 
 ## Portal interativo
 - [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): versão com filtros e visualizações (requer JavaScript)

@@ -78,7 +78,7 @@ export function Nav({view,setView,favCount,globalQ,setGlobalQ}){
                 : countFor(v)!==null && <span style={{fontSize:9,marginLeft:3,color:C.faint}}>{countFor(v)}</span>}
             </button>
           ))}
-          <a href="./oportunidades.html"
+          <a href="./texto/oportunidades.html"
              style={{padding:"14px 11px",fontSize:12,color:C.muted,textDecoration:"none",whiteSpace:"nowrap"}}>
             Inscrições abertas
           </a>
@@ -147,7 +147,7 @@ export function Nav({view,setView,favCount,globalQ,setGlobalQ}){
                 : countFor(v)!==null && <span style={{fontSize:10,marginLeft:6,color:C.faint}}>{countFor(v)}</span>}
             </button>
           ))}
-          <a href="./oportunidades.html"
+          <a href="./texto/oportunidades.html"
              style={{textAlign:"left",padding:"12px 8px",color:C.text,fontSize:13,textDecoration:"none"}}>
             Inscrições abertas
           </a>

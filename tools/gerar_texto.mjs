@@ -126,7 +126,7 @@ pagina("index.html", "Versão em texto", "Versão em texto simples do Indústria
 <li><a href="perfis.html">Perfis técnicos (CNCT)</a> — ${perfis.length} perfis com CBO, qualificações e campo de atuação.</li>
 <li><a href="empresas.html">Empresas</a> — ${companies.length} empresas industriais.</li>
 <li><a href="normas.html">Normas e referências</a> — ${nl.length} registros, ${NORMAS_VALIDAS} válidas (excluídos o placeholder "-" e 1 duplicado; sem conteúdo pago).</li>
-<li><a href="../oportunidades.html">Inscrições abertas</a> — editais/seleções com prazo, verificados na fonte oficial.</li>
+<li><a href="./oportunidades.html">Inscrições abertas</a> — editais/seleções com prazo, verificados na fonte oficial.</li>
 </ul>
 <h2>Dados para download</h2>
 <ul><li><a href="dados/trilhas.jsonl">trilhas.jsonl</a></li><li><a href="dados/perfis.jsonl">perfis.jsonl</a></li><li><a href="dados/empresas.csv">empresas.csv</a></li><li><a href="dados/normas.csv">normas.csv</a></li></ul>
@@ -154,7 +154,7 @@ const L1 = (x) => String(x ?? "").replace(/\s+/g, " ").trim();
 const etapasTxt = (t) => (t.steps || []).map((s) => `  - ${L1(s.phase)} — ${L1(s.note)}${s.escolas?.length ? ": " + s.escolas.map((e) => L1(e.escola_nome) + (e.curso_nome && e.curso_nome !== e.escola_nome ? " (" + L1(e.curso_nome) + ")" : "")).join("; ") : ""}`).join("\n");
 gravar("llms-full.txt", `# IndústriaEDU — texto completo
 
-> ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas da indústria brasileira, em um só arquivo; normas e referências: ${nl.length} registros, ${NORMAS_VALIDAS} válidas (excluídos o placeholder "-" e 1 duplicado), em ${D}dados/normas.csv. Inscrições abertas: ${SITE}oportunidades.html. Resumo e links em ${SITE}llms.txt.
+> ${trilhas.length} trilhas de carreira, ${perfis.length} perfis técnicos do CNCT, ${companies.length} empresas da indústria brasileira, em um só arquivo; normas e referências: ${nl.length} registros, ${NORMAS_VALIDAS} válidas (excluídos o placeholder "-" e 1 duplicado), em ${D}dados/normas.csv. Inscrições abertas: ${SITE}texto/oportunidades.html. Resumo e links em ${SITE}llms.txt.
 
 ## Trilhas de carreira (${trilhas.length})
 
@@ -184,7 +184,7 @@ gravar("llms.txt", `# IndústriaEDU
 - [Trilhas de carreira](${D}trilhas.html): ${trilhas.length} trilhas, uma página por trilha, com etapas e escolas/cursos
 - [Perfis técnicos CNCT](${D}perfis.html): CBO, qualificações, campo de atuação
 - [Empresas](${D}empresas.html): empresas industriais, UF, setores
-- [Inscrições abertas](${SITE}oportunidades.html): editais/seleções com prazo verificados na fonte oficial, fora do contador de cursos
+- [Inscrições abertas](${SITE}texto/oportunidades.html): editais/seleções com prazo verificados na fonte oficial, fora do contador de cursos
 - [Normas e referências](${D}normas.html): ${NORMAS_VALIDAS} válidas de ${nl.length} registros; só metadados, normas pagas não são reproduzidas
 
 ## Dados
@@ -192,7 +192,7 @@ gravar("llms.txt", `# IndústriaEDU
 - [perfis.jsonl](${D}dados/perfis.jsonl)
 - [empresas.csv](${D}dados/empresas.csv)
 - [normas.csv](${D}dados/normas.csv)
-- [llms-full.txt](${SITE}llms-full.txt): trilhas, perfis e empresas em um só arquivo de texto
+- [llms-full.txt](${SITE}texto/llms-full.txt): trilhas, perfis e empresas em um só arquivo de texto
 
 ## Portal interativo
 - [IndústriaEDU](${SITE}): versão com filtros e visualizações (requer JavaScript)
@@ -207,6 +207,6 @@ gravar("llms.txt", `# IndústriaEDU
 ## Aviso
 ${NOTA} Gerado em ${HOJE}. Links externos e ofertas de cursos mudam: confirme antes de contar com eles.
 `);
-const urls = [SITE, SITE + "oportunidades.html", ...paginas.map((p) => p.url)];
+const urls = [SITE, SITE + "texto/oportunidades.html", ...paginas.map((p) => p.url)];
 gravar("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${u}</loc><lastmod>${HOJE}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 console.log(`OK: ${paginas.length} páginas HTML, ${trilhas.length} trilhas, ${perfis.length} perfis, ${companies.length} empresas, ${nl.length} normas -> ${OUT}/`);

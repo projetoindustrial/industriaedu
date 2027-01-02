@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscrições abertas — IndústriaEDU</title>
+<meta name="description" content="Editais, seleções e bolsas com prazo de inscrição, verificados na fonte oficial. Oportunidade vencida sai da lista sozinha.">
+<link rel="canonical" href="https://projetoindustrial.github.io/industriaedu/texto/oportunidades.html">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://fato-portal-api.rubenia850.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="stylesheet" href="../vendor/fonts.css">
+<style>
+  body{font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;margin:0;background:#142333;color:#e8eef2}
+  main{max-width:900px;margin:0 auto;padding:28px 20px 48px}
+  h1{font-size:22px;margin:0 0 6px}
+  .sub{color:#9db2c3;font-size:13px;line-height:1.6;margin:0 0 8px}
+  .resumo{color:#7c92a3;font-size:12px;margin:0 0 20px}
+  .card{background:#1b2c3f;border:1px solid #2b4258;border-radius:10px;padding:16px;margin:0 0 12px}
+  .card h2{font-size:16px;margin:0 0 4px}
+  .inst{color:#9db2c3;font-size:13px;margin:0 0 10px}
+  .prazo{font-size:14px;font-weight:700;margin:0 0 10px}
+  .selos{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .selo{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#2b4258;color:#cfe0ff}
+  .selo.aberta{background:#14532d;color:#bbf7d0}
+  .selo.em_breve{background:#713f12;color:#fde68a}
+  .selo.aviso{background:#5b2a2a;color:#fecaca}
+  .obs{color:#c3d2de;font-size:13px;line-height:1.55;margin:0 0 12px}
+  a.btn{display:inline-block;padding:9px 14px;border-radius:8px;background:#4f46e5;color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+  .meta{color:#7c92a3;font-size:11px;margin:10px 0 0}
+  a{color:#93c5fd}
+  :focus-visible{outline:2px solid #00c4c4;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="../">← Voltar ao portal</a> · <a href="./">Versão em texto</a></p>
+  <h1>Inscrições abertas</h1>
+  <p class="sub">Editais, seleções e bolsas com prazo, verificados na fonte oficial na data indicada em cada item.
+  Oportunidade vencida sai desta lista sozinha — aqui não entra oferta histórica, e esta lista não entra no contador de cursos do catálogo.
+  Quando a seleção ou a taxa não foram verificadas na fonte oficial, o item diz isso explicitamente: não presuma gratuidade.
+  Confirme as regras na página oficial antes de se inscrever.</p>
+  <p class="resumo" id="resumo"></p>
+  <div id="lista">Carregando…</div>
+  <noscript><p>Esta página precisa de JavaScript para consultar a lista atualizada.
+  Os dados vêm de <a href="https://fato-portal-api.rubenia850.workers.dev/api/oportunidades">/api/oportunidades</a>;
+  sem JavaScript, volte ao <a href="./">índice em texto</a>.</p></noscript>
+</main>
+<script>
+const API = "https://fato-portal-api.rubenia850.workers.dev/api/oportunidades";
+const fmt = (iso) => iso ? String(iso).slice(0, 10).split("-").reverse().join("/") : "—";
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl = (u) => { try { const x = new URL(u); return x.protocol === "https:" || x.protocol === "http:" ? x.href : null; } catch { return null; } };
+const SELECAO = {
+  avaliacao_especialistas: "Seleção: avaliação por especialistas",
+  testes_e_questionario: "Seleção: testes e questionário",
+  testes_habilidades: "Seleção: testes de habilidades",
+  edital: "Seleção por edital",
+  vestibular: "Seleção: vestibular",
+  aberta: "Sem seleção formal (inscrição aberta)"
+};
+const MODALIDADE = { online: "Online", hibrido: "Híbrido", presencial: "Presencial" };
+const diasTxt = (n) => n == null ? "" : n === 0 ? " (hoje)" : n === 1 ? " (falta 1 dia)" : ` (faltam ${n} dias)`;
+
+function selos(o) {
+  const s = [];
+  s.push(`<span class="selo ${esc(o.status)}">${o.status === "aberta" ? "Inscrições abertas" : "Em breve"}</span>`);
+  if (o.vagas) s.push(`<span class="selo">${Number(o.vagas).toLocaleString("pt-BR")} vagas</span>`);
+  // Seleção: declarada, ou explicitamente não verificada — nunca omitir em silêncio.
+  if (o.selecao_tipo) s.push(`<span class="selo">${esc(SELECAO[o.selecao_tipo] || ("Seleção: " + String(o.selecao_tipo).replace(/_/g, " ")))}</span>`);
+  else s.push(`<span class="selo aviso">Seleção não verificada</span>`);
+  // Taxa: 0 = sem taxa verificada; >0 = valor; null = não verificada (não afirmar gratuita).
+  if (o.taxa_inscricao === 0) s.push(`<span class="selo">Sem taxa de inscrição</span>`);
+  else if (typeof o.taxa_inscricao === "number" && o.taxa_inscricao > 0)
+    s.push(`<span class="selo aviso">Taxa de inscrição: ${o.taxa_inscricao.toLocaleString("pt-BR", {style:"currency", currency:"BRL"})}</span>`);
+  else s.push(`<span class="selo aviso">Taxa não verificada — não presuma gratuidade</span>`);
+  if (o.modalidade) s.push(`<span class="selo">${esc(MODALIDADE[o.modalidade] || o.modalidade)}</span>`);
+  return s.join("");
+}
+
+fetch(API).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then((d) => {
+  const el = document.getElementById("lista");
+  const lista = Array.isArray(d.oportunidades) ? d.oportunidades : [];
+  document.getElementById("resumo").textContent =
+    `${d.total ?? lista.length} oportunidade(s) com prazo: ${d.abertas ?? 0} com inscrições abertas, ${d.em_breve ?? 0} em breve` +
+    (d.gerado_em ? ` · lista de ${fmt(d.gerado_em)}, ordenada por prazo` : "") + ".";
+  if (!lista.length) {
+    el.innerHTML = "<p>Nenhuma inscrição aberta ou em breve no momento.</p>";
+    return;
+  }
+  el.innerHTML = lista.map((o) => {
+    const oficial = okUrl(o.url_inscricao || o.url_edital || o.verificacao_fonte);
+    const fonte = okUrl(o.verificacao_fonte);
+    const prazo = o.status === "aberta"
+      ? `Inscrições até ${fmt(o.prazo_inscricao)}${diasTxt(o.dias_para_prazo)}`
+      : `Abre em ${fmt(o.inicio_inscricao)} · inscrições até ${fmt(o.prazo_inscricao)}${diasTxt(o.dias_para_prazo)}`;
+    return `
+    <article class="card">
+      <h2>${esc(o.titulo)}</h2>
+      <p class="inst">${esc(o.instituicao)}</p>
+      <p class="prazo">${esc(prazo)}</p>
+      <div class="selos">${selos(o)}</div>
+      ${o.observacao ? `<p class="obs">${esc(o.observacao)}</p>` : ""}
+      ${oficial ? `<a class="btn" href="${esc(oficial)}" rel="noopener">Página oficial</a>` : ""}
+      <p class="meta">Verificado em ${fmt(o.data_verificacao)} na fonte oficial${fonte && fonte !== oficial ? ` (<a href="${esc(fonte)}" rel="noopener">fonte da verificação</a>)` : ""}.</p>
+    </article>`;
+  }).join("");
+}).catch(() => {
+  document.getElementById("lista").innerHTML =
+    "<p>Não foi possível carregar agora. Tente de novo em alguns minutos ou volte ao <a href=\"./\">portal</a>.</p>";
+});
+</script>
+</body>
+</html>
