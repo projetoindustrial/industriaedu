@@ -12,7 +12,7 @@ import { RedeDeCarreira } from "../components/RedeDeCarreira.jsx";
 import MicroAtlasView from "../components/MicroAtlasView.jsx";
 import { fmtMoeda, fmtNum } from "../utils/helpers.js";
 
-export function ViewProfiles({pendingProfile, onPendingConsumed}){
+export function ViewProfiles({pendingProfile, onPendingConsumed, pendingAtlasTrail, onPendingAtlasConsumed}){
   const {profiles,atlasTrails,technical,mercadoTrabalho,navigateTo,eliteProfiles}=useData();
   const [selected,setSelected]=useState(null);
   // Link direto: #/profiles/<id>
@@ -40,6 +40,16 @@ export function ViewProfiles({pendingProfile, onPendingConsumed}){
       if(p){ setSelected(p); onPendingConsumed&&onPendingConsumed(); }
     }
   },[pendingProfile, profiles]); // eslint-disable-line
+
+  // Lote decisões 01/01/2027: busca global "Trilhas Atlas" abre direto o detalhe
+  // da trilha codificada clicada (code+atlas_num desambigua códigos repetidos).
+  useEffect(()=>{
+    if(pendingAtlasTrail!=null && atlasTrails.length){
+      const t = atlasTrails.find(x=>x.code===pendingAtlasTrail.code && String(x.atlas_num)===String(pendingAtlasTrail.atlas_num));
+      if(t) setTrailDetail(t);
+      onPendingAtlasConsumed&&onPendingAtlasConsumed();
+    }
+  },[pendingAtlasTrail, atlasTrails]); // eslint-disable-line
 
   // SP-45: reseta busca/expansão da matriz de pivotamento ao trocar de perfil
   useEffect(()=>{ setPivotQuery(""); setPivotExpanded(false); },[selected]);

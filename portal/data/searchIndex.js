@@ -13,7 +13,7 @@ export function buildSearchIndex(core) {
     idx.push({ category: "perfil", ref_id: p.id, label: p.name, snippet: p.campo_atuacao || "" });
   });
   core.atlasTrails.forEach((t) => {
-    idx.push({ category: "trilha", ref_id: t.code, label: t.name, snippet: t.description || "" });
+    idx.push({ category: "trilha", ref_id: `${t.code}|${t.atlas_num}`, label: `${t.code} · Atlas ${t.atlas_num} — ${t.name}`, snippet: t.description || "" });
   });
   INDEX = idx;
 }

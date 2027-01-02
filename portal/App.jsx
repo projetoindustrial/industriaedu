@@ -97,6 +97,7 @@ export default function App(){
   // precisa ficar acima de qualquer `return` condicional — corrigido movendo pra cá.
   const [pendingProfile, setPendingProfile] = useState(null);
   const [pendingCompany, setPendingCompany] = useState(null); // SP-58
+  const [pendingAtlasTrail, setPendingAtlasTrail] = useState(null); // lote decisões 01/01/2027
 
   // M-11 — lazy loading: `sector` e `guia` só são materializados quando a aba é aberta
   const [sectors,setSectors]           = useState([]);
@@ -157,6 +158,9 @@ export default function App(){
     if (targetView === "empresas" && payload.companyId != null) { // SP-58
       setPendingCompany(payload.companyId);
     }
+    if (targetView === "profiles" && payload.atlasTrail != null) {
+      setPendingAtlasTrail(payload.atlasTrail);
+    }
     setView(targetView);
   }, []);
 
@@ -192,7 +196,7 @@ export default function App(){
         {view==="explore"   && <ViewExplore favorites={favs} toggleFav={toggleFav} globalQ={globalQ}/>}
         {view==="trails"    && <ViewTrails favorites={favs} toggleFav={toggleFav}/>}
         {view==="catalogo"  && <ViewCatalogoCursos/>}
-        {view==="profiles"  && <ViewProfiles pendingProfile={pendingProfile} onPendingConsumed={()=>setPendingProfile(null)}/>}
+        {view==="profiles"  && <ViewProfiles pendingProfile={pendingProfile} onPendingConsumed={()=>setPendingProfile(null)} pendingAtlasTrail={pendingAtlasTrail} onPendingAtlasConsumed={()=>setPendingAtlasTrail(null)}/>}
         {view==="gaps"      && <ViewGaps/>}
         {view==="sectors"   && <ViewSectors/>}
         {view==="guide"     && <ViewGuideBlocks/>}

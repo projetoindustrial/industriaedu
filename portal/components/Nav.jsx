@@ -10,7 +10,7 @@ import { useData } from "../context/DataContext.js";
 const NAV_ITEMS = [["home","Início"],["explore","Explorar"],["trails","Trilhas"],["catalogo","Catálogo de Cursos"],["profiles","Perfis CNCT"],["elite","Perfis de Elite"],["guide","Guia"],["gaps","Cobertura Guia × Atlas"],["sectors","Setores"],["empresas","Empresas"],["mercado","Mercado"],["vagas","Vagas"],["rede","Rede de Carreira"],["about","Sobre"]];
 
 export function Nav({view,setView,favCount,globalQ,setGlobalQ}){
-  const {all,trails,profiles,guideBlocks,complementarity,sectors,companies,mercadoTrabalho,eliteProfiles,search} = useData();
+  const {all,trails,profiles,guideBlocks,complementarity,sectors,companies,mercadoTrabalho,eliteProfiles,search,navigateTo} = useData();
   const [results,setResults] = useState({fonte:[],perfil:[],trilha:[]});
   const [mobileOpen,setMobileOpen] = useState(false);
 
@@ -26,8 +26,10 @@ export function Nav({view,setView,favCount,globalQ,setGlobalQ}){
 
   const goTo=(category,r)=>{
     if(category==="fonte"){ setView("explore"); setGlobalQ(r.label.split(" — ")[0]); return; }
-    if(category==="perfil"){ setView("profiles"); setGlobalQ(""); return; }
-    if(category==="trilha"){ setView("trails"); setGlobalQ(""); return; }
+    if(category==="perfil"){ navigateTo("profiles",{profileId:r.ref_id}); setGlobalQ(""); return; }
+    // Lote decisões 01/01/2027: resultado "Trilhas Atlas" abre o detalhe da trilha
+    // codificada (code+atlas_num), não a página genérica de trilhas.
+    if(category==="trilha"){ const [code,atlas_num]=String(r.ref_id).split("|"); navigateTo("profiles",{atlasTrail:{code,atlas_num}}); setGlobalQ(""); return; }
   };
 
   const countFor=(v)=>{
